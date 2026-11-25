@@ -3,7 +3,7 @@
     "cikan_hisse": [],
     "duzeltilen_bolunme": [],
     "duzeltilen_temettu": [],
-    "fiyat_guncellenen": 618,
+    "fiyat_guncellenen": 624,
     "hisse_sayisi_eski": 629,
     "hisse_sayisi_yeni": 629,
     "sektor": [],
@@ -11,22 +11,47 @@
     "silinen_temettu": [],
     "yeni_bolunme": [
       [
-        "PKART",
-        20261127,
-        1218.6813
+        "FLAP",
+        20261123,
+        326.6667
+      ],
+      [
+        "MIATK",
+        20261113,
+        99.6991
       ]
     ],
     "yeni_hisse": [],
     "yeni_temettu": [
       [
-        "AYGAZ",
-        20261223,
-        4.65
+        "BVSAN",
+        20261215,
+        1.452934
+      ],
+      [
+        "ELITE",
+        20261125,
+        0.1
+      ],
+      [
+        "FROTO",
+        20261125,
+        3.07
+      ],
+      [
+        "GLYHO",
+        20261125,
+        0.102564
+      ],
+      [
+        "YIGIT",
+        20261215,
+        0.194659
       ]
     ]
   },
   "hisse_sayisi": 629,
-  "is_yatirim_guncelleme": "2026-11-22T13:46:48Z",
-  "onceki_guncelleme": "2026-11-18T22:42:11Z",
+  "is_yatirim_guncelleme": "2026-11-25T14:29:21Z",
+  "onceki_guncelleme": "2026-11-22T13:46:48Z",
   "son_temettu_kaydi": "10.05.2027"
 }
