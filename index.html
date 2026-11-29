@@ -165,14 +165,14 @@
     }
     /* ===== SMART TV MODU (kaydırmasız, otomatik sayfalı tek ekran) ===== */
     html.tv-html, body.tv-mode { overflow: hidden; }
-    body.tv-mode { height: 100vh; max-height: 100vh; overflow: hidden; font-size: 100%; box-sizing: border-box; padding: 0 var(--tv-kenar, 10px) var(--tv-kenar, 10px) var(--tv-kenar, 10px); }
+    body.tv-mode { height: 100vh; max-height: 100vh; overflow: hidden; font-size: 100%; box-sizing: border-box; padding: 0 var(--tv-kenar, 4px) var(--tv-kenar, 4px) var(--tv-kenar, 4px); }
     body.tv-mode .header { position: static; }
     body.tv-mode .header-sol { position: absolute; }
     body.tv-mode table { width: max-content; transform-origin: 0 0; }
     body.tv-mode thead tr:nth-child(2) th { position: static !important; }
     body.tv-mode td:first-child { position: static !important; box-shadow: none; }
     body.tv-mode > * { flex-shrink: 0; }
-    body.tv-mode .header { padding: 2px 12px; }
+    body.tv-mode .header { padding: 2px 8px; }
     body.tv-mode .header-content { flex-direction: row; align-items: center; justify-content: center; gap: 0; min-height: 20px; max-width: none; }
     body.tv-mode .header h2 { font-size: 16px; }
     body.tv-mode .update-text { position: absolute; right: 0; width: auto; margin-top: 0; font-size: 11px; }
@@ -1592,6 +1592,9 @@
           tbl.style.transform = 'scale(' + oran.toFixed(4) + ')';
           tbl.style.marginBottom = Math.round(H0 * (oran - 1)) + 'px';
         }
+        // Sağ/sol boşluğu kapat: tabloyu kalan genişliğe kadar yay (taşma olmaz, W0'dan küçülmez)
+        let hedefGenislik = Math.max(W0, Math.floor((mevcut / oran) * 0.997));
+        tbl.style.width = hedefGenislik + 'px';
       }
       tvBaslikHizala();
     }
