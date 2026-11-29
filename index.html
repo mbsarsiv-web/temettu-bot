@@ -18,7 +18,11 @@
     .header h2 { margin: 0; color: #202124; font-size: 18px; letter-spacing: 0.5px; }
     .update-text { font-size: 12px; color: #5f6368; font-weight: 500; letter-spacing: 0.5px; position: absolute; right: 0; display: flex; align-items: center; gap: 10px; }
 
-    #tvSayfaBilgi { display: none; position: absolute; left: 0; font-size: 12px; font-weight: 700; color: #1a73e8; letter-spacing: 0.4px; white-space: nowrap; }
+    .header-sol { position: absolute; left: 0; display: flex; align-items: center; gap: 10px; }
+    .tv-btn { padding: 3px 10px; font-size: 11px; font-weight: 700; color: #1a73e8; border-color: #1a73e8; }
+    .tv-btn.aktif { background: #1a73e8; color: #ffffff; }
+    .tv-btn:focus { outline: 3px solid #e37400; outline-offset: 1px; }
+    #tvSayfaBilgi { display: none; font-size: 12px; font-weight: 700; color: #1a73e8; letter-spacing: 0.4px; white-space: nowrap; }
 
     .ticker-wrap { background: #ffffff; margin: 6px 10px 0 10px; border-radius: 6px; box-shadow: 0 1px 4px rgba(0,0,0,0.05); overflow-x: auto; overflow-y: hidden; height: 26px; display: flex; align-items: center; border: 1px solid #e0e0e0; flex-shrink: 0; user-select: none; -webkit-overflow-scrolling: touch; }
     .ticker-wrap::-webkit-scrollbar { display: none; }
@@ -119,6 +123,7 @@
     .tv-gizli { display: none !important; }
 
     @media (max-width: 799px) {
+      .header-sol { position: relative; }
       .header-content { flex-direction: column; align-items: flex-start; gap: 4px; }
       .update-text { position: relative; width: 100%; justify-content: flex-start; margin-top: 2px; }
       .ticker-wrap { margin: 5px 5px 0 5px; }
@@ -164,7 +169,12 @@
     }
     /* ===== SMART TV MODU (kaydırmasız, otomatik sayfalı tek ekran) ===== */
     html.tv-html, body.tv-mode { overflow: hidden; }
-    body.tv-mode { height: 100vh; max-height: 100vh; overflow: hidden; font-size: 100%; }
+    body.tv-mode { height: 100vh; max-height: 100vh; overflow: hidden; font-size: 100%; box-sizing: border-box; padding: 0 var(--tv-kenar, 10px) var(--tv-kenar, 10px) var(--tv-kenar, 10px); }
+    body.tv-mode .header { position: static; }
+    body.tv-mode .header-sol { position: absolute; }
+    body.tv-mode table { width: max-content; transform-origin: 0 0; }
+    body.tv-mode thead tr:nth-child(1) th, body.tv-mode thead tr:nth-child(2) th { position: static !important; }
+    body.tv-mode td:first-child, body.tv-mode thead tr:nth-child(1) th:first-child, body.tv-mode thead tr:nth-child(2) th:first-child { position: static !important; box-shadow: none; }
     body.tv-mode > * { flex-shrink: 0; }
     body.tv-mode .header { padding: 2px 12px; }
     body.tv-mode .header-content { flex-direction: row; align-items: center; justify-content: center; gap: 0; min-height: 20px; max-width: none; }
@@ -205,7 +215,10 @@
 
   <div class="header">
     <div class="header-content">
-      <div id="tvSayfaBilgi"></div>
+      <div class="header-sol">
+        <button id="tvDugme" class="icon-btn tv-btn" onclick="tvDegistir()">TV MODU: KAPALI</button>
+        <span id="tvSayfaBilgi"></span>
+      </div>
       <h2>TEMETTÜ ANALİZ</h2>
       <div id="updateDate" class="update-text">
         <span id="updateDateText">(SON GÜNCELLEME: Yükleniyor...)</span>
@@ -1520,7 +1533,22 @@
         if (q === '1') return true;
         if (q === '0') return false;
       } catch (e) { }
+      try {
+        let k = localStorage.getItem('temettuTvMod');
+        if (k === '1') return true;
+        if (k === '0') return false;
+      } catch (e) { }
       let ua = navigator.userAgent || "";
+      // Android box / Android TV: Android var ama dokunmatik ekran yok (telefon/tablette dokunmatik vardır)
+      try {
+        let dokunmatikVar = ('ontouchstart' in window) || (navigator.maxTouchPoints > 0);
+        if (/Android/i.test(ua) && !dokunmatikVar) return true;
+        if (/Android/i.test(ua) && !/Mobile/i.test(ua) && !/Tablet|Pad/i.test(ua)) return true;
+        // Kimliği masaüstüne çevrilmiş TV tarayıcıları: büyük ekran + dokunmatik yok + sanal imleç
+        let genisEkran = Math.max(window.screen.width || 0, window.innerWidth || 0) >= 1000;
+        let imlecYokVeyaSanal = !window.matchMedia('(pointer: fine)').matches || !window.matchMedia('(hover: hover)').matches;
+        if (genisEkran && !dokunmatikVar && imlecYokVeyaSanal) return true;
+      } catch (e) { }
       if (/Tizen|Web0S|WebOS|SMART-TV|SmartTV|SMART TV|NetCast|HbbTV|BRAVIA|VIDAA|AFTM|AFTT|AFTS|Android TV|GoogleTV|Google TV|Viera|AquosBrowser|Roku|Hisense|Philips|TCL|Large Screen|MiBOX|CrKey|TV Safari|Opera TV|Espial|SonyDTV|Tesla|Vestel|Arcelik|Beko|Grundig|Sunny|Skyworth|Xiaomi.*TV|AppleTV|Xbox|PlayStation|Silk/i.test(ua)) return true;
       try {
         let genis = Math.max(window.screen.width || 0, window.innerWidth || 0) >= 1000;
@@ -1613,7 +1641,7 @@
 
       // Doğrulama: taşma varsa satır sayısını azalt
       let guvenlik = 0;
-      while (kap.scrollHeight > kap.clientHeight + 1 && tvSayfaBoyut > 1 && guvenlik < 60) {
+      while (tbl.getBoundingClientRect().height > kap.clientHeight - 1 && tvSayfaBoyut > 1 && guvenlik < 80) {
         tvSayfaBoyut--;
         tvSayfaGoster(0);
         guvenlik++;
@@ -1628,7 +1656,7 @@
       if (!tbl) return;
 
       if (!tvAktif) {
-        tbl.style.zoom = '';
+        tbl.style.transform = '';
         tbl.style.width = '';
         tvSayfaTumunuGoster();
         tvSayfaBilgiYaz('');
@@ -1636,25 +1664,47 @@
         return;
       }
 
-      // Genişlik hesabı tüm satırlar görünürken yapılır (sayfalar arası sıçrama olmasın)
+      // Doğal genişlik tüm satırlar görünürken, ölçeksiz ölçülür (sayfalar arası sıçrama olmasın)
       tvSayfaTumunuGoster();
-      tbl.style.zoom = 1;
-      tbl.style.width = 'auto';
+      tbl.style.transform = 'none';
+      tbl.style.width = 'max-content';
       let gerekli = tbl.offsetWidth;
       let mevcut = kap.clientWidth;
       if (gerekli > 0 && mevcut > 0) {
-        let oran = (mevcut / gerekli) * 0.985;
-        oran = Math.min(Math.max(oran, 0.4), 2.5);
-        tbl.style.zoom = oran.toFixed(3);
+        let oran = (mevcut / gerekli) * 0.99;
+        oran = Math.min(Math.max(oran, 0.3), 2.5);
+        tbl.style.transform = 'scale(' + oran.toFixed(4) + ')';
       }
-      tvBaslikHizala();
       tvSayfala();
+    }
+
+    function tvYuksekligiAyarla() {
+      if (tvAktif) {
+        let h = window.innerHeight || document.documentElement.clientHeight;
+        document.body.style.height = h + 'px';
+        document.body.style.maxHeight = h + 'px';
+      } else {
+        document.body.style.height = '';
+        document.body.style.maxHeight = '';
+      }
     }
 
     function tvModuUygula() {
       document.body.classList.toggle('tv-mode', tvAktif);
       document.documentElement.classList.toggle('tv-html', tvAktif);
+      let d = document.getElementById('tvDugme');
+      if (d) {
+        d.innerText = tvAktif ? 'TV MODU: AÇIK' : 'TV MODU: KAPALI';
+        d.classList.toggle('aktif', tvAktif);
+      }
+      tvYuksekligiAyarla();
       tvSigdir();
+    }
+
+    function tvDegistir() {
+      tvAktif = !tvAktif;
+      try { localStorage.setItem('temettuTvMod', tvAktif ? '1' : '0'); } catch (e) { }
+      tvModuUygula();
     }
 
     function tvTusDinle(e) {
@@ -1680,11 +1730,16 @@
         if (!isNaN(s) && s >= 3 && s <= 300) tvSayfaSaniye = s;
       } catch (e) { }
 
+      try {
+        let kn = parseInt(new URLSearchParams(window.location.search).get('kenar'));
+        if (!isNaN(kn) && kn >= 0 && kn <= 80) document.body.style.setProperty('--tv-kenar', kn + 'px');
+      } catch (e) { }
+
       tvAktif = tvAlgila();
       tvModuUygula();
       window.addEventListener('resize', function() {
         clearTimeout(tvZamanlayici);
-        tvZamanlayici = setTimeout(tvSigdir, 150);
+        tvZamanlayici = setTimeout(function() { tvYuksekligiAyarla(); tvSigdir(); }, 150);
       });
       document.addEventListener('keydown', tvTusDinle);
       if (document.fonts && document.fonts.ready) { document.fonts.ready.then(tvSigdir); }
