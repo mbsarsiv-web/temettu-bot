@@ -18,9 +18,11 @@
     .header h2 { margin: 0; color: #202124; font-size: 18px; letter-spacing: 0.5px; }
     .update-text { font-size: 12px; color: #5f6368; font-weight: 500; letter-spacing: 0.5px; position: absolute; right: 0; display: flex; align-items: center; gap: 10px; }
 
+
     .header-sol { position: absolute; left: 0; display: flex; align-items: center; gap: 10px; }
-    .tv-btn { padding: 3px 10px; font-size: 11px; font-weight: 700; color: #1a73e8; border-color: #1a73e8; }
-    .tv-btn.aktif { background: #1a73e8; color: #ffffff; }
+    .tv-btn { padding: 1px 6px; font-size: 9px; font-weight: 500; color: #80868b; border-color: #e0e0e0; background: transparent; opacity: 0.5; transition: opacity 0.2s; }
+    .tv-btn.aktif { background: #e8f0fe; color: #1a73e8; border-color: #d2e3fc; }
+    .tv-btn:hover, .tv-btn:focus { opacity: 1; }
     .tv-btn:focus { outline: 3px solid #e37400; outline-offset: 1px; }
 
     .ticker-wrap { background: #ffffff; margin: 6px 10px 0 10px; border-radius: 6px; box-shadow: 0 1px 4px rgba(0,0,0,0.05); overflow-x: auto; overflow-y: hidden; height: 26px; display: flex; align-items: center; border: 1px solid #e0e0e0; flex-shrink: 0; user-select: none; -webkit-overflow-scrolling: touch; }
@@ -1513,8 +1515,7 @@
     let tvAktif = false;
     let tvZamanlayici;
 
-    // Telefon: dokunmatik var VE ekranın kısa kenarı küçük (telefonlar ~360-430 px, TV'ler 540 px ve üzeri).
-    // Yalnızca "dokunmatik var mı" bakmak yetmez: bazı TV tarayıcıları da dokunmatik varmış gibi yanıt verir.
+    // Telefon: dokunmatik var VE ekranın kısa kenarı küçük (telefon ~360-430 px, TV 540 px ve üzeri)
     function tvTelefon() {
       try {
         let kisa = Math.min(window.screen.width || 99999, window.screen.height || 99999);
@@ -1523,30 +1524,45 @@
       } catch (e) { return false; }
     }
 
+    // OTOMATİK TV ALGILAMA (düğmeyle elle de değiştirilebilir; seçim kaydedilir)
+    //  - Masaüstü işletim sistemleri (Windows/Mac/Linux-X11/ChromeOS) ve iPhone/iPad: TV değil
+    //  - Bilinen TV tarayıcı kimlikleri: TV
+    //  - Android: telefon değilse TV (Android box/TV). Telefon = "Mobile" + dokunmatik + küçük ekran
+    //  - Bilinmeyen kimlik: büyük ekran + dokunmatik bildiren tarayıcı (TV Bro gibi) => TV
+    //  Zorlamak için gizli seçenek: adrese ?tv=1 veya ?tv=0
     function tvAlgila() {
       try {
         let q = new URLSearchParams(window.location.search).get('tv');
         if (q === '1') return true;
         if (q === '0') return false;
       } catch (e) { }
-      // Telefon hiçbir zaman TV modunda açılmaz; kaydedilmiş TV seçimi de yok sayılır.
+      // Telefon hiçbir zaman TV modunda açılmaz
       if (tvTelefon()) return false;
+      // Düğmeyle yapılmış kayıtlı seçim varsa o geçerli
       try {
         let k = localStorage.getItem('temettuTvMod');
         if (k === '1') return true;
         if (k === '0') return false;
       } catch (e) { }
+
       let ua = navigator.userAgent || "";
-      if (/Tizen|Web0S|WebOS|SMART-TV|SmartTV|SMART TV|NetCast|HbbTV|BRAVIA|VIDAA|AFTM|AFTT|AFTS|Android TV|GoogleTV|Google TV|Viera|AquosBrowser|Roku|Hisense|Philips|TCL|Large Screen|MiBOX|CrKey|TV Safari|Opera TV|Espial|SonyDTV|Tesla|Vestel|Arcelik|Beko|Grundig|Sunny|Skyworth|Xiaomi.*TV|AppleTV|Xbox|PlayStation|Silk/i.test(ua)) return true;
+      let android = /Android/i.test(ua);
+
+      if (!android && /Windows NT|Macintosh|X11|CrOS|iPhone|iPad|iPod/i.test(ua)) return false;
+
+      if (/Tizen|Web0S|WebOS|SMART-TV|SmartTV|SMART TV|NetCast|HbbTV|BRAVIA|VIDAA|AFTM|AFTT|AFTS|Android TV|GoogleTV|Google TV|Viera|AquosBrowser|Roku|Hisense|Philips|TCL|Large Screen|MiBOX|CrKey|TV Safari|Opera TV|Espial|SonyDTV|Tesla|Vestel|Arcelik|Beko|Grundig|Sunny|Skyworth|Xiaomi.*TV|AppleTV|Xbox|PlayStation|Silk|TV Bro|TVBro/i.test(ua)) return true;
+
       try {
-        // Android box: Android var, telefon değil, birincil giriş dokunmatik (coarse) değil
-        let dokunmatikBirincil = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
-        if (/Android/i.test(ua) && !dokunmatikBirincil) return true;
-        if (/Android/i.test(ua) && !/Mobile/i.test(ua) && !/Tablet|Pad/i.test(ua)) return true;
-        let genis = Math.max(window.screen.width || 0, window.innerWidth || 0) >= 1000;
-        let fareYok = window.matchMedia && !window.matchMedia('(any-hover: hover)').matches && !window.matchMedia('(any-pointer: fine)').matches;
-        let dokunmatikYok = !('ontouchstart' in window) && !(navigator.maxTouchPoints > 0);
-        if (genis && fareYok && dokunmatikYok) return true;
+        let kisa = Math.min(window.screen.width || 99999, window.screen.height || 99999);
+        let uzun = Math.max(window.screen.width || 0, window.innerWidth || 0);
+        let dokunmatik = ('ontouchstart' in window) || (navigator.maxTouchPoints > 0);
+
+        if (android) {
+          let telefon = /Mobile/i.test(ua) && dokunmatik && kisa <= 520;
+          let tablet = /Tablet|Pad/i.test(ua);
+          return !telefon && !tablet;
+        }
+        if (uzun >= 1000 && dokunmatik) return true;
       } catch (e) { }
       return false;
     }
