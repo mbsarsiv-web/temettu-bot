@@ -22,7 +22,6 @@
     .tv-btn { padding: 3px 10px; font-size: 11px; font-weight: 700; color: #1a73e8; border-color: #1a73e8; }
     .tv-btn.aktif { background: #1a73e8; color: #ffffff; }
     .tv-btn:focus { outline: 3px solid #e37400; outline-offset: 1px; }
-    #tvSayfaBilgi { display: none; font-size: 12px; font-weight: 700; color: #1a73e8; letter-spacing: 0.4px; white-space: nowrap; }
 
     .ticker-wrap { background: #ffffff; margin: 6px 10px 0 10px; border-radius: 6px; box-shadow: 0 1px 4px rgba(0,0,0,0.05); overflow-x: auto; overflow-y: hidden; height: 26px; display: flex; align-items: center; border: 1px solid #e0e0e0; flex-shrink: 0; user-select: none; -webkit-overflow-scrolling: touch; }
     .ticker-wrap::-webkit-scrollbar { display: none; }
@@ -119,9 +118,6 @@
     #modalOverlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); z-index: 9998; }
     .modal-btn { margin-top: 20px; padding: 10px 25px; background: #0f9d58; color: white; border: none; border-radius: 6px; font-size: 14px; font-weight: bold; cursor: pointer; font-family: 'Google Sans Text'; }
 
-    /* TV modunda sayfalama için gizlenen satırlar */
-    .tv-gizli { display: none !important; }
-
     @media (max-width: 799px) {
       .header-sol { position: relative; }
       .header-content { flex-direction: column; align-items: flex-start; gap: 4px; }
@@ -173,14 +169,13 @@
     body.tv-mode .header { position: static; }
     body.tv-mode .header-sol { position: absolute; }
     body.tv-mode table { width: max-content; transform-origin: 0 0; }
-    body.tv-mode thead tr:nth-child(1) th, body.tv-mode thead tr:nth-child(2) th { position: static !important; }
-    body.tv-mode td:first-child, body.tv-mode thead tr:nth-child(1) th:first-child, body.tv-mode thead tr:nth-child(2) th:first-child { position: static !important; box-shadow: none; }
+    body.tv-mode thead tr:nth-child(2) th { position: static !important; }
+    body.tv-mode td:first-child { position: static !important; box-shadow: none; }
     body.tv-mode > * { flex-shrink: 0; }
     body.tv-mode .header { padding: 2px 12px; }
     body.tv-mode .header-content { flex-direction: row; align-items: center; justify-content: center; gap: 0; min-height: 20px; max-width: none; }
     body.tv-mode .header h2 { font-size: 16px; }
     body.tv-mode .update-text { position: absolute; right: 0; width: auto; margin-top: 0; font-size: 11px; }
-    body.tv-mode #tvSayfaBilgi { display: block; }
     body.tv-mode .ticker-wrap { margin: 3px 6px 0 6px; height: 22px; }
     body.tv-mode .toolbar { margin: 3px 6px 0 6px; padding: 3px 8px; gap: 5px; flex-wrap: nowrap !important; overflow: hidden; }
     body.tv-mode .toolbar select { flex: 1 1 0% !important; min-width: 0; font-size: 11px; padding: 4px 3px; }
@@ -190,10 +185,9 @@
     body.tv-mode .icon-btn { padding: 4px 8px; }
     body.tv-mode .chip-row { margin: 3px 8px 0 8px; }
     body.tv-mode .chip { padding: 2px 8px; font-size: 10px; }
-    body.tv-mode .table-container { flex: 1 1 0; min-height: 0; margin: 4px 6px; padding-bottom: 0; overflow: hidden; }
+    body.tv-mode .table-container { flex: 1 1 0; min-height: 0; margin: 4px 6px; padding-bottom: 0; overflow-x: hidden; overflow-y: auto; scrollbar-width: none; -ms-overflow-style: none; }
+    body.tv-mode .table-container::-webkit-scrollbar { display: none; width: 0; height: 0; }
     body.tv-mode .info-icon { display: none; }
-    body.tv-mode .expand-row, body.tv-mode .expand-row.active { display: none !important; }
-    body.tv-mode .main-row { cursor: default; }
     body.tv-mode td, body.tv-mode th { padding: 3px 3px !important; font-size: 11px !important; }
     body.tv-mode td:first-child, body.tv-mode .arz-yili { font-size: 12px !important; }
     body.tv-mode thead tr:nth-child(1) th { font-size: 13px !important; padding: 4px 2px !important; }
@@ -217,7 +211,6 @@
     <div class="header-content">
       <div class="header-sol">
         <button id="tvDugme" class="icon-btn tv-btn" onclick="tvDegistir()">TV MODU: KAPALI</button>
-        <span id="tvSayfaBilgi"></span>
       </div>
       <h2>TEMETTÜ ANALİZ</h2>
       <div id="updateDate" class="update-text">
@@ -399,7 +392,6 @@
     }
 
     function toggleRow(rowId, rowEl) {
-      if (tvAktif) return; // TV modunda detay satırı açılmaz (tek ekrana sığma)
       let row = document.getElementById(rowId);
       if (row) {
         row.classList.toggle("active");
@@ -1515,17 +1507,11 @@
     }
 
     // ===== SMART TV MODU =====
-    // Kaydırma yok: tablo genişliğe zoom ile sığdırılır, yüksekliğe sığan satır
-    // sayısı kadar hisse bir "sayfa" olarak gösterilir ve sayfalar otomatik döner.
-    // Uzaktan kumanda: ◀ ▶ (veya ▲ ▼ / CH+ CH-) ile sayfa değişir.
-    // URL: ?tv=1 zorla aç, ?tv=0 kapat, ?sure=15 sayfa süresi (saniye).
+    // Sayfalama yok: tablo ekran genişliğine ölçeklenir (yana kayma yok),
+    // yalnızca aşağı/yukarı kaydırılır. Kumanda: ▲ ▼ kaydırır, ◀ ▶ yok sayılır.
+    // URL: ?tv=1 zorla aç, ?tv=0 kapat, ?kenar=20 ekran kenar boşluğu (px).
     let tvAktif = false;
     let tvZamanlayici;
-    let tvSayfaNo = 0;
-    let tvSayfaBoyut = 10;
-    let tvSayfaListe = [];
-    let tvDonguZaman = null;
-    let tvSayfaSaniye = 12;
 
     function tvAlgila() {
       try {
@@ -1571,111 +1557,43 @@
       });
     }
 
-    function tvSayfaTumunuGoster() {
-      document.querySelectorAll('#tabloGovdesi tr.main-row.tv-gizli').forEach(function(r) {
-        r.classList.remove('tv-gizli');
-      });
-    }
-
-    function tvSayfaBilgiYaz(metin) {
-      let el = document.getElementById('tvSayfaBilgi');
-      if (el) el.innerText = metin;
-    }
-
-    function tvSayfaGoster(no) {
-      if (!tvSayfaListe.length) return;
-      let toplam = Math.max(1, Math.ceil(tvSayfaListe.length / tvSayfaBoyut));
-      no = ((no % toplam) + toplam) % toplam;
-      tvSayfaNo = no;
-      for (let i = 0; i < tvSayfaListe.length; i++) {
-        let hedefSayfa = Math.floor(i / tvSayfaBoyut);
-        tvSayfaListe[i].classList.toggle('tv-gizli', hedefSayfa !== no);
-      }
-      tvSayfaBilgiYaz('◀ Sayfa ' + (no + 1) + ' / ' + toplam + ' ▶ · ' + tvSayfaListe.length + ' hisse');
-    }
-
-    function tvDonguyuBaslat() {
-      clearInterval(tvDonguZaman);
-      tvDonguZaman = null;
-      let toplam = Math.ceil(tvSayfaListe.length / tvSayfaBoyut);
-      if (!tvAktif || toplam <= 1) return;
-      tvDonguZaman = setInterval(function() {
-        tvSayfaGoster(tvSayfaNo + 1);
-      }, tvSayfaSaniye * 1000);
-    }
-
-    function tvSayfala() {
-      tvSayfaTumunuGoster();
-      clearInterval(tvDonguZaman);
-      tvDonguZaman = null;
-      tvSayfaListe = [];
-
-      if (!tvAktif) { tvSayfaBilgiYaz(''); return; }
-
-      let kap = document.getElementById('tableContainer');
-      let tbl = kap ? kap.querySelector('table') : null;
-      let govde = document.getElementById('tabloGovdesi');
-      if (!tbl || !govde) return;
-
-      tvSayfaListe = Array.from(govde.querySelectorAll('tr.main-row')).filter(function(r) {
-        return r.style.display !== 'none';
-      });
-      if (tvSayfaListe.length === 0) { tvSayfaBilgiYaz('Sonuç yok'); return; }
-
-      // Sığan satır sayısını ölç (hepsi görünürken ölçülür)
-      let thead = tbl.querySelector('thead');
-      let basYuk = thead ? thead.getBoundingClientRect().height : 0;
-      let ornek = tvSayfaListe.slice(0, 20);
-      let satirYuk = 0;
-      ornek.forEach(function(r) {
-        let h = r.getBoundingClientRect().height;
-        if (h > satirYuk) satirYuk = h;
-      });
-      if (satirYuk <= 0) satirYuk = 24;
-
-      let kullanilabilir = kap.clientHeight - basYuk - 2;
-      let boyut = Math.max(1, Math.floor(kullanilabilir / satirYuk));
-      boyut = Math.min(boyut, tvSayfaListe.length);
-      tvSayfaBoyut = boyut;
-      tvSayfaGoster(0);
-
-      // Doğrulama: taşma varsa satır sayısını azalt
-      let guvenlik = 0;
-      while (tbl.getBoundingClientRect().height > kap.clientHeight - 1 && tvSayfaBoyut > 1 && guvenlik < 80) {
-        tvSayfaBoyut--;
-        tvSayfaGoster(0);
-        guvenlik++;
-      }
-
-      tvDonguyuBaslat();
-    }
-
     function tvSigdir() {
       let kap = document.getElementById('tableContainer');
       let tbl = kap ? kap.querySelector('table') : null;
       if (!tbl) return;
 
       if (!tvAktif) {
+        tbl.style.zoom = '';
         tbl.style.transform = '';
+        tbl.style.marginBottom = '';
         tbl.style.width = '';
-        tvSayfaTumunuGoster();
-        tvSayfaBilgiYaz('');
         tvBaslikHizala();
         return;
       }
 
-      // Doğal genişlik tüm satırlar görünürken, ölçeksiz ölçülür (sayfalar arası sıçrama olmasın)
-      tvSayfaTumunuGoster();
+      kap.scrollLeft = 0;
+
+      // Doğal genişlik ölçeksiz ölçülür, sonra tablo tam ekran genişliğine ölçeklenir
+      tbl.style.zoom = 1;
       tbl.style.transform = 'none';
+      tbl.style.marginBottom = '';
       tbl.style.width = 'max-content';
-      let gerekli = tbl.offsetWidth;
+      let W0 = tbl.offsetWidth;
       let mevcut = kap.clientWidth;
-      if (gerekli > 0 && mevcut > 0) {
-        let oran = (mevcut / gerekli) * 0.99;
+      if (W0 > 0 && mevcut > 0) {
+        let oran = (mevcut / W0) * 0.985;
         oran = Math.min(Math.max(oran, 0.3), 2.5);
-        tbl.style.transform = 'scale(' + oran.toFixed(4) + ')';
+        if ('zoom' in tbl.style) {
+          tbl.style.zoom = oran.toFixed(4);
+        } else {
+          // zoom desteklenmiyorsa: scale + kaydırma yüksekliğini düzelt
+          let H0 = tbl.offsetHeight;
+          tbl.style.transformOrigin = '0 0';
+          tbl.style.transform = 'scale(' + oran.toFixed(4) + ')';
+          tbl.style.marginBottom = Math.round(H0 * (oran - 1)) + 'px';
+        }
       }
-      tvSayfala();
+      tvBaslikHizala();
     }
 
     function tvYuksekligiAyarla() {
@@ -1711,29 +1629,37 @@
       if (!tvAktif) return;
       let t = e.target;
       let tag = t && t.tagName ? t.tagName.toUpperCase() : "";
-      if (tag === 'SELECT' || tag === 'INPUT' || tag === 'TEXTAREA') return;
+      if (tag === 'SELECT' || tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'BUTTON') return;
       if (document.getElementById('customModal').style.display === 'block') return;
 
+      let kap = document.getElementById('tableContainer');
+      if (!kap) return;
       let k = e.key;
-      let ileri = (k === 'ArrowRight' || k === 'ArrowDown' || k === 'PageDown' || k === 'ChannelUp' || e.keyCode === 427);
-      let geri = (k === 'ArrowLeft' || k === 'ArrowUp' || k === 'PageUp' || k === 'ChannelDown' || e.keyCode === 428);
-      if (!ileri && !geri) return;
 
-      e.preventDefault();
-      tvSayfaGoster(tvSayfaNo + (ileri ? 1 : -1));
-      tvDonguyuBaslat(); // elle gezinince süreyi sıfırla
+      // Yatay kaymayı tamamen engelle
+      if (k === 'ArrowLeft' || k === 'ArrowRight') { e.preventDefault(); kap.scrollLeft = 0; return; }
+
+      let adim = Math.max(60, Math.round(kap.clientHeight * 0.12));
+      let sayfa = Math.round(kap.clientHeight * 0.9);
+
+      if (k === 'ArrowDown') { e.preventDefault(); kap.scrollTop += adim; }
+      else if (k === 'ArrowUp') { e.preventDefault(); kap.scrollTop -= adim; }
+      else if (k === 'PageDown' || k === 'ChannelUp' || e.keyCode === 427) { e.preventDefault(); kap.scrollTop += sayfa; }
+      else if (k === 'PageUp' || k === 'ChannelDown' || e.keyCode === 428) { e.preventDefault(); kap.scrollTop -= sayfa; }
     }
 
     function tvBaslat() {
       try {
-        let s = parseInt(new URLSearchParams(window.location.search).get('sure'));
-        if (!isNaN(s) && s >= 3 && s <= 300) tvSayfaSaniye = s;
-      } catch (e) { }
-
-      try {
         let kn = parseInt(new URLSearchParams(window.location.search).get('kenar'));
         if (!isNaN(kn) && kn >= 0 && kn <= 80) document.body.style.setProperty('--tv-kenar', kn + 'px');
       } catch (e) { }
+
+      let kapKilit = document.getElementById('tableContainer');
+      if (kapKilit) {
+        kapKilit.addEventListener('scroll', function() {
+          if (tvAktif && kapKilit.scrollLeft) kapKilit.scrollLeft = 0;
+        });
+      }
 
       tvAktif = tvAlgila();
       tvModuUygula();
