@@ -1513,8 +1513,14 @@
     let tvAktif = false;
     let tvZamanlayici;
 
-    function tvDokunmatik() {
-      try { return ('ontouchstart' in window) || (navigator.maxTouchPoints > 0); } catch (e) { return false; }
+    // Telefon: dokunmatik var VE ekranın kısa kenarı küçük (telefonlar ~360-430 px, TV'ler 540 px ve üzeri).
+    // Yalnızca "dokunmatik var mı" bakmak yetmez: bazı TV tarayıcıları da dokunmatik varmış gibi yanıt verir.
+    function tvTelefon() {
+      try {
+        let kisa = Math.min(window.screen.width || 99999, window.screen.height || 99999);
+        let dokunmatik = ('ontouchstart' in window) || (navigator.maxTouchPoints > 0);
+        return dokunmatik && kisa <= 450;
+      } catch (e) { return false; }
     }
 
     function tvAlgila() {
@@ -1523,27 +1529,20 @@
         if (q === '1') return true;
         if (q === '0') return false;
       } catch (e) { }
-      // Dokunmatik ekranlı cihazlar (telefon/tablet) hiçbir zaman TV modunda açılmaz;
-      // daha önce kaydedilmiş TV seçimi de yok sayılır.
-      if (tvDokunmatik()) return false;
+      // Telefon hiçbir zaman TV modunda açılmaz; kaydedilmiş TV seçimi de yok sayılır.
+      if (tvTelefon()) return false;
       try {
         let k = localStorage.getItem('temettuTvMod');
         if (k === '1') return true;
         if (k === '0') return false;
       } catch (e) { }
       let ua = navigator.userAgent || "";
-      // Android box / Android TV: Android var ama dokunmatik ekran yok (telefon/tablette dokunmatik vardır)
-      try {
-        let dokunmatikVar = ('ontouchstart' in window) || (navigator.maxTouchPoints > 0);
-        if (/Android/i.test(ua) && !dokunmatikVar) return true;
-        if (/Android/i.test(ua) && !/Mobile/i.test(ua) && !/Tablet|Pad/i.test(ua)) return true;
-        // Kimliği masaüstüne çevrilmiş TV tarayıcıları: büyük ekran + dokunmatik yok + sanal imleç
-        let genisEkran = Math.max(window.screen.width || 0, window.innerWidth || 0) >= 1000;
-        let imlecYokVeyaSanal = !window.matchMedia('(pointer: fine)').matches || !window.matchMedia('(hover: hover)').matches;
-        if (genisEkran && !dokunmatikVar && imlecYokVeyaSanal) return true;
-      } catch (e) { }
       if (/Tizen|Web0S|WebOS|SMART-TV|SmartTV|SMART TV|NetCast|HbbTV|BRAVIA|VIDAA|AFTM|AFTT|AFTS|Android TV|GoogleTV|Google TV|Viera|AquosBrowser|Roku|Hisense|Philips|TCL|Large Screen|MiBOX|CrKey|TV Safari|Opera TV|Espial|SonyDTV|Tesla|Vestel|Arcelik|Beko|Grundig|Sunny|Skyworth|Xiaomi.*TV|AppleTV|Xbox|PlayStation|Silk/i.test(ua)) return true;
       try {
+        // Android box: Android var, telefon değil, birincil giriş dokunmatik (coarse) değil
+        let dokunmatikBirincil = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
+        if (/Android/i.test(ua) && !dokunmatikBirincil) return true;
+        if (/Android/i.test(ua) && !/Mobile/i.test(ua) && !/Tablet|Pad/i.test(ua)) return true;
         let genis = Math.max(window.screen.width || 0, window.innerWidth || 0) >= 1000;
         let fareYok = window.matchMedia && !window.matchMedia('(any-hover: hover)').matches && !window.matchMedia('(any-pointer: fine)').matches;
         let dokunmatikYok = !('ontouchstart' in window) && !(navigator.maxTouchPoints > 0);
@@ -1672,7 +1671,7 @@
 
       tvAktif = tvAlgila();
       let tvDugmeEl = document.getElementById('tvDugme');
-      if (tvDugmeEl && tvDokunmatik() && !tvAktif) tvDugmeEl.style.display = 'none';
+      if (tvDugmeEl && tvTelefon() && !tvAktif) tvDugmeEl.style.display = 'none';
       tvModuUygula();
       window.addEventListener('resize', function() {
         clearTimeout(tvZamanlayici);
