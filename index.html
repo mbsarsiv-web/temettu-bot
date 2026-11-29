@@ -18,6 +18,8 @@
     .header h2 { margin: 0; color: #202124; font-size: 18px; letter-spacing: 0.5px; }
     .update-text { font-size: 12px; color: #5f6368; font-weight: 500; letter-spacing: 0.5px; position: absolute; right: 0; display: flex; align-items: center; gap: 10px; }
 
+    #tvSayfaBilgi { display: none; position: absolute; left: 0; font-size: 12px; font-weight: 700; color: #1a73e8; letter-spacing: 0.4px; white-space: nowrap; }
+
     .ticker-wrap { background: #ffffff; margin: 6px 10px 0 10px; border-radius: 6px; box-shadow: 0 1px 4px rgba(0,0,0,0.05); overflow-x: auto; overflow-y: hidden; height: 26px; display: flex; align-items: center; border: 1px solid #e0e0e0; flex-shrink: 0; user-select: none; -webkit-overflow-scrolling: touch; }
     .ticker-wrap::-webkit-scrollbar { display: none; }
     .ticker-move { display: inline-block; white-space: nowrap; padding-left: 10px; font-size: 12px; color: #3c4043; }
@@ -113,6 +115,9 @@
     #modalOverlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); z-index: 9998; }
     .modal-btn { margin-top: 20px; padding: 10px 25px; background: #0f9d58; color: white; border: none; border-radius: 6px; font-size: 14px; font-weight: bold; cursor: pointer; font-family: 'Google Sans Text'; }
 
+    /* TV modunda sayfalama için gizlenen satırlar */
+    .tv-gizli { display: none !important; }
+
     @media (max-width: 799px) {
       .header-content { flex-direction: column; align-items: flex-start; gap: 4px; }
       .update-text { position: relative; width: 100%; justify-content: flex-start; margin-top: 2px; }
@@ -157,13 +162,15 @@
       .bar, .main-row, .main-row td:first-child, .info-icon { transition: none !important; }
       .bar:hover, .info-icon:hover { transform: none !important; }
     }
-    /* ===== SMART TV MODU ===== */
+    /* ===== SMART TV MODU (kaydırmasız, otomatik sayfalı tek ekran) ===== */
+    html.tv-html, body.tv-mode { overflow: hidden; }
     body.tv-mode { height: 100vh; max-height: 100vh; overflow: hidden; font-size: 100%; }
     body.tv-mode > * { flex-shrink: 0; }
     body.tv-mode .header { padding: 2px 12px; }
-    body.tv-mode .header-content { flex-direction: row; align-items: center; justify-content: center; gap: 0; min-height: 20px; }
+    body.tv-mode .header-content { flex-direction: row; align-items: center; justify-content: center; gap: 0; min-height: 20px; max-width: none; }
     body.tv-mode .header h2 { font-size: 16px; }
     body.tv-mode .update-text { position: absolute; right: 0; width: auto; margin-top: 0; font-size: 11px; }
+    body.tv-mode #tvSayfaBilgi { display: block; }
     body.tv-mode .ticker-wrap { margin: 3px 6px 0 6px; height: 22px; }
     body.tv-mode .toolbar { margin: 3px 6px 0 6px; padding: 3px 8px; gap: 5px; flex-wrap: nowrap !important; overflow: hidden; }
     body.tv-mode .toolbar select { flex: 1 1 0% !important; min-width: 0; font-size: 11px; padding: 4px 3px; }
@@ -173,15 +180,17 @@
     body.tv-mode .icon-btn { padding: 4px 8px; }
     body.tv-mode .chip-row { margin: 3px 8px 0 8px; }
     body.tv-mode .chip { padding: 2px 8px; font-size: 10px; }
-    body.tv-mode .table-container { flex: 1 1 0; min-height: 0; margin: 4px 6px; padding-bottom: 0; overflow: auto; }
+    body.tv-mode .table-container { flex: 1 1 0; min-height: 0; margin: 4px 6px; padding-bottom: 0; overflow: hidden; }
     body.tv-mode .info-icon { display: none; }
+    body.tv-mode .expand-row, body.tv-mode .expand-row.active { display: none !important; }
+    body.tv-mode .main-row { cursor: default; }
     body.tv-mode td, body.tv-mode th { padding: 3px 3px !important; font-size: 11px !important; }
     body.tv-mode td:first-child, body.tv-mode .arz-yili { font-size: 12px !important; }
     body.tv-mode thead tr:nth-child(1) th { font-size: 13px !important; padding: 4px 2px !important; }
     body.tv-mode .yog-badge { padding: 1px 8px; font-size: 11px; }
     body.tv-mode .tbh-header-col { width: auto !important; }
     body.tv-mode .bar, body.tv-mode .main-row, body.tv-mode .main-row td:first-child, body.tv-mode .sparkline div { transition: none !important; }
-    body.tv-mode .main-row:focus { background-color: #e5f2e0; outline: 3px solid #1a73e8; outline-offset: -3px; }
+    body.tv-mode .main-row:focus { background-color: #f1f8f3; outline: none; }
   </style>
 </head>
 <body>
@@ -196,6 +205,7 @@
 
   <div class="header">
     <div class="header-content">
+      <div id="tvSayfaBilgi"></div>
       <h2>TEMETTÜ ANALİZ</h2>
       <div id="updateDate" class="update-text">
         <span id="updateDateText">(SON GÜNCELLEME: Yükleniyor...)</span>
@@ -376,6 +386,7 @@
     }
 
     function toggleRow(rowId, rowEl) {
+      if (tvAktif) return; // TV modunda detay satırı açılmaz (tek ekrana sığma)
       let row = document.getElementById(rowId);
       if (row) {
         row.classList.toggle("active");
@@ -1391,6 +1402,9 @@
       
       chipleriCiz();
       kpiGuncelle();
+
+      // TV modunda filtre/sıralama değişince yeniden sığdır ve sayfala
+      if (tvAktif) tvSigdir();
     }
 
     function tarihiYazdir(tarih) {
@@ -1488,8 +1502,17 @@
     }
 
     // ===== SMART TV MODU =====
+    // Kaydırma yok: tablo genişliğe zoom ile sığdırılır, yüksekliğe sığan satır
+    // sayısı kadar hisse bir "sayfa" olarak gösterilir ve sayfalar otomatik döner.
+    // Uzaktan kumanda: ◀ ▶ (veya ▲ ▼ / CH+ CH-) ile sayfa değişir.
+    // URL: ?tv=1 zorla aç, ?tv=0 kapat, ?sure=15 sayfa süresi (saniye).
     let tvAktif = false;
     let tvZamanlayici;
+    let tvSayfaNo = 0;
+    let tvSayfaBoyut = 10;
+    let tvSayfaListe = [];
+    let tvDonguZaman = null;
+    let tvSayfaSaniye = 12;
 
     function tvAlgila() {
       try {
@@ -1520,6 +1543,85 @@
       });
     }
 
+    function tvSayfaTumunuGoster() {
+      document.querySelectorAll('#tabloGovdesi tr.main-row.tv-gizli').forEach(function(r) {
+        r.classList.remove('tv-gizli');
+      });
+    }
+
+    function tvSayfaBilgiYaz(metin) {
+      let el = document.getElementById('tvSayfaBilgi');
+      if (el) el.innerText = metin;
+    }
+
+    function tvSayfaGoster(no) {
+      if (!tvSayfaListe.length) return;
+      let toplam = Math.max(1, Math.ceil(tvSayfaListe.length / tvSayfaBoyut));
+      no = ((no % toplam) + toplam) % toplam;
+      tvSayfaNo = no;
+      for (let i = 0; i < tvSayfaListe.length; i++) {
+        let hedefSayfa = Math.floor(i / tvSayfaBoyut);
+        tvSayfaListe[i].classList.toggle('tv-gizli', hedefSayfa !== no);
+      }
+      tvSayfaBilgiYaz('◀ Sayfa ' + (no + 1) + ' / ' + toplam + ' ▶ · ' + tvSayfaListe.length + ' hisse');
+    }
+
+    function tvDonguyuBaslat() {
+      clearInterval(tvDonguZaman);
+      tvDonguZaman = null;
+      let toplam = Math.ceil(tvSayfaListe.length / tvSayfaBoyut);
+      if (!tvAktif || toplam <= 1) return;
+      tvDonguZaman = setInterval(function() {
+        tvSayfaGoster(tvSayfaNo + 1);
+      }, tvSayfaSaniye * 1000);
+    }
+
+    function tvSayfala() {
+      tvSayfaTumunuGoster();
+      clearInterval(tvDonguZaman);
+      tvDonguZaman = null;
+      tvSayfaListe = [];
+
+      if (!tvAktif) { tvSayfaBilgiYaz(''); return; }
+
+      let kap = document.getElementById('tableContainer');
+      let tbl = kap ? kap.querySelector('table') : null;
+      let govde = document.getElementById('tabloGovdesi');
+      if (!tbl || !govde) return;
+
+      tvSayfaListe = Array.from(govde.querySelectorAll('tr.main-row')).filter(function(r) {
+        return r.style.display !== 'none';
+      });
+      if (tvSayfaListe.length === 0) { tvSayfaBilgiYaz('Sonuç yok'); return; }
+
+      // Sığan satır sayısını ölç (hepsi görünürken ölçülür)
+      let thead = tbl.querySelector('thead');
+      let basYuk = thead ? thead.getBoundingClientRect().height : 0;
+      let ornek = tvSayfaListe.slice(0, 20);
+      let satirYuk = 0;
+      ornek.forEach(function(r) {
+        let h = r.getBoundingClientRect().height;
+        if (h > satirYuk) satirYuk = h;
+      });
+      if (satirYuk <= 0) satirYuk = 24;
+
+      let kullanilabilir = kap.clientHeight - basYuk - 2;
+      let boyut = Math.max(1, Math.floor(kullanilabilir / satirYuk));
+      boyut = Math.min(boyut, tvSayfaListe.length);
+      tvSayfaBoyut = boyut;
+      tvSayfaGoster(0);
+
+      // Doğrulama: taşma varsa satır sayısını azalt
+      let guvenlik = 0;
+      while (kap.scrollHeight > kap.clientHeight + 1 && tvSayfaBoyut > 1 && guvenlik < 60) {
+        tvSayfaBoyut--;
+        tvSayfaGoster(0);
+        guvenlik++;
+      }
+
+      tvDonguyuBaslat();
+    }
+
     function tvSigdir() {
       let kap = document.getElementById('tableContainer');
       let tbl = kap ? kap.querySelector('table') : null;
@@ -1528,10 +1630,14 @@
       if (!tvAktif) {
         tbl.style.zoom = '';
         tbl.style.width = '';
+        tvSayfaTumunuGoster();
+        tvSayfaBilgiYaz('');
         tvBaslikHizala();
         return;
       }
 
+      // Genişlik hesabı tüm satırlar görünürken yapılır (sayfalar arası sıçrama olmasın)
+      tvSayfaTumunuGoster();
       tbl.style.zoom = 1;
       tbl.style.width = 'auto';
       let gerekli = tbl.offsetWidth;
@@ -1542,20 +1648,45 @@
         tbl.style.zoom = oran.toFixed(3);
       }
       tvBaslikHizala();
+      tvSayfala();
     }
 
     function tvModuUygula() {
       document.body.classList.toggle('tv-mode', tvAktif);
+      document.documentElement.classList.toggle('tv-html', tvAktif);
       tvSigdir();
     }
 
+    function tvTusDinle(e) {
+      if (!tvAktif) return;
+      let t = e.target;
+      let tag = t && t.tagName ? t.tagName.toUpperCase() : "";
+      if (tag === 'SELECT' || tag === 'INPUT' || tag === 'TEXTAREA') return;
+      if (document.getElementById('customModal').style.display === 'block') return;
+
+      let k = e.key;
+      let ileri = (k === 'ArrowRight' || k === 'ArrowDown' || k === 'PageDown' || k === 'ChannelUp' || e.keyCode === 427);
+      let geri = (k === 'ArrowLeft' || k === 'ArrowUp' || k === 'PageUp' || k === 'ChannelDown' || e.keyCode === 428);
+      if (!ileri && !geri) return;
+
+      e.preventDefault();
+      tvSayfaGoster(tvSayfaNo + (ileri ? 1 : -1));
+      tvDonguyuBaslat(); // elle gezinince süreyi sıfırla
+    }
+
     function tvBaslat() {
+      try {
+        let s = parseInt(new URLSearchParams(window.location.search).get('sure'));
+        if (!isNaN(s) && s >= 3 && s <= 300) tvSayfaSaniye = s;
+      } catch (e) { }
+
       tvAktif = tvAlgila();
       tvModuUygula();
       window.addEventListener('resize', function() {
         clearTimeout(tvZamanlayici);
         tvZamanlayici = setTimeout(tvSigdir, 150);
       });
+      document.addEventListener('keydown', tvTusDinle);
       if (document.fonts && document.fonts.ready) { document.fonts.ready.then(tvSigdir); }
     }
 
