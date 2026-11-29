@@ -2,8 +2,9 @@ name: Haftalık Temettü Verisi Çek
 
 on:
   schedule:
-    # Her cumartesi 21:00 UTC (Türkiye saatiyle pazar 00:00)
-    - cron: '0 21 * * 6'
+    # Her cumartesi 20:17 UTC (Türkiye saatiyle cumartesi 23:17)
+    # Tam saat başı yerine 17. dakika seçildi: GitHub'da tam saatlerde zamanlanmış işler daha çok gecikiyor.
+    - cron: '17 20 * * 6'
   workflow_dispatch:
 
 jobs:
@@ -12,10 +13,10 @@ jobs:
 
     steps:
     - name: Repoyu Klonla
-      uses: actions/checkout@v4
+      uses: actions/checkout@v5
 
     - name: Python Kurulumu
-      uses: actions/setup-python@v5
+      uses: actions/setup-python@v6
       with:
         python-version: '3.10'
 
