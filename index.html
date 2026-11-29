@@ -164,8 +164,9 @@
       .bar:hover, .info-icon:hover { transform: none !important; }
     }
     /* ===== SMART TV MODU (kaydırmasız, otomatik sayfalı tek ekran) ===== */
-    html.tv-html, body.tv-mode { overflow: hidden; }
-    body.tv-mode { height: 100vh; max-height: 100vh; overflow: hidden; font-size: 100%; box-sizing: border-box; padding: 0 var(--tv-kenar, 4px) var(--tv-kenar, 4px) var(--tv-kenar, 4px); }
+    html.tv-html { overflow-x: hidden; overflow-y: auto; scrollbar-width: none; -ms-overflow-style: none; }
+    html.tv-html::-webkit-scrollbar { display: none; width: 0; height: 0; }
+    body.tv-mode { min-height: 100vh; height: auto; overflow: visible; font-size: 100%; box-sizing: border-box; padding: 0 var(--tv-kenar, 4px) var(--tv-kenar, 4px) var(--tv-kenar, 4px); }
     body.tv-mode .header { position: static; }
     body.tv-mode .header-sol { position: absolute; }
     body.tv-mode table { width: max-content; transform-origin: 0 0; }
@@ -185,8 +186,7 @@
     body.tv-mode .icon-btn { padding: 4px 8px; }
     body.tv-mode .chip-row { margin: 3px 8px 0 8px; }
     body.tv-mode .chip { padding: 2px 8px; font-size: 10px; }
-    body.tv-mode .table-container { flex: 1 1 0; min-height: 0; margin: 4px 6px; padding-bottom: 0; overflow-x: hidden; overflow-y: auto; scrollbar-width: none; -ms-overflow-style: none; }
-    body.tv-mode .table-container::-webkit-scrollbar { display: none; width: 0; height: 0; }
+    body.tv-mode .table-container { flex: 0 0 auto; margin: 4px 6px 16px 6px; padding-bottom: 0; overflow: visible; }
     body.tv-mode .info-icon { display: none; }
     body.tv-mode td, body.tv-mode th { padding: 3px 3px !important; font-size: 11px !important; }
     body.tv-mode td:first-child, body.tv-mode .arz-yili { font-size: 12px !important; }
@@ -1508,7 +1508,7 @@
 
     // ===== SMART TV MODU =====
     // Sayfalama yok: tablo ekran genişliğine ölçeklenir (yana kayma yok),
-    // yalnızca aşağı/yukarı kaydırılır. Kumanda: ▲ ▼ kaydırır, ◀ ▶ yok sayılır.
+    // tüm sayfa aşağı/yukarı kayar (imleç her yerdeyken kayar). Kumanda: ▲ ▼ kaydırır, ◀ ▶ yok sayılır.
     // URL: ?tv=1 zorla aç, ?tv=0 kapat, ?kenar=20 ekran kenar boşluğu (px).
     let tvAktif = false;
     let tvZamanlayici;
@@ -1600,14 +1600,9 @@
     }
 
     function tvYuksekligiAyarla() {
-      if (tvAktif) {
-        let h = window.innerHeight || document.documentElement.clientHeight;
-        document.body.style.height = h + 'px';
-        document.body.style.maxHeight = h + 'px';
-      } else {
-        document.body.style.height = '';
-        document.body.style.maxHeight = '';
-      }
+      // Sayfa doğal akışta kayar; sabit yükseklik kullanılmaz
+      document.body.style.height = '';
+      document.body.style.maxHeight = '';
     }
 
     function tvModuUygula() {
@@ -1635,20 +1630,20 @@
       if (tag === 'SELECT' || tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'BUTTON') return;
       if (document.getElementById('customModal').style.display === 'block') return;
 
-      let kap = document.getElementById('tableContainer');
-      if (!kap) return;
       let k = e.key;
+      let yuk = window.innerHeight || document.documentElement.clientHeight;
 
       // Yatay kaymayı tamamen engelle
-      if (k === 'ArrowLeft' || k === 'ArrowRight') { e.preventDefault(); kap.scrollLeft = 0; return; }
+      if (k === 'ArrowLeft' || k === 'ArrowRight') { e.preventDefault(); window.scrollTo(0, window.scrollY); return; }
 
-      let adim = Math.max(60, Math.round(kap.clientHeight * 0.12));
-      let sayfa = Math.round(kap.clientHeight * 0.9);
+      let adim = Math.max(60, Math.round(yuk * 0.12));
+      let sayfa = Math.round(yuk * 0.9);
 
-      if (k === 'ArrowDown') { e.preventDefault(); kap.scrollTop += adim; }
-      else if (k === 'ArrowUp') { e.preventDefault(); kap.scrollTop -= adim; }
-      else if (k === 'PageDown' || k === 'ChannelUp' || e.keyCode === 427) { e.preventDefault(); kap.scrollTop += sayfa; }
-      else if (k === 'PageUp' || k === 'ChannelDown' || e.keyCode === 428) { e.preventDefault(); kap.scrollTop -= sayfa; }
+      if (k === 'ArrowDown') { e.preventDefault(); window.scrollBy(0, adim); }
+      else if (k === 'ArrowUp') { e.preventDefault(); window.scrollBy(0, -adim); }
+      else if (k === 'PageDown' || k === 'ChannelUp' || e.keyCode === 427) { e.preventDefault(); window.scrollBy(0, sayfa); }
+      else if (k === 'PageUp' || k === 'ChannelDown' || e.keyCode === 428) { e.preventDefault(); window.scrollBy(0, -sayfa); }
+      else if (k === 'Home') { e.preventDefault(); window.scrollTo(0, 0); }
     }
 
     function tvBaslat() {
@@ -1663,6 +1658,10 @@
           if (tvAktif && kapKilit.scrollLeft) kapKilit.scrollLeft = 0;
         });
       }
+
+      window.addEventListener('scroll', function() {
+        if (tvAktif && window.scrollX) window.scrollTo(0, window.scrollY);
+      }, { passive: true });
 
       tvAktif = tvAlgila();
       tvModuUygula();
