@@ -1513,12 +1513,19 @@
     let tvAktif = false;
     let tvZamanlayici;
 
+    function tvDokunmatik() {
+      try { return ('ontouchstart' in window) || (navigator.maxTouchPoints > 0); } catch (e) { return false; }
+    }
+
     function tvAlgila() {
       try {
         let q = new URLSearchParams(window.location.search).get('tv');
         if (q === '1') return true;
         if (q === '0') return false;
       } catch (e) { }
+      // Dokunmatik ekranlı cihazlar (telefon/tablet) hiçbir zaman TV modunda açılmaz;
+      // daha önce kaydedilmiş TV seçimi de yok sayılır.
+      if (tvDokunmatik()) return false;
       try {
         let k = localStorage.getItem('temettuTvMod');
         if (k === '1') return true;
@@ -1664,6 +1671,8 @@
       }, { passive: true });
 
       tvAktif = tvAlgila();
+      let tvDugmeEl = document.getElementById('tvDugme');
+      if (tvDugmeEl && tvDokunmatik() && !tvAktif) tvDugmeEl.style.display = 'none';
       tvModuUygula();
       window.addEventListener('resize', function() {
         clearTimeout(tvZamanlayici);
