@@ -3,36 +3,35 @@
     "cikan_hisse": [],
     "duzeltilen_bolunme": [],
     "duzeltilen_temettu": [],
-    "fiyat_guncellenen": 602,
+    "fiyat_guncellenen": 617,
     "hisse_sayisi_eski": 629,
     "hisse_sayisi_yeni": 629,
     "sektor": [],
-    "silinen_bolunme": [
+    "silinen_bolunme": [],
+    "silinen_temettu": [],
+    "yeni_bolunme": [
       [
         "PKART",
         20261127,
         1218.6813
       ]
     ],
-    "silinen_temettu": [
-      [
-        "FROTO",
-        20261125,
-        3.07
-      ]
-    ],
-    "yeni_bolunme": [],
     "yeni_hisse": [],
     "yeni_temettu": [
       [
-        "FROTO",
-        20261126,
-        3.07
+        "ARDYZ",
+        20261228,
+        0.023272
+      ],
+      [
+        "OYAKC",
+        20261207,
+        0.5
       ]
     ]
   },
   "hisse_sayisi": 629,
-  "is_yatirim_guncelleme": "2026-11-29T14:44:40Z",
-  "onceki_guncelleme": "2026-11-25T14:29:21Z",
+  "is_yatirim_guncelleme": "2026-12-06T14:53:01Z",
+  "onceki_guncelleme": "2026-11-29T14:44:40Z",
   "son_temettu_kaydi": "10.05.2027"
 }
