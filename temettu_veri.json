@@ -1,7 +1,7 @@
 {
   "A1CAP": {
     "bolunmeler": "20250218:400",
-    "fiyat": 2.64,
+    "fiyat": 2.46,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Investment Managers",
@@ -13,7 +13,7 @@
   },
   "A1YEN": {
     "bolunmeler": "20260508:990.9091",
-    "fiyat": 1.35,
+    "fiyat": 1.24,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Alternative Power Generation",
@@ -25,7 +25,7 @@
   },
   "AAGYO": {
     "bolunmeler": "",
-    "fiyat": 7.09,
+    "fiyat": 6.84,
     "hisse_basi_tl": 0.428,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Development",
@@ -39,7 +39,7 @@
   },
   "ACSEL": {
     "bolunmeler": "",
-    "fiyat": 75.85,
+    "fiyat": 83.6,
     "hisse_basi_tl": 0.2,
     "odeme_sayisi": 1,
     "sanayi": "Chemicals: Specialty",
@@ -53,7 +53,7 @@
   },
   "ADEL": {
     "bolunmeler": "20240904:1000",
-    "fiyat": 19.02,
+    "fiyat": 17.88,
     "hisse_basi_tl": 0.5773,
     "odeme_sayisi": 1,
     "sanayi": "Recreational Products",
@@ -67,7 +67,7 @@
   },
   "ADESE": {
     "bolunmeler": "20251021:400",
-    "fiyat": 0.47,
+    "fiyat": 0.44,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Real Estate Development",
@@ -79,7 +79,7 @@
   },
   "ADGYO": {
     "bolunmeler": "20260112:85.8544",
-    "fiyat": 45.88,
+    "fiyat": 46.92,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Financial Conglomerates",
@@ -91,7 +91,7 @@
   },
   "AEFES": {
     "bolunmeler": "20250626:900",
-    "fiyat": 15.43,
+    "fiyat": 15.22,
     "hisse_basi_tl": 0.3395,
     "odeme_sayisi": 2,
     "sanayi": "Beverages: Non-Alcoholic",
@@ -106,7 +106,7 @@
   },
   "AFYON": {
     "bolunmeler": "",
-    "fiyat": 10.72,
+    "fiyat": 10.48,
     "hisse_basi_tl": 1.5,
     "odeme_sayisi": 1,
     "sanayi": "Construction Materials",
@@ -120,7 +120,7 @@
   },
   "AGESA": {
     "bolunmeler": "20181217:52.5424",
-    "fiyat": 204.0,
+    "fiyat": 205.9,
     "hisse_basi_tl": 6.9444,
     "odeme_sayisi": 1,
     "sanayi": "Life/Health Insurance",
@@ -134,7 +134,7 @@
   },
   "AGHOL": {
     "bolunmeler": "20180207:52.2091,20250806:900",
-    "fiyat": 24.14,
+    "fiyat": 23.94,
     "hisse_basi_tl": 0.6981,
     "odeme_sayisi": 1,
     "sanayi": "Beverages: Non-Alcoholic",
@@ -148,7 +148,7 @@
   },
   "AGROT": {
     "bolunmeler": "20260107:100",
-    "fiyat": 1.06,
+    "fiyat": 1.02,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Packaged Software",
@@ -160,7 +160,7 @@
   },
   "AGYO": {
     "bolunmeler": "",
-    "fiyat": 5.45,
+    "fiyat": 5.5,
     "hisse_basi_tl": 0.1,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Investment Trusts",
@@ -174,7 +174,7 @@
   },
   "AHGAZ": {
     "bolunmeler": "20230606:1150",
-    "fiyat": 42.22,
+    "fiyat": 46.82,
     "hisse_basi_tl": 0.0577,
     "odeme_sayisi": 1,
     "sanayi": "Gas Distributors",
@@ -188,7 +188,7 @@
   },
   "AHSGY": {
     "bolunmeler": "20251201:270",
-    "fiyat": 7.33,
+    "fiyat": 7.23,
     "hisse_basi_tl": 0.0762,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Development",
@@ -202,7 +202,7 @@
   },
   "AKBNK": {
     "bolunmeler": "",
-    "fiyat": 59.95,
+    "fiyat": 57.95,
     "hisse_basi_tl": 2.2018,
     "odeme_sayisi": 1,
     "sanayi": "Regional Banks",
@@ -216,7 +216,7 @@
   },
   "AKCNS": {
     "bolunmeler": "",
-    "fiyat": 169.5,
+    "fiyat": 161.1,
     "hisse_basi_tl": 1.8804,
     "odeme_sayisi": 1,
     "sanayi": "Construction Materials",
@@ -230,7 +230,7 @@
   },
   "AKENR": {
     "bolunmeler": "",
-    "fiyat": 6.56,
+    "fiyat": 7.34,
     "hisse_basi_tl": 0.2683,
     "odeme_sayisi": 1,
     "sanayi": "Electric Utilities",
@@ -244,7 +244,7 @@
   },
   "AKFGY": {
     "bolunmeler": "20210112:7.9889,20210210:12.7226,20211207:44.4444",
-    "fiyat": 2.05,
+    "fiyat": 1.95,
     "hisse_basi_tl": 0.0137,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Investment Trusts",
@@ -258,7 +258,7 @@
   },
   "AKFIS": {
     "bolunmeler": "20260818:500",
-    "fiyat": 16.1,
+    "fiyat": 17.23,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Engineering & Construction",
@@ -270,7 +270,7 @@
   },
   "AKFYE": {
     "bolunmeler": "20241129:17.8076,20260921:500",
-    "fiyat": 2.69,
+    "fiyat": 2.66,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Alternative Power Generation",
@@ -282,7 +282,7 @@
   },
   "AKGRT": {
     "bolunmeler": "20220324:100",
-    "fiyat": 4.26,
+    "fiyat": 4.19,
     "hisse_basi_tl": 1.0,
     "odeme_sayisi": 2,
     "sanayi": "Multi-Line Insurance",
@@ -297,7 +297,7 @@
   },
   "AKHAN": {
     "bolunmeler": "",
-    "fiyat": 24.04,
+    "fiyat": 25.58,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Agricultural Commodities/Milling",
@@ -309,7 +309,7 @@
   },
   "AKMGY": {
     "bolunmeler": "",
-    "fiyat": 182.6,
+    "fiyat": 179.0,
     "hisse_basi_tl": 16.06,
     "odeme_sayisi": 2,
     "sanayi": "Real Estate Investment Trusts",
@@ -324,7 +324,7 @@
   },
   "AKSA": {
     "bolunmeler": "20200212:75,20240724:1100",
-    "fiyat": 11.42,
+    "fiyat": 10.2,
     "hisse_basi_tl": 0.58,
     "odeme_sayisi": 1,
     "sanayi": "Textiles",
@@ -338,7 +338,7 @@
   },
   "AKSEN": {
     "bolunmeler": "20211007:100",
-    "fiyat": 63.7,
+    "fiyat": 62.2,
     "hisse_basi_tl": 1.3047,
     "odeme_sayisi": 1,
     "sanayi": "Electric Utilities",
@@ -352,7 +352,7 @@
   },
   "AKSGY": {
     "bolunmeler": "20200630:28.9724,20241016:200",
-    "fiyat": 8.36,
+    "fiyat": 8.27,
     "hisse_basi_tl": 0.4555,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Investment Trusts",
@@ -366,7 +366,7 @@
   },
   "AKSUE": {
     "bolunmeler": "",
-    "fiyat": 12.14,
+    "fiyat": 11.68,
     "hisse_basi_tl": 0.1176,
     "odeme_sayisi": 1,
     "sanayi": "Alternative Power Generation",
@@ -380,7 +380,7 @@
   },
   "AKYHO": {
     "bolunmeler": "20181009:11.7973",
-    "fiyat": 1.51,
+    "fiyat": 1.52,
     "hisse_basi_tl": 0.0131,
     "odeme_sayisi": 1,
     "sanayi": "Miscellaneous Commercial Services",
@@ -394,7 +394,7 @@
   },
   "ALARK": {
     "bolunmeler": "20180914:94.6596",
-    "fiyat": 105.2,
+    "fiyat": 109.4,
     "hisse_basi_tl": 3.185,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Development",
@@ -408,7 +408,7 @@
   },
   "ALBRK": {
     "bolunmeler": "",
-    "fiyat": 7.85,
+    "fiyat": 7.09,
     "hisse_basi_tl": 0.2618,
     "odeme_sayisi": 1,
     "sanayi": "Major Banks",
@@ -422,7 +422,7 @@
   },
   "ALBTN": {
     "bolunmeler": "",
-    "fiyat": 20.98,
+    "fiyat": 19.98,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Construction Materials",
@@ -434,7 +434,7 @@
   },
   "ALCAR": {
     "bolunmeler": "",
-    "fiyat": 557.5,
+    "fiyat": 573.0,
     "hisse_basi_tl": 63.2175,
     "odeme_sayisi": 1,
     "sanayi": "Building Products",
@@ -448,7 +448,7 @@
   },
   "ALCTL": {
     "bolunmeler": "",
-    "fiyat": 64.0,
+    "fiyat": 61.65,
     "hisse_basi_tl": 0.7,
     "odeme_sayisi": 1,
     "sanayi": "Telecommunications Equipment",
@@ -462,7 +462,7 @@
   },
   "ALFAS": {
     "bolunmeler": "20230829:700",
-    "fiyat": 22.1,
+    "fiyat": 21.72,
     "hisse_basi_tl": 0.163,
     "odeme_sayisi": 1,
     "sanayi": "Alternative Power Generation",
@@ -476,7 +476,7 @@
   },
   "ALGYO": {
     "bolunmeler": "20200225:504.6497,20230615:125,20240913:100,20260115:600",
-    "fiyat": 2.57,
+    "fiyat": 2.53,
     "hisse_basi_tl": 0.05,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Investment Trusts",
@@ -504,7 +504,7 @@
   },
   "ALKIM": {
     "bolunmeler": "20200507:506.6734,20241209:100",
-    "fiyat": 10.17,
+    "fiyat": 10.91,
     "hisse_basi_tl": 0.9259,
     "odeme_sayisi": 1,
     "sanayi": "Pulp & Paper",
@@ -518,7 +518,7 @@
   },
   "ALKLC": {
     "bolunmeler": "",
-    "fiyat": 27.96,
+    "fiyat": 28.78,
     "hisse_basi_tl": 0.0326,
     "odeme_sayisi": 4,
     "sanayi": "Food: Meat/Fish/Dairy",
@@ -535,7 +535,7 @@
   },
   "ALTNY": {
     "bolunmeler": "20251226:325",
-    "fiyat": 10.21,
+    "fiyat": 10.63,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Aerospace & Defense",
@@ -547,7 +547,7 @@
   },
   "ALVES": {
     "bolunmeler": "20260120:900",
-    "fiyat": 0.47,
+    "fiyat": 0.44,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Electrical Products",
@@ -559,7 +559,7 @@
   },
   "ANELE": {
     "bolunmeler": "20201020:81.8182",
-    "fiyat": 9.06,
+    "fiyat": 11.03,
     "hisse_basi_tl": 0.0081,
     "odeme_sayisi": 1,
     "sanayi": "Engineering & Construction",
@@ -573,7 +573,7 @@
   },
   "ANGEN": {
     "bolunmeler": "20230518:100",
-    "fiyat": 5.53,
+    "fiyat": 5.71,
     "hisse_basi_tl": 1.1916,
     "odeme_sayisi": 1,
     "sanayi": "Biotechnology",
@@ -587,7 +587,7 @@
   },
   "ANHYT": {
     "bolunmeler": "",
-    "fiyat": 80.9,
+    "fiyat": 82.15,
     "hisse_basi_tl": 8.1395,
     "odeme_sayisi": 1,
     "sanayi": "Life/Health Insurance",
@@ -601,7 +601,7 @@
   },
   "ANSGR": {
     "bolunmeler": "20250813:300",
-    "fiyat": 20.74,
+    "fiyat": 20.38,
     "hisse_basi_tl": 1.375,
     "odeme_sayisi": 1,
     "sanayi": "Property/Casualty Insurance",
@@ -615,7 +615,7 @@
   },
   "ARASE": {
     "bolunmeler": "20230703:273.1343",
-    "fiyat": 53.35,
+    "fiyat": 51.1,
     "hisse_basi_tl": 2.0,
     "odeme_sayisi": 1,
     "sanayi": "Electric Utilities",
@@ -629,7 +629,7 @@
   },
   "ARCLK": {
     "bolunmeler": "",
-    "fiyat": 63.7,
+    "fiyat": 60.3,
     "hisse_basi_tl": 2.6638,
     "odeme_sayisi": 1,
     "sanayi": "Electronics/Appliances",
@@ -643,21 +643,21 @@
   },
   "ARDYZ": {
     "bolunmeler": "20200305:8.5227,20211201:612.0419,20260113:89.573",
-    "fiyat": 45.84,
-    "hisse_basi_tl": 0.0324,
+    "fiyat": 41.48,
+    "hisse_basi_tl": 0.0233,
     "odeme_sayisi": 1,
     "sanayi": "Packaged Software",
     "sektor": "Technology Services",
-    "tarih": "17.11.2025",
+    "tarih": "28.12.2026",
     "tarihler": [
-      "17.11.2025"
+      "28.12.2026"
     ],
-    "temettuler": "20200901:0.064925,20211230:0.002,20221215:0.0066,20231225:0.015294,20240703:0.022412,20251117:0.032448",
-    "yil": 2025
+    "temettuler": "20200901:0.064925,20211230:0.002,20221215:0.0066,20231225:0.015294,20240703:0.022412,20251117:0.032448,20261228:0.023272",
+    "yil": 2026
   },
   "ARENA": {
     "bolunmeler": "20210702:212.5",
-    "fiyat": 10.23,
+    "fiyat": 10.25,
     "hisse_basi_tl": 0.1037,
     "odeme_sayisi": 1,
     "sanayi": "Electronics Distributors",
@@ -671,7 +671,7 @@
   },
   "ARFYE": {
     "bolunmeler": "",
-    "fiyat": 11.71,
+    "fiyat": 12.49,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Alternative Power Generation",
@@ -683,7 +683,7 @@
   },
   "ARMGD": {
     "bolunmeler": "",
-    "fiyat": 74.4,
+    "fiyat": 66.5,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Food: Major Diversified",
@@ -695,7 +695,7 @@
   },
   "ARSAN": {
     "bolunmeler": "20210507:80.6589,20220112:33.6271,20250825:761.8267",
-    "fiyat": 3.07,
+    "fiyat": 3.06,
     "hisse_basi_tl": 0.1,
     "odeme_sayisi": 1,
     "sanayi": "Textiles",
@@ -709,7 +709,7 @@
   },
   "ARTMS": {
     "bolunmeler": "",
-    "fiyat": 21.82,
+    "fiyat": 23.38,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Specialty Stores",
@@ -721,7 +721,7 @@
   },
   "ARZUM": {
     "bolunmeler": "20250226:831.3878",
-    "fiyat": 0.88,
+    "fiyat": 0.85,
     "hisse_basi_tl": 0.4657,
     "odeme_sayisi": 1,
     "sanayi": "Wholesale Distributors",
@@ -735,7 +735,7 @@
   },
   "ASELS": {
     "bolunmeler": "20180605:14,20200805:100,20230825:100",
-    "fiyat": 332.0,
+    "fiyat": 335.75,
     "hisse_basi_tl": 0.4276,
     "odeme_sayisi": 1,
     "sanayi": "Aerospace & Defense",
@@ -763,7 +763,7 @@
   },
   "ASTOR": {
     "bolunmeler": "",
-    "fiyat": 160.9,
+    "fiyat": 161.9,
     "hisse_basi_tl": 2.1911,
     "odeme_sayisi": 1,
     "sanayi": "Electrical Products",
@@ -777,7 +777,7 @@
   },
   "ASUZU": {
     "bolunmeler": "20240115:200",
-    "fiyat": 35.26,
+    "fiyat": 41.32,
     "hisse_basi_tl": 2.381,
     "odeme_sayisi": 1,
     "sanayi": "Motor Vehicles",
@@ -791,7 +791,7 @@
   },
   "ATAGY": {
     "bolunmeler": "",
-    "fiyat": 6.74,
+    "fiyat": 6.1,
     "hisse_basi_tl": 0.0307,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Investment Trusts",
@@ -805,7 +805,7 @@
   },
   "ATAKP": {
     "bolunmeler": "",
-    "fiyat": 33.42,
+    "fiyat": 31.72,
     "hisse_basi_tl": 0.7,
     "odeme_sayisi": 1,
     "sanayi": "Food: Specialty/Candy",
@@ -819,7 +819,7 @@
   },
   "ATATP": {
     "bolunmeler": "20220915:150",
-    "fiyat": 177.0,
+    "fiyat": 173.5,
     "hisse_basi_tl": 1.0,
     "odeme_sayisi": 1,
     "sanayi": "Packaged Software",
@@ -833,7 +833,7 @@
   },
   "ATATR": {
     "bolunmeler": "",
-    "fiyat": 4.44,
+    "fiyat": 4.24,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Other Consumer Services",
@@ -845,7 +845,7 @@
   },
   "ATEKS": {
     "bolunmeler": "",
-    "fiyat": 59.85,
+    "fiyat": 63.5,
     "hisse_basi_tl": 0.35,
     "odeme_sayisi": 1,
     "sanayi": "Textiles",
@@ -859,7 +859,7 @@
   },
   "ATLAS": {
     "bolunmeler": "",
-    "fiyat": 4.27,
+    "fiyat": 4.02,
     "hisse_basi_tl": 0.0288,
     "odeme_sayisi": 1,
     "sanayi": "Investment Trusts/Mutual Funds",
@@ -887,7 +887,7 @@
   },
   "AVGYO": {
     "bolunmeler": "20210224:55",
-    "fiyat": 15.35,
+    "fiyat": 14.65,
     "hisse_basi_tl": 0.0359,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Investment Trusts",
@@ -901,7 +901,7 @@
   },
   "AVHOL": {
     "bolunmeler": "20180510:140.9639,20181031:50,20220127:24.1667",
-    "fiyat": 22.8,
+    "fiyat": 19.77,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Hospital/Nursing Management",
@@ -913,7 +913,7 @@
   },
   "AVOD": {
     "bolunmeler": "",
-    "fiyat": 1.76,
+    "fiyat": 1.57,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Food: Specialty/Candy",
@@ -925,7 +925,7 @@
   },
   "AVPGY": {
     "bolunmeler": "",
-    "fiyat": 46.3,
+    "fiyat": 49.5,
     "hisse_basi_tl": 5.0,
     "odeme_sayisi": 2,
     "sanayi": "Real Estate Development",
@@ -940,7 +940,7 @@
   },
   "AVTUR": {
     "bolunmeler": "",
-    "fiyat": 8.05,
+    "fiyat": 7.77,
     "hisse_basi_tl": 0.0164,
     "odeme_sayisi": 1,
     "sanayi": "",
@@ -954,7 +954,7 @@
   },
   "AYCES": {
     "bolunmeler": "",
-    "fiyat": 300.5,
+    "fiyat": 287.75,
     "hisse_basi_tl": 0.1475,
     "odeme_sayisi": 1,
     "sanayi": "Hotels/Resorts/Cruise lines",
@@ -968,7 +968,7 @@
   },
   "AYDEM": {
     "bolunmeler": "",
-    "fiyat": 18.3,
+    "fiyat": 17.35,
     "hisse_basi_tl": 0.5458,
     "odeme_sayisi": 1,
     "sanayi": "Alternative Power Generation",
@@ -982,7 +982,7 @@
   },
   "AYEN": {
     "bolunmeler": "",
-    "fiyat": 21.88,
+    "fiyat": 21.92,
     "hisse_basi_tl": 0.781,
     "odeme_sayisi": 1,
     "sanayi": "Electric Utilities",
@@ -996,7 +996,7 @@
   },
   "AYES": {
     "bolunmeler": "20230110:100,20240924:399.0618,20260929:233.3333",
-    "fiyat": 6.49,
+    "fiyat": 6.55,
     "hisse_basi_tl": 0.3529,
     "odeme_sayisi": 1,
     "sanayi": "Metal Fabrication",
@@ -1010,7 +1010,7 @@
   },
   "AYGAZ": {
     "bolunmeler": "",
-    "fiyat": 249.8,
+    "fiyat": 247.5,
     "hisse_basi_tl": 17.2,
     "odeme_sayisi": 2,
     "sanayi": "Gas Distributors",
@@ -1025,7 +1025,7 @@
   },
   "AZTEK": {
     "bolunmeler": "20251201:900",
-    "fiyat": 2.21,
+    "fiyat": 2.02,
     "hisse_basi_tl": 1.3587,
     "odeme_sayisi": 1,
     "sanayi": "Electronics Distributors",
@@ -1039,7 +1039,7 @@
   },
   "BAGFS": {
     "bolunmeler": "",
-    "fiyat": 14.2,
+    "fiyat": 13.72,
     "hisse_basi_tl": 0.1299,
     "odeme_sayisi": 1,
     "sanayi": "Chemicals: Agricultural",
@@ -1053,7 +1053,7 @@
   },
   "BAHKM": {
     "bolunmeler": "",
-    "fiyat": 208.3,
+    "fiyat": 195.5,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Industrial Specialties",
@@ -1065,7 +1065,7 @@
   },
   "BAKAB": {
     "bolunmeler": "20240207:100",
-    "fiyat": 24.5,
+    "fiyat": 24.92,
     "hisse_basi_tl": 0.8333,
     "odeme_sayisi": 1,
     "sanayi": "Containers/Packaging",
@@ -1079,7 +1079,7 @@
   },
   "BALAT": {
     "bolunmeler": "20231120:3.7474",
-    "fiyat": 48.78,
+    "fiyat": 45.92,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Auto Parts: OEM",
@@ -1091,7 +1091,7 @@
   },
   "BALSU": {
     "bolunmeler": "",
-    "fiyat": 6.76,
+    "fiyat": 5.9,
     "hisse_basi_tl": 0.1763,
     "odeme_sayisi": 1,
     "sanayi": "Food: Specialty/Candy",
@@ -1105,7 +1105,7 @@
   },
   "BANVT": {
     "bolunmeler": "",
-    "fiyat": 100.0,
+    "fiyat": 99.85,
     "hisse_basi_tl": 0.15,
     "odeme_sayisi": 1,
     "sanayi": "Agricultural Commodities/Milling",
@@ -1119,7 +1119,7 @@
   },
   "BARMA": {
     "bolunmeler": "20230302:400",
-    "fiyat": 4.78,
+    "fiyat": 4.2,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Containers/Packaging",
@@ -1131,7 +1131,7 @@
   },
   "BASCM": {
     "bolunmeler": "",
-    "fiyat": 9.83,
+    "fiyat": 9.36,
     "hisse_basi_tl": 1.0606,
     "odeme_sayisi": 1,
     "sanayi": "Construction Materials",
@@ -1145,7 +1145,7 @@
   },
   "BASGZ": {
     "bolunmeler": "",
-    "fiyat": 33.42,
+    "fiyat": 32.72,
     "hisse_basi_tl": 2.0,
     "odeme_sayisi": 1,
     "sanayi": "Gas Distributors",
@@ -1159,7 +1159,7 @@
   },
   "BAYRK": {
     "bolunmeler": "20200706:10.8824,20230313:100,20250728:19.82,20251230:342.7507",
-    "fiyat": 2.63,
+    "fiyat": 2.6,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Apparel/Footwear",
@@ -1171,7 +1171,7 @@
   },
   "BEGYO": {
     "bolunmeler": "",
-    "fiyat": 2.57,
+    "fiyat": 2.54,
     "hisse_basi_tl": 0.0614,
     "odeme_sayisi": 2,
     "sanayi": "Real Estate Development",
@@ -1186,7 +1186,7 @@
   },
   "BERA": {
     "bolunmeler": "20180215:100,20230124:100",
-    "fiyat": 9.42,
+    "fiyat": 9.46,
     "hisse_basi_tl": 0.05,
     "odeme_sayisi": 1,
     "sanayi": "Industrial Conglomerates",
@@ -1200,7 +1200,7 @@
   },
   "BESLR": {
     "bolunmeler": "20180525:2669.8745",
-    "fiyat": 9.32,
+    "fiyat": 8.95,
     "hisse_basi_tl": 0.45,
     "odeme_sayisi": 1,
     "sanayi": "Food: Specialty/Candy",
@@ -1214,7 +1214,7 @@
   },
   "BESTE": {
     "bolunmeler": "",
-    "fiyat": 15.9,
+    "fiyat": 14.13,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Alternative Power Generation",
@@ -1226,7 +1226,7 @@
   },
   "BETAE": {
     "bolunmeler": "",
-    "fiyat": 43.52,
+    "fiyat": 42.72,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Electrical Products",
@@ -1238,7 +1238,7 @@
   },
   "BEYAZ": {
     "bolunmeler": "20180711:120",
-    "fiyat": 12.8,
+    "fiyat": 12.72,
     "hisse_basi_tl": 0.3009,
     "odeme_sayisi": 1,
     "sanayi": "Specialty Stores",
@@ -1252,7 +1252,7 @@
   },
   "BFREN": {
     "bolunmeler": "20240226:1125.4673",
-    "fiyat": 98.65,
+    "fiyat": 92.55,
     "hisse_basi_tl": 24.3093,
     "odeme_sayisi": 1,
     "sanayi": "Auto Parts: OEM",
@@ -1266,7 +1266,7 @@
   },
   "BIENY": {
     "bolunmeler": "",
-    "fiyat": 11.85,
+    "fiyat": 13.49,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Construction Materials",
@@ -1278,7 +1278,7 @@
   },
   "BIGCH": {
     "bolunmeler": "20260211:400",
-    "fiyat": 2.2,
+    "fiyat": 2.09,
     "hisse_basi_tl": 0.1,
     "odeme_sayisi": 1,
     "sanayi": "Restaurants",
@@ -1292,7 +1292,7 @@
   },
   "BIGEN": {
     "bolunmeler": "",
-    "fiyat": 14.11,
+    "fiyat": 22.7,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Electric Utilities",
@@ -1304,7 +1304,7 @@
   },
   "BIGTK": {
     "bolunmeler": "20260122:72.8689",
-    "fiyat": 43.5,
+    "fiyat": 38.8,
     "hisse_basi_tl": 0.2073,
     "odeme_sayisi": 1,
     "sanayi": "Publishing: Books/Magazines",
@@ -1318,7 +1318,7 @@
   },
   "BIMAS": {
     "bolunmeler": "20190724:100,20260514:100",
-    "fiyat": 370.75,
+    "fiyat": 373.0,
     "hisse_basi_tl": 7.0,
     "odeme_sayisi": 3,
     "sanayi": "Food Retail",
@@ -1334,7 +1334,7 @@
   },
   "BINBN": {
     "bolunmeler": "",
-    "fiyat": 33.58,
+    "fiyat": 31.8,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Commercial Printing/Forms",
@@ -1346,7 +1346,7 @@
   },
   "BINHO": {
     "bolunmeler": "20250904:2645",
-    "fiyat": 3.65,
+    "fiyat": 3.07,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Packaged Software",
@@ -1358,7 +1358,7 @@
   },
   "BIOEN": {
     "bolunmeler": "20211124:233.3333",
-    "fiyat": 14.59,
+    "fiyat": 12.89,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Electric Utilities",
@@ -1370,7 +1370,7 @@
   },
   "BIZIM": {
     "bolunmeler": "20240110:34.1268",
-    "fiyat": 13.3,
+    "fiyat": 13.12,
     "hisse_basi_tl": 0.8333,
     "odeme_sayisi": 1,
     "sanayi": "Food Retail",
@@ -1384,7 +1384,7 @@
   },
   "BJKAS": {
     "bolunmeler": "",
-    "fiyat": 1.16,
+    "fiyat": 1.02,
     "hisse_basi_tl": 0.1592,
     "odeme_sayisi": 1,
     "sanayi": "Movies/Entertainment",
@@ -1398,7 +1398,7 @@
   },
   "BKRGY": {
     "bolunmeler": "",
-    "fiyat": 3.72,
+    "fiyat": 3.61,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Real Estate Development",
@@ -1410,7 +1410,7 @@
   },
   "BLCYT": {
     "bolunmeler": "20200828:50,20210702:20,20220721:23.4568,20260901:900",
-    "fiyat": 1.42,
+    "fiyat": 1.41,
     "hisse_basi_tl": 0.2,
     "odeme_sayisi": 1,
     "sanayi": "Textiles",
@@ -1424,7 +1424,7 @@
   },
   "BLUME": {
     "bolunmeler": "20250916:61.7688",
-    "fiyat": 29.74,
+    "fiyat": 30.6,
     "hisse_basi_tl": 0.0163,
     "odeme_sayisi": 1,
     "sanayi": "Hotels/Resorts/Cruise lines",
@@ -1438,7 +1438,7 @@
   },
   "BMSCH": {
     "bolunmeler": "20250326:177.1235",
-    "fiyat": 7.7,
+    "fiyat": 7.3,
     "hisse_basi_tl": 0.3079,
     "odeme_sayisi": 1,
     "sanayi": "Metal Fabrication",
@@ -1452,7 +1452,7 @@
   },
   "BMSTL": {
     "bolunmeler": "20231023:100,20241126:105.3388,20260701:100",
-    "fiyat": 32.26,
+    "fiyat": 30.94,
     "hisse_basi_tl": 0.3042,
     "odeme_sayisi": 1,
     "sanayi": "Metal Fabrication",
@@ -1466,7 +1466,7 @@
   },
   "BNTAS": {
     "bolunmeler": "20210804:50",
-    "fiyat": 4.94,
+    "fiyat": 4.95,
     "hisse_basi_tl": 0.0822,
     "odeme_sayisi": 1,
     "sanayi": "Containers/Packaging",
@@ -1480,7 +1480,7 @@
   },
   "BOBET": {
     "bolunmeler": "",
-    "fiyat": 14.36,
+    "fiyat": 14.44,
     "hisse_basi_tl": 0.4,
     "odeme_sayisi": 1,
     "sanayi": "Construction Materials",
@@ -1494,7 +1494,7 @@
   },
   "BORLS": {
     "bolunmeler": "20250718:314.9378",
-    "fiyat": 1.48,
+    "fiyat": 1.43,
     "hisse_basi_tl": 0.0196,
     "odeme_sayisi": 1,
     "sanayi": "Finance/Rental/Leasing",
@@ -1508,7 +1508,7 @@
   },
   "BORSK": {
     "bolunmeler": "20251210:300",
-    "fiyat": 4.68,
+    "fiyat": 4.57,
     "hisse_basi_tl": 0.8333,
     "odeme_sayisi": 1,
     "sanayi": "Agricultural Commodities/Milling",
@@ -1522,7 +1522,7 @@
   },
   "BOSSA": {
     "bolunmeler": "20220720:474.1935,20230626:82.5843,20240911:100",
-    "fiyat": 4.66,
+    "fiyat": 4.78,
     "hisse_basi_tl": 0.2079,
     "odeme_sayisi": 1,
     "sanayi": "Textiles",
@@ -1536,7 +1536,7 @@
   },
   "BRISA": {
     "bolunmeler": "",
-    "fiyat": 70.05,
+    "fiyat": 72.15,
     "hisse_basi_tl": 2.1296,
     "odeme_sayisi": 1,
     "sanayi": "Automotive Aftermarket",
@@ -1550,7 +1550,7 @@
   },
   "BRKO": {
     "bolunmeler": "20240530:16.6667",
-    "fiyat": 6.29,
+    "fiyat": 6.5,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Home Furnishings",
@@ -1562,7 +1562,7 @@
   },
   "BRKSN": {
     "bolunmeler": "20230109:100,20250522:200",
-    "fiyat": 5.15,
+    "fiyat": 5.04,
     "hisse_basi_tl": 0.1176,
     "odeme_sayisi": 2,
     "sanayi": "Containers/Packaging",
@@ -1577,7 +1577,7 @@
   },
   "BRKVY": {
     "bolunmeler": "",
-    "fiyat": 30.26,
+    "fiyat": 26.66,
     "hisse_basi_tl": 0.5278,
     "odeme_sayisi": 1,
     "sanayi": "Investment Managers",
@@ -1591,7 +1591,7 @@
   },
   "BRLSM": {
     "bolunmeler": "20221125:119.6078",
-    "fiyat": 8.12,
+    "fiyat": 7.78,
     "hisse_basi_tl": 0.1162,
     "odeme_sayisi": 1,
     "sanayi": "Other Metals/Minerals",
@@ -1605,7 +1605,7 @@
   },
   "BRMEN": {
     "bolunmeler": "",
-    "fiyat": 4.98,
+    "fiyat": 5.06,
     "hisse_basi_tl": 0.04,
     "odeme_sayisi": 1,
     "sanayi": "Textiles",
@@ -1619,7 +1619,7 @@
   },
   "BRSAN": {
     "bolunmeler": "20250117:0.0152",
-    "fiyat": 668.5,
+    "fiyat": 667.0,
     "hisse_basi_tl": 0.82,
     "odeme_sayisi": 1,
     "sanayi": "Steel",
@@ -1647,7 +1647,7 @@
   },
   "BSOKE": {
     "bolunmeler": "",
-    "fiyat": 6.9,
+    "fiyat": 5.41,
     "hisse_basi_tl": 0.1,
     "odeme_sayisi": 1,
     "sanayi": "Construction Materials",
@@ -1661,7 +1661,7 @@
   },
   "BTCIM": {
     "bolunmeler": "20180620:125,20250114:3000",
-    "fiyat": 1.82,
+    "fiyat": 1.59,
     "hisse_basi_tl": 0.085,
     "odeme_sayisi": 1,
     "sanayi": "Construction Materials",
@@ -1675,7 +1675,7 @@
   },
   "BUCIM": {
     "bolunmeler": "",
-    "fiyat": 4.13,
+    "fiyat": 3.97,
     "hisse_basi_tl": 0.0667,
     "odeme_sayisi": 1,
     "sanayi": "Steel",
@@ -1689,7 +1689,7 @@
   },
   "BULGS": {
     "bolunmeler": "",
-    "fiyat": 5.94,
+    "fiyat": 5.44,
     "hisse_basi_tl": 0.1866,
     "odeme_sayisi": 2,
     "sanayi": "Financial Conglomerates",
@@ -1704,7 +1704,7 @@
   },
   "BURCE": {
     "bolunmeler": "20241128:900",
-    "fiyat": 15.4,
+    "fiyat": 15.84,
     "hisse_basi_tl": 1.6322,
     "odeme_sayisi": 1,
     "sanayi": "Steel",
@@ -1718,7 +1718,7 @@
   },
   "BURVA": {
     "bolunmeler": "",
-    "fiyat": 208.9,
+    "fiyat": 200.0,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Industrial Machinery",
@@ -1730,7 +1730,7 @@
   },
   "BVSAN": {
     "bolunmeler": "",
-    "fiyat": 55.5,
+    "fiyat": 52.85,
     "hisse_basi_tl": 1.4529,
     "odeme_sayisi": 1,
     "sanayi": "Trucks/Construction/Farm Machinery",
@@ -1744,7 +1744,7 @@
   },
   "BYDNR": {
     "bolunmeler": "",
-    "fiyat": 14.81,
+    "fiyat": 13.84,
     "hisse_basi_tl": 0.713,
     "odeme_sayisi": 1,
     "sanayi": "Restaurants",
@@ -1758,7 +1758,7 @@
   },
   "CANTE": {
     "bolunmeler": "20230505:150,20231110:17.2646,20240626:646.1757",
-    "fiyat": 0.9,
+    "fiyat": 0.85,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Electric Utilities",
@@ -1770,7 +1770,7 @@
   },
   "CASA": {
     "bolunmeler": "",
-    "fiyat": 37.1,
+    "fiyat": 38.02,
     "hisse_basi_tl": 0.2923,
     "odeme_sayisi": 1,
     "sanayi": "Wholesale Distributors",
@@ -1784,7 +1784,7 @@
   },
   "CATES": {
     "bolunmeler": "",
-    "fiyat": 29.66,
+    "fiyat": 24.86,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Electric Utilities",
@@ -1796,7 +1796,7 @@
   },
   "CCOLA": {
     "bolunmeler": "20240813:1000",
-    "fiyat": 76.6,
+    "fiyat": 81.25,
     "hisse_basi_tl": 1.43,
     "odeme_sayisi": 1,
     "sanayi": "Beverages: Non-Alcoholic",
@@ -1810,7 +1810,7 @@
   },
   "CELHA": {
     "bolunmeler": "20240822:21.7267,20260302:28.4999",
-    "fiyat": 32.14,
+    "fiyat": 31.42,
     "hisse_basi_tl": 0.1208,
     "odeme_sayisi": 1,
     "sanayi": "Steel",
@@ -1824,7 +1824,7 @@
   },
   "CEMAS": {
     "bolunmeler": "",
-    "fiyat": 1.97,
+    "fiyat": 1.92,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Steel",
@@ -1836,7 +1836,7 @@
   },
   "CEMTS": {
     "bolunmeler": "20230531:395.1687",
-    "fiyat": 5.81,
+    "fiyat": 5.78,
     "hisse_basi_tl": 0.3,
     "odeme_sayisi": 1,
     "sanayi": "Steel",
@@ -1850,7 +1850,7 @@
   },
   "CEMZY": {
     "bolunmeler": "20260428:472.1393",
-    "fiyat": 6.67,
+    "fiyat": 6.99,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Food: Specialty/Candy",
@@ -1862,7 +1862,7 @@
   },
   "CEOEM": {
     "bolunmeler": "20200420:125,20200604:4.0189",
-    "fiyat": 16.24,
+    "fiyat": 15.54,
     "hisse_basi_tl": 0.5,
     "odeme_sayisi": 1,
     "sanayi": "Movies/Entertainment",
@@ -1876,7 +1876,7 @@
   },
   "CGCAM": {
     "bolunmeler": "",
-    "fiyat": 20.7,
+    "fiyat": 22.06,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Home Furnishings",
@@ -1888,7 +1888,7 @@
   },
   "CIMSA": {
     "bolunmeler": "20230929:600",
-    "fiyat": 39.02,
+    "fiyat": 38.52,
     "hisse_basi_tl": 0.7403,
     "odeme_sayisi": 1,
     "sanayi": "Construction Materials",
@@ -1902,7 +1902,7 @@
   },
   "CITAS": {
     "bolunmeler": "",
-    "fiyat": 107.5,
+    "fiyat": 108.8,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Food Retail",
@@ -1914,7 +1914,7 @@
   },
   "CLEBI": {
     "bolunmeler": "",
-    "fiyat": 1213.0,
+    "fiyat": 1222.0,
     "hisse_basi_tl": 103.0,
     "odeme_sayisi": 1,
     "sanayi": "Other Transportation",
@@ -1928,7 +1928,7 @@
   },
   "CMBTN": {
     "bolunmeler": "",
-    "fiyat": 932.5,
+    "fiyat": 918.0,
     "hisse_basi_tl": 0.1194,
     "odeme_sayisi": 1,
     "sanayi": "Construction Materials",
@@ -1942,7 +1942,7 @@
   },
   "CMENT": {
     "bolunmeler": "",
-    "fiyat": 222.1,
+    "fiyat": 223.4,
     "hisse_basi_tl": 8.1791,
     "odeme_sayisi": 1,
     "sanayi": "Construction Materials",
@@ -1956,7 +1956,7 @@
   },
   "CONSE": {
     "bolunmeler": "",
-    "fiyat": 1.28,
+    "fiyat": 1.22,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Electric Utilities",
@@ -1968,7 +1968,7 @@
   },
   "COSMO": {
     "bolunmeler": "20211105:8.2449,20251230:6.5106",
-    "fiyat": 67.0,
+    "fiyat": 66.0,
     "hisse_basi_tl": 0.0257,
     "odeme_sayisi": 1,
     "sanayi": "Wholesale Distributors",
@@ -1982,7 +1982,7 @@
   },
   "CRDFA": {
     "bolunmeler": "20221018:25,20260331:200",
-    "fiyat": 7.13,
+    "fiyat": 6.78,
     "hisse_basi_tl": 0.5424,
     "odeme_sayisi": 2,
     "sanayi": "Finance/Rental/Leasing",
@@ -1997,7 +1997,7 @@
   },
   "CRFSA": {
     "bolunmeler": "",
-    "fiyat": 143.1,
+    "fiyat": 135.9,
     "hisse_basi_tl": 0.578,
     "odeme_sayisi": 1,
     "sanayi": "Food Retail",
@@ -2011,7 +2011,7 @@
   },
   "CUSAN": {
     "bolunmeler": "",
-    "fiyat": 15.7,
+    "fiyat": 14.2,
     "hisse_basi_tl": 0.4444,
     "odeme_sayisi": 1,
     "sanayi": "Aluminum",
@@ -2025,7 +2025,7 @@
   },
   "CVKMD": {
     "bolunmeler": "20250206:3233.3333",
-    "fiyat": 11.85,
+    "fiyat": 11.77,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Other Metals/Minerals",
@@ -2037,7 +2037,7 @@
   },
   "CWENE": {
     "bolunmeler": "20241204:708.0808,20251106:7.829",
-    "fiyat": 19.05,
+    "fiyat": 18.64,
     "hisse_basi_tl": 0.7664,
     "odeme_sayisi": 1,
     "sanayi": "Semiconductors",
@@ -2051,7 +2051,7 @@
   },
   "DAGI": {
     "bolunmeler": "20250219:207.9292",
-    "fiyat": 5.3,
+    "fiyat": 5.13,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Apparel/Footwear",
@@ -2063,7 +2063,7 @@
   },
   "DAPGM": {
     "bolunmeler": "20230621:92.5,20240327:7.4284,20240806:540.7169",
-    "fiyat": 2.41,
+    "fiyat": 2.35,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Real Estate Development",
@@ -2075,7 +2075,7 @@
   },
   "DARDL": {
     "bolunmeler": "",
-    "fiyat": 0.89,
+    "fiyat": 0.85,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Food: Meat/Fish/Dairy",
@@ -2103,7 +2103,7 @@
   },
   "DENGE": {
     "bolunmeler": "20180327:354.5455",
-    "fiyat": 1.28,
+    "fiyat": 1.21,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Investment Managers",
@@ -2115,7 +2115,7 @@
   },
   "DERHL": {
     "bolunmeler": "20200107:11,20220131:15,20220920:135.0176,20240531:31.5209,20260810:401.4053",
-    "fiyat": 1.07,
+    "fiyat": 1.0,
     "hisse_basi_tl": 0.0331,
     "odeme_sayisi": 1,
     "sanayi": "Apparel/Footwear",
@@ -2129,7 +2129,7 @@
   },
   "DERIM": {
     "bolunmeler": "",
-    "fiyat": 20.5,
+    "fiyat": 19.18,
     "hisse_basi_tl": 0.0238,
     "odeme_sayisi": 1,
     "sanayi": "Apparel/Footwear",
@@ -2143,7 +2143,7 @@
   },
   "DESA": {
     "bolunmeler": "20230620:397.7452,20250115:100",
-    "fiyat": 7.16,
+    "fiyat": 6.65,
     "hisse_basi_tl": 0.2761,
     "odeme_sayisi": 3,
     "sanayi": "Apparel/Footwear",
@@ -2159,7 +2159,7 @@
   },
   "DESPC": {
     "bolunmeler": "",
-    "fiyat": 20.34,
+    "fiyat": 20.14,
     "hisse_basi_tl": 0.5217,
     "odeme_sayisi": 1,
     "sanayi": "Electronics Distributors",
@@ -2173,7 +2173,7 @@
   },
   "DEVA": {
     "bolunmeler": "",
-    "fiyat": 67.6,
+    "fiyat": 66.7,
     "hisse_basi_tl": 0.25,
     "odeme_sayisi": 1,
     "sanayi": "Pharmaceuticals: Major",
@@ -2187,7 +2187,7 @@
   },
   "DGATE": {
     "bolunmeler": "",
-    "fiyat": 38.8,
+    "fiyat": 35.56,
     "hisse_basi_tl": 0.4,
     "odeme_sayisi": 1,
     "sanayi": "Electronics Distributors",
@@ -2201,7 +2201,7 @@
   },
   "DGGYO": {
     "bolunmeler": "",
-    "fiyat": 21.64,
+    "fiyat": 21.2,
     "hisse_basi_tl": 0.05,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Investment Trusts",
@@ -2215,7 +2215,7 @@
   },
   "DGNMO": {
     "bolunmeler": "20190221:28.6986",
-    "fiyat": 6.15,
+    "fiyat": 5.28,
     "hisse_basi_tl": 0.2857,
     "odeme_sayisi": 1,
     "sanayi": "Home Furnishings",
@@ -2229,7 +2229,7 @@
   },
   "DIRIT": {
     "bolunmeler": "",
-    "fiyat": 15.3,
+    "fiyat": 16.1,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Textiles",
@@ -2241,7 +2241,7 @@
   },
   "DITAS": {
     "bolunmeler": "",
-    "fiyat": 6.23,
+    "fiyat": 6.1,
     "hisse_basi_tl": 0.0231,
     "odeme_sayisi": 1,
     "sanayi": "Auto Parts: OEM",
@@ -2255,7 +2255,7 @@
   },
   "DMRGD": {
     "bolunmeler": "20251211:700",
-    "fiyat": 7.33,
+    "fiyat": 6.5,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Food: Specialty/Candy",
@@ -2267,7 +2267,7 @@
   },
   "DMSAS": {
     "bolunmeler": "20220621:90.4762",
-    "fiyat": 5.87,
+    "fiyat": 6.3,
     "hisse_basi_tl": 0.15,
     "odeme_sayisi": 1,
     "sanayi": "Metal Fabrication",
@@ -2281,7 +2281,7 @@
   },
   "DNISI": {
     "bolunmeler": "20210107:1.8219,20210204:4.7435,20210303:2.0195,20220802:197,20230607:50,20260819:334.3173",
-    "fiyat": 3.72,
+    "fiyat": 3.47,
     "hisse_basi_tl": 0.0919,
     "odeme_sayisi": 1,
     "sanayi": "Industrial Specialties",
@@ -2295,7 +2295,7 @@
   },
   "DOAS": {
     "bolunmeler": "",
-    "fiyat": 114.0,
+    "fiyat": 110.8,
     "hisse_basi_tl": 30.0,
     "odeme_sayisi": 2,
     "sanayi": "Specialty Stores",
@@ -2310,7 +2310,7 @@
   },
   "DOCO": {
     "bolunmeler": "20230221:0.5982,20230228:0.1518,20230307:0.7327,20230314:0.1003,20230321:0.451,20230328:0.0624,20230419:0.0748,20230425:0.2989,20230504:0.5464,20230511:0.247,20230524:1.1458,20230531:0.8161,20230614:0.1208,20230620:0.2413,20230627:0.012,20230707:0.0361,20230821:2.0986,20230825:0.8317,20230911:0.0589,20230919:0.4946,20231003:0.0351,20231120:0.0234,20240131:0.3513,20240213:0.0467,20240311:2.2397,20240326:0.0228,20240429:0.1483,20240717:0.0569",
-    "fiyat": 12497.5,
+    "fiyat": 12910.0,
     "hisse_basi_tl": 134.6865,
     "odeme_sayisi": 1,
     "sanayi": "Restaurants",
@@ -2324,7 +2324,7 @@
   },
   "DOFER": {
     "bolunmeler": "",
-    "fiyat": 18.47,
+    "fiyat": 17.74,
     "hisse_basi_tl": 0.1899,
     "odeme_sayisi": 1,
     "sanayi": "Steel",
@@ -2338,7 +2338,7 @@
   },
   "DOFRB": {
     "bolunmeler": "",
-    "fiyat": 52.2,
+    "fiyat": 47.92,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Industrial Machinery",
@@ -2350,7 +2350,7 @@
   },
   "DOGUB": {
     "bolunmeler": "",
-    "fiyat": 38.3,
+    "fiyat": 34.92,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Construction Materials",
@@ -2362,7 +2362,7 @@
   },
   "DOHOL": {
     "bolunmeler": "",
-    "fiyat": 14.95,
+    "fiyat": 15.07,
     "hisse_basi_tl": 0.3057,
     "odeme_sayisi": 1,
     "sanayi": "Specialty Stores",
@@ -2376,7 +2376,7 @@
   },
   "DOKTA": {
     "bolunmeler": "",
-    "fiyat": 13.69,
+    "fiyat": 14.03,
     "hisse_basi_tl": 0.2928,
     "odeme_sayisi": 1,
     "sanayi": "Auto Parts: OEM",
@@ -2390,7 +2390,7 @@
   },
   "DSTKF": {
     "bolunmeler": "",
-    "fiyat": 82.0,
+    "fiyat": 91.0,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Finance/Rental/Leasing",
@@ -2402,7 +2402,7 @@
   },
   "DUNYH": {
     "bolunmeler": "20251002:66.965",
-    "fiyat": 13.19,
+    "fiyat": 15.32,
     "hisse_basi_tl": 0.01,
     "odeme_sayisi": 1,
     "sanayi": "Food: Specialty/Candy",
@@ -2416,7 +2416,7 @@
   },
   "DURDO": {
     "bolunmeler": "20201203:111.1513,20240124:185.7143,20250311:400",
-    "fiyat": 5.78,
+    "fiyat": 5.43,
     "hisse_basi_tl": 0.1,
     "odeme_sayisi": 1,
     "sanayi": "Containers/Packaging",
@@ -2430,7 +2430,7 @@
   },
   "DURKN": {
     "bolunmeler": "",
-    "fiyat": 7.09,
+    "fiyat": 6.7,
     "hisse_basi_tl": 0.0932,
     "odeme_sayisi": 1,
     "sanayi": "Food: Specialty/Candy",
@@ -2444,7 +2444,7 @@
   },
   "DYOBY": {
     "bolunmeler": "20240828:200",
-    "fiyat": 7.61,
+    "fiyat": 7.57,
     "hisse_basi_tl": 1.03,
     "odeme_sayisi": 1,
     "sanayi": "Industrial Specialties",
@@ -2458,7 +2458,7 @@
   },
   "DZGYO": {
     "bolunmeler": "",
-    "fiyat": 7.14,
+    "fiyat": 7.5,
     "hisse_basi_tl": 0.0678,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Investment Trusts",
@@ -2472,7 +2472,7 @@
   },
   "EBEBK": {
     "bolunmeler": "",
-    "fiyat": 67.65,
+    "fiyat": 64.65,
     "hisse_basi_tl": 1.25,
     "odeme_sayisi": 2,
     "sanayi": "Apparel/Footwear Retail",
@@ -2487,7 +2487,7 @@
   },
   "ECILC": {
     "bolunmeler": "",
-    "fiyat": 45.68,
+    "fiyat": 46.02,
     "hisse_basi_tl": 1.7512,
     "odeme_sayisi": 1,
     "sanayi": "Pharmaceuticals: Major",
@@ -2501,7 +2501,7 @@
   },
   "ECOGR": {
     "bolunmeler": "",
-    "fiyat": 17.27,
+    "fiyat": 15.62,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Alternative Power Generation",
@@ -2513,7 +2513,7 @@
   },
   "ECZYT": {
     "bolunmeler": "",
-    "fiyat": 139.0,
+    "fiyat": 138.0,
     "hisse_basi_tl": 5.7143,
     "odeme_sayisi": 1,
     "sanayi": "Financial Conglomerates",
@@ -2527,7 +2527,7 @@
   },
   "EDATA": {
     "bolunmeler": "20230526:200,20250207:197.9037",
-    "fiyat": 3.2,
+    "fiyat": 3.54,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Miscellaneous Commercial Services",
@@ -2539,7 +2539,7 @@
   },
   "EDIP": {
     "bolunmeler": "",
-    "fiyat": 21.3,
+    "fiyat": 21.28,
     "hisse_basi_tl": 0.086,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Development",
@@ -2553,7 +2553,7 @@
   },
   "EFOR": {
     "bolunmeler": "20251128:500",
-    "fiyat": 11.75,
+    "fiyat": 11.51,
     "hisse_basi_tl": 0.1377,
     "odeme_sayisi": 1,
     "sanayi": "Food: Major Diversified",
@@ -2567,7 +2567,7 @@
   },
   "EGEEN": {
     "bolunmeler": "",
-    "fiyat": 4380.0,
+    "fiyat": 4165.0,
     "hisse_basi_tl": 53.0,
     "odeme_sayisi": 1,
     "sanayi": "Auto Parts: OEM",
@@ -2581,7 +2581,7 @@
   },
   "EGEGY": {
     "bolunmeler": "",
-    "fiyat": 18.85,
+    "fiyat": 18.8,
     "hisse_basi_tl": 0.3,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Development",
@@ -2595,7 +2595,7 @@
   },
   "EGEPO": {
     "bolunmeler": "20250319:300",
-    "fiyat": 4.01,
+    "fiyat": 3.86,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Hospital/Nursing Management",
@@ -2607,7 +2607,7 @@
   },
   "EGGUB": {
     "bolunmeler": "20220905:300,20231220:150",
-    "fiyat": 86.2,
+    "fiyat": 81.4,
     "hisse_basi_tl": 2.5,
     "odeme_sayisi": 1,
     "sanayi": "Chemicals: Agricultural",
@@ -2621,7 +2621,7 @@
   },
   "EGPRO": {
     "bolunmeler": "20250114:572.9991",
-    "fiyat": 31.98,
+    "fiyat": 31.0,
     "hisse_basi_tl": 1.2844,
     "odeme_sayisi": 2,
     "sanayi": "Industrial Specialties",
@@ -2636,7 +2636,7 @@
   },
   "EGSER": {
     "bolunmeler": "",
-    "fiyat": 1.84,
+    "fiyat": 1.7,
     "hisse_basi_tl": 2.2598,
     "odeme_sayisi": 1,
     "sanayi": "Building Products",
@@ -2650,7 +2650,7 @@
   },
   "EKDMR": {
     "bolunmeler": "",
-    "fiyat": 20.58,
+    "fiyat": 20.16,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Steel",
@@ -2662,7 +2662,7 @@
   },
   "EKGYO": {
     "bolunmeler": "",
-    "fiyat": 16.51,
+    "fiyat": 15.35,
     "hisse_basi_tl": 0.6,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Investment Trusts",
@@ -2676,7 +2676,7 @@
   },
   "EKIM": {
     "bolunmeler": "",
-    "fiyat": 14.64,
+    "fiyat": 14.39,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Finance/Rental/Leasing",
@@ -2688,7 +2688,7 @@
   },
   "EKIZ": {
     "bolunmeler": "20220211:29.3511",
-    "fiyat": 35.5,
+    "fiyat": 35.42,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Agricultural Commodities/Milling",
@@ -2700,7 +2700,7 @@
   },
   "EKOS": {
     "bolunmeler": "20251226:300",
-    "fiyat": 2.23,
+    "fiyat": 2.25,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Electrical Products",
@@ -2712,7 +2712,7 @@
   },
   "EKSUN": {
     "bolunmeler": "20240710:757.1429",
-    "fiyat": 3.88,
+    "fiyat": 3.77,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Agricultural Commodities/Milling",
@@ -2724,7 +2724,7 @@
   },
   "ELITE": {
     "bolunmeler": "20230404:140",
-    "fiyat": 17.2,
+    "fiyat": 16.24,
     "hisse_basi_tl": 0.1,
     "odeme_sayisi": 1,
     "sanayi": "Food: Specialty/Candy",
@@ -2738,7 +2738,7 @@
   },
   "EMKEL": {
     "bolunmeler": "",
-    "fiyat": 5.44,
+    "fiyat": 4.98,
     "hisse_basi_tl": 0.0108,
     "odeme_sayisi": 1,
     "sanayi": "Industrial Machinery",
@@ -2752,7 +2752,7 @@
   },
   "EMNIS": {
     "bolunmeler": "",
-    "fiyat": 139.7,
+    "fiyat": 128.5,
     "hisse_basi_tl": 0.054,
     "odeme_sayisi": 1,
     "sanayi": "Containers/Packaging",
@@ -2766,7 +2766,7 @@
   },
   "EMPAE": {
     "bolunmeler": "",
-    "fiyat": 33.22,
+    "fiyat": 31.46,
     "hisse_basi_tl": 0.1,
     "odeme_sayisi": 1,
     "sanayi": "Electronic Production Equipment",
@@ -2780,7 +2780,7 @@
   },
   "ENDAE": {
     "bolunmeler": "",
-    "fiyat": 7.48,
+    "fiyat": 7.17,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Financial Conglomerates",
@@ -2792,7 +2792,7 @@
   },
   "ENERY": {
     "bolunmeler": "20250313:6106.8966",
-    "fiyat": 14.36,
+    "fiyat": 15.18,
     "hisse_basi_tl": 0.0167,
     "odeme_sayisi": 1,
     "sanayi": "Gas Distributors",
@@ -2806,7 +2806,7 @@
   },
   "ENJSA": {
     "bolunmeler": "",
-    "fiyat": 108.7,
+    "fiyat": 110.4,
     "hisse_basi_tl": 5.08,
     "odeme_sayisi": 1,
     "sanayi": "Electric Utilities",
@@ -2820,7 +2820,7 @@
   },
   "ENKAI": {
     "bolunmeler": "20180524:8.6957,20200527:12,20220606:7.1429",
-    "fiyat": 78.0,
+    "fiyat": 80.45,
     "hisse_basi_tl": 2.9333,
     "odeme_sayisi": 2,
     "sanayi": "Engineering & Construction",
@@ -2835,7 +2835,7 @@
   },
   "ENPRA": {
     "bolunmeler": "",
-    "fiyat": 38.54,
+    "fiyat": 40.0,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Regional Banks",
@@ -2847,7 +2847,7 @@
   },
   "ENSRI": {
     "bolunmeler": "20230503:220,20251210:367.4658",
-    "fiyat": 2.25,
+    "fiyat": 2.11,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Consumer Sundries",
@@ -2859,7 +2859,7 @@
   },
   "ENTRA": {
     "bolunmeler": "20260630:100",
-    "fiyat": 4.6,
+    "fiyat": 4.54,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Alternative Power Generation",
@@ -2871,7 +2871,7 @@
   },
   "EPLAS": {
     "bolunmeler": "20220419:39.128,20230829:585.0354",
-    "fiyat": 4.8,
+    "fiyat": 4.91,
     "hisse_basi_tl": 0.4804,
     "odeme_sayisi": 1,
     "sanayi": "Miscellaneous Manufacturing",
@@ -2885,7 +2885,7 @@
   },
   "ERBOS": {
     "bolunmeler": "20190408:283.1418",
-    "fiyat": 87.55,
+    "fiyat": 85.3,
     "hisse_basi_tl": 2.7,
     "odeme_sayisi": 1,
     "sanayi": "Steel",
@@ -2899,7 +2899,7 @@
   },
   "ERCB": {
     "bolunmeler": "",
-    "fiyat": 27.96,
+    "fiyat": 27.12,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Steel",
@@ -2911,7 +2911,7 @@
   },
   "EREGL": {
     "bolunmeler": "20241127:100",
-    "fiyat": 30.6,
+    "fiyat": 30.24,
     "hisse_basi_tl": 0.55,
     "odeme_sayisi": 1,
     "sanayi": "Steel",
@@ -2925,7 +2925,7 @@
   },
   "ERSU": {
     "bolunmeler": "",
-    "fiyat": 15.9,
+    "fiyat": 14.73,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Beverages: Non-Alcoholic",
@@ -2937,7 +2937,7 @@
   },
   "ESCAR": {
     "bolunmeler": "20241129:820.8103",
-    "fiyat": 9.79,
+    "fiyat": 10.75,
     "hisse_basi_tl": 0.36,
     "odeme_sayisi": 3,
     "sanayi": "Finance/Rental/Leasing",
@@ -2953,7 +2953,7 @@
   },
   "ESCOM": {
     "bolunmeler": "20250228:1309.9071",
-    "fiyat": 3.13,
+    "fiyat": 3.04,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Computer Processing Hardware",
@@ -2965,7 +2965,7 @@
   },
   "ESEN": {
     "bolunmeler": "20231129:306.25,20250812:600",
-    "fiyat": 1.87,
+    "fiyat": 1.73,
     "hisse_basi_tl": 0.1562,
     "odeme_sayisi": 1,
     "sanayi": "Electric Utilities",
@@ -2979,7 +2979,7 @@
   },
   "ETILR": {
     "bolunmeler": "20241220:200,20260910:4.2871",
-    "fiyat": 5.25,
+    "fiyat": 5.09,
     "hisse_basi_tl": 0.018,
     "odeme_sayisi": 1,
     "sanayi": "Restaurants",
@@ -2993,7 +2993,7 @@
   },
   "ETYAT": {
     "bolunmeler": "20260421:200",
-    "fiyat": 9.15,
+    "fiyat": 8.65,
     "hisse_basi_tl": 0.055,
     "odeme_sayisi": 1,
     "sanayi": "Investment Managers",
@@ -3007,7 +3007,7 @@
   },
   "EUHOL": {
     "bolunmeler": "",
-    "fiyat": 5.63,
+    "fiyat": 5.0,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Investment Banks/Brokers",
@@ -3019,7 +3019,7 @@
   },
   "EUKYO": {
     "bolunmeler": "20260421:200",
-    "fiyat": 8.86,
+    "fiyat": 9.3,
     "hisse_basi_tl": 0.06,
     "odeme_sayisi": 1,
     "sanayi": "Investment Banks/Brokers",
@@ -3033,7 +3033,7 @@
   },
   "EUPWR": {
     "bolunmeler": "20241008:200",
-    "fiyat": 32.36,
+    "fiyat": 32.5,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Electrical Products",
@@ -3045,7 +3045,7 @@
   },
   "EUREN": {
     "bolunmeler": "20221207:350.2903,20241205:176.3158",
-    "fiyat": 2.22,
+    "fiyat": 2.19,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Building Products",
@@ -3057,7 +3057,7 @@
   },
   "EUYO": {
     "bolunmeler": "20260421:200",
-    "fiyat": 2.97,
+    "fiyat": 2.93,
     "hisse_basi_tl": 0.065,
     "odeme_sayisi": 1,
     "sanayi": "Investment Banks/Brokers",
@@ -3071,7 +3071,7 @@
   },
   "EYGYO": {
     "bolunmeler": "20231229:142.4242,20250213:250",
-    "fiyat": 1.73,
+    "fiyat": 1.71,
     "hisse_basi_tl": 0.0286,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Development",
@@ -3085,7 +3085,7 @@
   },
   "FADE": {
     "bolunmeler": "20200904:6.7119,20210726:17.2619",
-    "fiyat": 9.13,
+    "fiyat": 8.76,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Food: Major Diversified",
@@ -3097,7 +3097,7 @@
   },
   "FENER": {
     "bolunmeler": "",
-    "fiyat": 1.94,
+    "fiyat": 1.79,
     "hisse_basi_tl": 0.2212,
     "odeme_sayisi": 1,
     "sanayi": "Movies/Entertainment",
@@ -3111,7 +3111,7 @@
   },
   "FLAP": {
     "bolunmeler": "20261123:326.6667",
-    "fiyat": 2.11,
+    "fiyat": 2.32,
     "hisse_basi_tl": 0.1067,
     "odeme_sayisi": 1,
     "sanayi": "Other Consumer Services",
@@ -3125,7 +3125,7 @@
   },
   "FMIZP": {
     "bolunmeler": "",
-    "fiyat": 205.5,
+    "fiyat": 200.5,
     "hisse_basi_tl": 4.756,
     "odeme_sayisi": 1,
     "sanayi": "Auto Parts: OEM",
@@ -3139,7 +3139,7 @@
   },
   "FONET": {
     "bolunmeler": "20190717:122.2222,20231211:260,20251020:550",
-    "fiyat": 3.84,
+    "fiyat": 3.77,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Packaged Software",
@@ -3151,7 +3151,7 @@
   },
   "FORMT": {
     "bolunmeler": "20181116:250,20191018:25.6615,20221028:9.3762,20260410:5.9775",
-    "fiyat": 0.85,
+    "fiyat": 0.81,
     "hisse_basi_tl": 0.0138,
     "odeme_sayisi": 1,
     "sanayi": "Forest Products",
@@ -3165,7 +3165,7 @@
   },
   "FORTE": {
     "bolunmeler": "",
-    "fiyat": 84.5,
+    "fiyat": 78.7,
     "hisse_basi_tl": 0.1197,
     "odeme_sayisi": 1,
     "sanayi": "Packaged Software",
@@ -3179,7 +3179,7 @@
   },
   "FRIGO": {
     "bolunmeler": "20200902:85,20240119:20.2309,20260513:188.9142",
-    "fiyat": 2.4,
+    "fiyat": 2.22,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Food: Specialty/Candy",
@@ -3191,7 +3191,7 @@
   },
   "FRMPL": {
     "bolunmeler": "",
-    "fiyat": 16.92,
+    "fiyat": 16.16,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Miscellaneous Manufacturing",
@@ -3203,7 +3203,7 @@
   },
   "FROTO": {
     "bolunmeler": "20250507:900",
-    "fiyat": 68.25,
+    "fiyat": 66.8,
     "hisse_basi_tl": 6.71,
     "odeme_sayisi": 2,
     "sanayi": "Motor Vehicles",
@@ -3218,7 +3218,7 @@
   },
   "FZLGY": {
     "bolunmeler": "20250818:293.0818",
-    "fiyat": 7.28,
+    "fiyat": 6.99,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Homebuilding",
@@ -3230,7 +3230,7 @@
   },
   "GARAN": {
     "bolunmeler": "",
-    "fiyat": 138.1,
+    "fiyat": 139.5,
     "hisse_basi_tl": 5.2669,
     "odeme_sayisi": 1,
     "sanayi": "Major Banks",
@@ -3244,7 +3244,7 @@
   },
   "GARFA": {
     "bolunmeler": "20240514:400",
-    "fiyat": 20.76,
+    "fiyat": 19.55,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Finance/Rental/Leasing",
@@ -3256,7 +3256,7 @@
   },
   "GATEG": {
     "bolunmeler": "20180813:15.443,20260126:44.2228",
-    "fiyat": 91.0,
+    "fiyat": 82.95,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Miscellaneous Commercial Services",
@@ -3268,7 +3268,7 @@
   },
   "GEDIK": {
     "bolunmeler": "20200527:78.0627,20210528:110,20220523:30,20240917:98.0198,20250722:100",
-    "fiyat": 4.53,
+    "fiyat": 4.5,
     "hisse_basi_tl": 0.375,
     "odeme_sayisi": 1,
     "sanayi": "Investment Banks/Brokers",
@@ -3282,7 +3282,7 @@
   },
   "GEDZA": {
     "bolunmeler": "20180518:98.0392,20210831:98.0198,20230904:100",
-    "fiyat": 17.39,
+    "fiyat": 16.9,
     "hisse_basi_tl": 0.1176,
     "odeme_sayisi": 1,
     "sanayi": "Industrial Specialties",
@@ -3296,7 +3296,7 @@
   },
   "GENIL": {
     "bolunmeler": "20260210:1400",
-    "fiyat": 4.34,
+    "fiyat": 4.21,
     "hisse_basi_tl": 0.0161,
     "odeme_sayisi": 1,
     "sanayi": "Pharmaceuticals: Major",
@@ -3310,7 +3310,7 @@
   },
   "GENKM": {
     "bolunmeler": "",
-    "fiyat": 5.8,
+    "fiyat": 5.55,
     "hisse_basi_tl": 0.2053,
     "odeme_sayisi": 1,
     "sanayi": "Chemicals: Specialty",
@@ -3324,7 +3324,7 @@
   },
   "GENTS": {
     "bolunmeler": "20180705:8,20190703:22.0539,20200617:6.2069,20210803:29.8701,20220913:12.1211,20230620:33.7839,20250828:150",
-    "fiyat": 2.89,
+    "fiyat": 2.74,
     "hisse_basi_tl": 0.1569,
     "odeme_sayisi": 1,
     "sanayi": "Office Equipment/Supplies",
@@ -3338,7 +3338,7 @@
   },
   "GEREL": {
     "bolunmeler": "20181113:10.6099,20190214:44.6525,20240930:200,20250718:55.1981",
-    "fiyat": 22.3,
+    "fiyat": 19.78,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Electrical Products",
@@ -3350,7 +3350,7 @@
   },
   "GESAN": {
     "bolunmeler": "20230404:300",
-    "fiyat": 31.32,
+    "fiyat": 30.96,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Electronic Equipment/Instruments",
@@ -3362,7 +3362,7 @@
   },
   "GIPTA": {
     "bolunmeler": "",
-    "fiyat": 23.74,
+    "fiyat": 21.4,
     "hisse_basi_tl": 1.553,
     "odeme_sayisi": 4,
     "sanayi": "Office Equipment/Supplies",
@@ -3379,7 +3379,7 @@
   },
   "GLBMD": {
     "bolunmeler": "20240814:195",
-    "fiyat": 6.17,
+    "fiyat": 5.76,
     "hisse_basi_tl": 0.0476,
     "odeme_sayisi": 1,
     "sanayi": "Investment Banks/Brokers",
@@ -3393,7 +3393,7 @@
   },
   "GLCVY": {
     "bolunmeler": "",
-    "fiyat": 33.06,
+    "fiyat": 31.9,
     "hisse_basi_tl": 2.5054,
     "odeme_sayisi": 1,
     "sanayi": "Financial Conglomerates",
@@ -3407,7 +3407,7 @@
   },
   "GLRMK": {
     "bolunmeler": "",
-    "fiyat": 115.5,
+    "fiyat": 112.4,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Engineering & Construction",
@@ -3419,7 +3419,7 @@
   },
   "GLRYH": {
     "bolunmeler": "",
-    "fiyat": 1.14,
+    "fiyat": 1.05,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Investment Managers",
@@ -3431,7 +3431,7 @@
   },
   "GLYHO": {
     "bolunmeler": "20250212:200",
-    "fiyat": 14.83,
+    "fiyat": 14.25,
     "hisse_basi_tl": 0.1026,
     "odeme_sayisi": 1,
     "sanayi": "Investment Banks/Brokers",
@@ -3445,7 +3445,7 @@
   },
   "GMTAS": {
     "bolunmeler": "20260116:101.0724",
-    "fiyat": 44.5,
+    "fiyat": 47.36,
     "hisse_basi_tl": 0.6,
     "odeme_sayisi": 1,
     "sanayi": "Food Retail",
@@ -3459,7 +3459,7 @@
   },
   "GOKNR": {
     "bolunmeler": "",
-    "fiyat": 11.39,
+    "fiyat": 10.98,
     "hisse_basi_tl": 0.6126,
     "odeme_sayisi": 2,
     "sanayi": "Food: Specialty/Candy",
@@ -3474,7 +3474,7 @@
   },
   "GOLDA": {
     "bolunmeler": "",
-    "fiyat": 5.15,
+    "fiyat": 5.07,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Food: Specialty/Candy",
@@ -3486,7 +3486,7 @@
   },
   "GOLTS": {
     "bolunmeler": "20181220:150",
-    "fiyat": 217.1,
+    "fiyat": 211.5,
     "hisse_basi_tl": 4.1667,
     "odeme_sayisi": 1,
     "sanayi": "Construction Materials",
@@ -3500,7 +3500,7 @@
   },
   "GOODY": {
     "bolunmeler": "20260702:462.963",
-    "fiyat": 1.7,
+    "fiyat": 1.67,
     "hisse_basi_tl": 0.3833,
     "odeme_sayisi": 1,
     "sanayi": "Automotive Aftermarket",
@@ -3514,7 +3514,7 @@
   },
   "GOZDE": {
     "bolunmeler": "",
-    "fiyat": 14.5,
+    "fiyat": 14.2,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Investment Banks/Brokers",
@@ -3526,7 +3526,7 @@
   },
   "GRNYO": {
     "bolunmeler": "20181106:4.6875,20190620:4.4776,20201002:7.1429",
-    "fiyat": 6.68,
+    "fiyat": 6.58,
     "hisse_basi_tl": 0.056,
     "odeme_sayisi": 1,
     "sanayi": "Investment Managers",
@@ -3540,7 +3540,7 @@
   },
   "GRSEL": {
     "bolunmeler": "",
-    "fiyat": 236.5,
+    "fiyat": 219.2,
     "hisse_basi_tl": 1.4706,
     "odeme_sayisi": 2,
     "sanayi": "Other Consumer Services",
@@ -3555,7 +3555,7 @@
   },
   "GRTHO": {
     "bolunmeler": "",
-    "fiyat": 55.45,
+    "fiyat": 62.0,
     "hisse_basi_tl": 0.8981,
     "odeme_sayisi": 2,
     "sanayi": "Wholesale Distributors",
@@ -3570,7 +3570,7 @@
   },
   "GSDDE": {
     "bolunmeler": "",
-    "fiyat": 9.43,
+    "fiyat": 9.27,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Marine Shipping",
@@ -3596,7 +3596,7 @@
   },
   "GSRAY": {
     "bolunmeler": "",
-    "fiyat": 0.68,
+    "fiyat": 0.66,
     "hisse_basi_tl": 17.077,
     "odeme_sayisi": 2,
     "sanayi": "Movies/Entertainment",
@@ -3611,7 +3611,7 @@
   },
   "GUBRF": {
     "bolunmeler": "",
-    "fiyat": 286.5,
+    "fiyat": 288.25,
     "hisse_basi_tl": 4.491,
     "odeme_sayisi": 1,
     "sanayi": "Chemicals: Specialty",
@@ -3625,7 +3625,7 @@
   },
   "GUNDG": {
     "bolunmeler": "",
-    "fiyat": 122.5,
+    "fiyat": 72.45,
     "hisse_basi_tl": 0.1538,
     "odeme_sayisi": 3,
     "sanayi": "Food: Meat/Fish/Dairy",
@@ -3641,7 +3641,7 @@
   },
   "GWIND": {
     "bolunmeler": "20230728:0.9739",
-    "fiyat": 17.5,
+    "fiyat": 17.46,
     "hisse_basi_tl": 0.7407,
     "odeme_sayisi": 1,
     "sanayi": "Alternative Power Generation",
@@ -3655,7 +3655,7 @@
   },
   "GZNMI": {
     "bolunmeler": "20221123:160",
-    "fiyat": 19.11,
+    "fiyat": 22.18,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Other Consumer Services",
@@ -3667,7 +3667,7 @@
   },
   "HALKB": {
     "bolunmeler": "20200521:97.9021,20220310:100.8719,20230330:44.5885,20260424:25",
-    "fiyat": 37.64,
+    "fiyat": 37.34,
     "hisse_basi_tl": 0.149,
     "odeme_sayisi": 1,
     "sanayi": "Major Banks",
@@ -3681,7 +3681,7 @@
   },
   "HATEK": {
     "bolunmeler": "20220608:200",
-    "fiyat": 6.39,
+    "fiyat": 5.84,
     "hisse_basi_tl": 0.4762,
     "odeme_sayisi": 1,
     "sanayi": "Textiles",
@@ -3695,7 +3695,7 @@
   },
   "HATSN": {
     "bolunmeler": "",
-    "fiyat": 22.08,
+    "fiyat": 20.82,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Trucks/Construction/Farm Machinery",
@@ -3707,7 +3707,7 @@
   },
   "HDFGS": {
     "bolunmeler": "20180611:13.913,20200904:9.2664,20210524:35.2313,20220803:14.0351,20230719:73.8462",
-    "fiyat": 1.09,
+    "fiyat": 1.15,
     "hisse_basi_tl": 0.015,
     "odeme_sayisi": 1,
     "sanayi": "Investment Managers",
@@ -3721,7 +3721,7 @@
   },
   "HEDEF": {
     "bolunmeler": "20220803:25,20240819:400,20250721:3.971,20260603:53.8891",
-    "fiyat": 3.81,
+    "fiyat": 4.33,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Financial Conglomerates",
@@ -3733,7 +3733,7 @@
   },
   "HEKTS": {
     "bolunmeler": "20261014:8.3282",
-    "fiyat": 1.56,
+    "fiyat": 1.45,
     "hisse_basi_tl": 0.1667,
     "odeme_sayisi": 1,
     "sanayi": "Chemicals: Major Diversified",
@@ -3747,7 +3747,7 @@
   },
   "HKTM": {
     "bolunmeler": "20240228:200",
-    "fiyat": 12.05,
+    "fiyat": 12.8,
     "hisse_basi_tl": 0.11,
     "odeme_sayisi": 1,
     "sanayi": "Industrial Machinery",
@@ -3761,7 +3761,7 @@
   },
   "HLGYO": {
     "bolunmeler": "20180620:4.6341,20190620:8.1585,20200827:4.5259,20210601:5.1546,20220530:2.6144,20230919:4.7771,20240904:17.0111,20250918:4.3478",
-    "fiyat": 3.31,
+    "fiyat": 3.17,
     "hisse_basi_tl": 0.5755,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Investment Trusts",
@@ -3775,7 +3775,7 @@
   },
   "HOROZ": {
     "bolunmeler": "",
-    "fiyat": 33.1,
+    "fiyat": 31.46,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Air Freight/Couriers",
@@ -3787,7 +3787,7 @@
   },
   "HRKET": {
     "bolunmeler": "20260921:1300",
-    "fiyat": 6.73,
+    "fiyat": 7.37,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Trucking",
@@ -3799,7 +3799,7 @@
   },
   "HTTBT": {
     "bolunmeler": "20241127:135.2941",
-    "fiyat": 27.72,
+    "fiyat": 26.14,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Packaged Software",
@@ -3811,7 +3811,7 @@
   },
   "HUBVC": {
     "bolunmeler": "20250109:300",
-    "fiyat": 2.09,
+    "fiyat": 2.08,
     "hisse_basi_tl": 0.03,
     "odeme_sayisi": 1,
     "sanayi": "Investment Managers",
@@ -3825,7 +3825,7 @@
   },
   "HUNER": {
     "bolunmeler": "",
-    "fiyat": 3.73,
+    "fiyat": 3.7,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Alternative Power Generation",
@@ -3837,7 +3837,7 @@
   },
   "HURGZ": {
     "bolunmeler": "20181224:7.2464",
-    "fiyat": 3.44,
+    "fiyat": 3.36,
     "hisse_basi_tl": 0.1,
     "odeme_sayisi": 1,
     "sanayi": "Publishing: Newspapers",
@@ -3851,7 +3851,7 @@
   },
   "ICBCT": {
     "bolunmeler": "",
-    "fiyat": 11.27,
+    "fiyat": 10.71,
     "hisse_basi_tl": 1.435,
     "odeme_sayisi": 1,
     "sanayi": "Major Banks",
@@ -3865,7 +3865,7 @@
   },
   "ICUGS": {
     "bolunmeler": "20240129:67.2684,20250616:400",
-    "fiyat": 1.16,
+    "fiyat": 1.17,
     "hisse_basi_tl": 0.55,
     "odeme_sayisi": 1,
     "sanayi": "Investment Managers",
@@ -3879,7 +3879,7 @@
   },
   "IDGYO": {
     "bolunmeler": "",
-    "fiyat": 2.77,
+    "fiyat": 2.12,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Real Estate Investment Trusts",
@@ -3891,7 +3891,7 @@
   },
   "IEYHO": {
     "bolunmeler": "",
-    "fiyat": 9.9,
+    "fiyat": 8.87,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Containers/Packaging",
@@ -3903,7 +3903,7 @@
   },
   "IHAAS": {
     "bolunmeler": "20230626:154.6875",
-    "fiyat": 9.57,
+    "fiyat": 9.2,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Miscellaneous Commercial Services",
@@ -3915,7 +3915,7 @@
   },
   "IHEVA": {
     "bolunmeler": "",
-    "fiyat": 1.8,
+    "fiyat": 1.7,
     "hisse_basi_tl": 0.02,
     "odeme_sayisi": 1,
     "sanayi": "Electronics/Appliances",
@@ -3929,7 +3929,7 @@
   },
   "IHGZT": {
     "bolunmeler": "20200728:50",
-    "fiyat": 0.81,
+    "fiyat": 0.79,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Publishing: Newspapers",
@@ -3941,7 +3941,7 @@
   },
   "IHLAS": {
     "bolunmeler": "",
-    "fiyat": 0.75,
+    "fiyat": 0.72,
     "hisse_basi_tl": 0.0024,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Development",
@@ -3955,7 +3955,7 @@
   },
   "IHLGM": {
     "bolunmeler": "20190924:98.077",
-    "fiyat": 1.26,
+    "fiyat": 1.12,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Real Estate Development",
@@ -3967,7 +3967,7 @@
   },
   "IHYAY": {
     "bolunmeler": "",
-    "fiyat": 0.86,
+    "fiyat": 0.8,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Media Conglomerates",
@@ -3979,7 +3979,7 @@
   },
   "IMASM": {
     "bolunmeler": "20230418:525,20240919:300",
-    "fiyat": 1.34,
+    "fiyat": 1.35,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Industrial Machinery",
@@ -3991,7 +3991,7 @@
   },
   "INDES": {
     "bolunmeler": "20210420:300,20231130:234.8214",
-    "fiyat": 8.05,
+    "fiyat": 7.85,
     "hisse_basi_tl": 0.2173,
     "odeme_sayisi": 1,
     "sanayi": "Electronics Distributors",
@@ -4005,7 +4005,7 @@
   },
   "INFO": {
     "bolunmeler": "20200611:81.3477,20210623:37.5758,20220802:65.0978,20241127:321.2,20260915:100",
-    "fiyat": 0.79,
+    "fiyat": 0.81,
     "hisse_basi_tl": 1.0,
     "odeme_sayisi": 1,
     "sanayi": "Investment Banks/Brokers",
@@ -4019,7 +4019,7 @@
   },
   "INGRM": {
     "bolunmeler": "",
-    "fiyat": 188.8,
+    "fiyat": 195.5,
     "hisse_basi_tl": 5.3412,
     "odeme_sayisi": 1,
     "sanayi": "Electronics Distributors",
@@ -4033,7 +4033,7 @@
   },
   "INTEK": {
     "bolunmeler": "",
-    "fiyat": 133.0,
+    "fiyat": 148.5,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Industrial Specialties",
@@ -4045,7 +4045,7 @@
   },
   "INTEM": {
     "bolunmeler": "",
-    "fiyat": 153.5,
+    "fiyat": 147.7,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Building Products",
@@ -4057,7 +4057,7 @@
   },
   "INTET": {
     "bolunmeler": "",
-    "fiyat": 35.7,
+    "fiyat": 31.82,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Electronic Production Equipment",
@@ -4069,7 +4069,7 @@
   },
   "INVEO": {
     "bolunmeler": "20220627:150,20240802:316.6667",
-    "fiyat": 3.62,
+    "fiyat": 3.39,
     "hisse_basi_tl": 0.02,
     "odeme_sayisi": 1,
     "sanayi": "Investment Managers",
@@ -4083,7 +4083,7 @@
   },
   "INVES": {
     "bolunmeler": "",
-    "fiyat": 657.0,
+    "fiyat": 727.0,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Financial Conglomerates",
@@ -4109,7 +4109,7 @@
   },
   "ISBIR": {
     "bolunmeler": "20210901:5000",
-    "fiyat": 43.9,
+    "fiyat": 43.98,
     "hisse_basi_tl": 1.0,
     "odeme_sayisi": 1,
     "sanayi": "Textiles",
@@ -4123,7 +4123,7 @@
   },
   "ISBTR": {
     "bolunmeler": "",
-    "fiyat": 372177.5,
+    "fiyat": 366997.5,
     "hisse_basi_tl": 2.0371,
     "odeme_sayisi": 1,
     "sanayi": "Major Banks",
@@ -4137,7 +4137,7 @@
   },
   "ISCTR": {
     "bolunmeler": "20220614:122.223,20240227:150.0005",
-    "fiyat": 11.81,
+    "fiyat": 11.63,
     "hisse_basi_tl": 0.5395,
     "odeme_sayisi": 1,
     "sanayi": "Major Banks",
@@ -4151,7 +4151,7 @@
   },
   "ISDMR": {
     "bolunmeler": "",
-    "fiyat": 47.0,
+    "fiyat": 48.2,
     "hisse_basi_tl": 4.5,
     "odeme_sayisi": 1,
     "sanayi": "Steel",
@@ -4165,7 +4165,7 @@
   },
   "ISFIN": {
     "bolunmeler": "20180528:6.9199",
-    "fiyat": 14.0,
+    "fiyat": 13.6,
     "hisse_basi_tl": 0.0377,
     "odeme_sayisi": 1,
     "sanayi": "Finance/Rental/Leasing",
@@ -4179,7 +4179,7 @@
   },
   "ISGSY": {
     "bolunmeler": "20251103:13.9263,20260703:487.8975",
-    "fiyat": 10.95,
+    "fiyat": 10.98,
     "hisse_basi_tl": 0.135,
     "odeme_sayisi": 1,
     "sanayi": "",
@@ -4193,7 +4193,7 @@
   },
   "ISGYO": {
     "bolunmeler": "20180504:4.9248",
-    "fiyat": 17.18,
+    "fiyat": 16.17,
     "hisse_basi_tl": 0.0834,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Investment Trusts",
@@ -4207,7 +4207,7 @@
   },
   "ISKPL": {
     "bolunmeler": "20210914:311.0186,20250806:604.495",
-    "fiyat": 2.83,
+    "fiyat": 2.69,
     "hisse_basi_tl": 0.0004,
     "odeme_sayisi": 1,
     "sanayi": "Miscellaneous Manufacturing",
@@ -4235,7 +4235,7 @@
   },
   "ISMEN": {
     "bolunmeler": "20230719:322.5352",
-    "fiyat": 25.22,
+    "fiyat": 24.68,
     "hisse_basi_tl": 3.1667,
     "odeme_sayisi": 1,
     "sanayi": "Investment Banks/Brokers",
@@ -4249,7 +4249,7 @@
   },
   "ISSEN": {
     "bolunmeler": "20230301:200",
-    "fiyat": 4.43,
+    "fiyat": 4.11,
     "hisse_basi_tl": 0.04,
     "odeme_sayisi": 1,
     "sanayi": "Textiles",
@@ -4263,7 +4263,7 @@
   },
   "ISVEA": {
     "bolunmeler": "",
-    "fiyat": 21.46,
+    "fiyat": 21.56,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Building Products",
@@ -4275,7 +4275,7 @@
   },
   "ISYAT": {
     "bolunmeler": "",
-    "fiyat": 5.48,
+    "fiyat": 5.4,
     "hisse_basi_tl": 0.35,
     "odeme_sayisi": 1,
     "sanayi": "",
@@ -4289,7 +4289,7 @@
   },
   "IZENR": {
     "bolunmeler": "20241129:325",
-    "fiyat": 3.6,
+    "fiyat": 3.44,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Alternative Power Generation",
@@ -4301,7 +4301,7 @@
   },
   "IZFAS": {
     "bolunmeler": "",
-    "fiyat": 11.6,
+    "fiyat": 10.2,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Miscellaneous Manufacturing",
@@ -4313,7 +4313,7 @@
   },
   "IZINV": {
     "bolunmeler": "20220322:5.0771,20240624:12.652",
-    "fiyat": 24.7,
+    "fiyat": 23.3,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Food: Meat/Fish/Dairy",
@@ -4325,7 +4325,7 @@
   },
   "IZMDC": {
     "bolunmeler": "",
-    "fiyat": 6.29,
+    "fiyat": 6.67,
     "hisse_basi_tl": 0.0796,
     "odeme_sayisi": 1,
     "sanayi": "Steel",
@@ -4339,7 +4339,7 @@
   },
   "JANTS": {
     "bolunmeler": "20210507:695,20240531:693.2461",
-    "fiyat": 10.13,
+    "fiyat": 10.12,
     "hisse_basi_tl": 0.0307,
     "odeme_sayisi": 1,
     "sanayi": "Auto Parts: OEM",
@@ -4353,7 +4353,7 @@
   },
   "KAPLM": {
     "bolunmeler": "",
-    "fiyat": 112.9,
+    "fiyat": 100.1,
     "hisse_basi_tl": 0.3324,
     "odeme_sayisi": 1,
     "sanayi": "Containers/Packaging",
@@ -4367,7 +4367,7 @@
   },
   "KARCL": {
     "bolunmeler": "",
-    "fiyat": 45.2,
+    "fiyat": 40.5,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Steel",
@@ -4379,7 +4379,7 @@
   },
   "KAREL": {
     "bolunmeler": "20210906:242.9355",
-    "fiyat": 3.87,
+    "fiyat": 3.91,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Telecommunications Equipment",
@@ -4391,7 +4391,7 @@
   },
   "KARSN": {
     "bolunmeler": "",
-    "fiyat": 7.09,
+    "fiyat": 6.73,
     "hisse_basi_tl": 0.7863,
     "odeme_sayisi": 1,
     "sanayi": "Trucks/Construction/Farm Machinery",
@@ -4405,7 +4405,7 @@
   },
   "KARTN": {
     "bolunmeler": "20201225:2543.6244",
-    "fiyat": 83.9,
+    "fiyat": 88.5,
     "hisse_basi_tl": 1.8372,
     "odeme_sayisi": 1,
     "sanayi": "Containers/Packaging",
@@ -4419,7 +4419,7 @@
   },
   "KATMR": {
     "bolunmeler": "",
-    "fiyat": 1.23,
+    "fiyat": 1.14,
     "hisse_basi_tl": 0.2,
     "odeme_sayisi": 1,
     "sanayi": "Trucks/Construction/Farm Machinery",
@@ -4433,7 +4433,7 @@
   },
   "KAYSE": {
     "bolunmeler": "20260106:324.9292",
-    "fiyat": 2.06,
+    "fiyat": 2.05,
     "hisse_basi_tl": 0.2878,
     "odeme_sayisi": 2,
     "sanayi": "Biotechnology",
@@ -4448,7 +4448,7 @@
   },
   "KBORU": {
     "bolunmeler": "20250604:500",
-    "fiyat": 10.68,
+    "fiyat": 10.2,
     "hisse_basi_tl": 0.0208,
     "odeme_sayisi": 1,
     "sanayi": "Miscellaneous Manufacturing",
@@ -4462,7 +4462,7 @@
   },
   "KCAER": {
     "bolunmeler": "20221206:181.6146,20241128:191.2237",
-    "fiyat": 10.41,
+    "fiyat": 10.08,
     "hisse_basi_tl": 0.1697,
     "odeme_sayisi": 1,
     "sanayi": "Steel",
@@ -4476,7 +4476,7 @@
   },
   "KCHOL": {
     "bolunmeler": "",
-    "fiyat": 189.4,
+    "fiyat": 188.5,
     "hisse_basi_tl": 6.83,
     "odeme_sayisi": 1,
     "sanayi": "Oil Refining/Marketing",
@@ -4490,7 +4490,7 @@
   },
   "KENT": {
     "bolunmeler": "",
-    "fiyat": 241.6,
+    "fiyat": 235.4,
     "hisse_basi_tl": 1.9739,
     "odeme_sayisi": 1,
     "sanayi": "Food: Specialty/Candy",
@@ -4504,7 +4504,7 @@
   },
   "KERVN": {
     "bolunmeler": "",
-    "fiyat": 6.3,
+    "fiyat": 6.2,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Hotels/Resorts/Cruise lines",
@@ -4516,7 +4516,7 @@
   },
   "KFEIN": {
     "bolunmeler": "20180705:4.7222,20180906:4.7745,20250814:900",
-    "fiyat": 4.65,
+    "fiyat": 4.58,
     "hisse_basi_tl": 0.0203,
     "odeme_sayisi": 1,
     "sanayi": "Packaged Software",
@@ -4530,7 +4530,7 @@
   },
   "KGYO": {
     "bolunmeler": "20240827:53.566,20250312:1527.9649",
-    "fiyat": 7.26,
+    "fiyat": 6.38,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Real Estate Development",
@@ -4542,7 +4542,7 @@
   },
   "KIMMR": {
     "bolunmeler": "",
-    "fiyat": 10.29,
+    "fiyat": 10.09,
     "hisse_basi_tl": 0.4167,
     "odeme_sayisi": 2,
     "sanayi": "Food Retail",
@@ -4557,7 +4557,7 @@
   },
   "KLGYO": {
     "bolunmeler": "",
-    "fiyat": 3.35,
+    "fiyat": 3.28,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Real Estate Investment Trusts",
@@ -4569,7 +4569,7 @@
   },
   "KLKIM": {
     "bolunmeler": "20230927:300",
-    "fiyat": 18.58,
+    "fiyat": 17.95,
     "hisse_basi_tl": 0.6522,
     "odeme_sayisi": 1,
     "sanayi": "Chemicals: Major Diversified",
@@ -4583,7 +4583,7 @@
   },
   "KLMSN": {
     "bolunmeler": "20180918:11.5467,20210825:24.2177",
-    "fiyat": 17.05,
+    "fiyat": 15.21,
     "hisse_basi_tl": 0.0758,
     "odeme_sayisi": 1,
     "sanayi": "Industrial Machinery",
@@ -4597,7 +4597,7 @@
   },
   "KLNMA": {
     "bolunmeler": "20210630:18.75",
-    "fiyat": 6.65,
+    "fiyat": 6.69,
     "hisse_basi_tl": 0.0122,
     "odeme_sayisi": 1,
     "sanayi": "Investment Banks/Brokers",
@@ -4611,7 +4611,7 @@
   },
   "KLRHO": {
     "bolunmeler": "20230606:150,20260930:80",
-    "fiyat": 10.09,
+    "fiyat": 9.6,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Food: Major Diversified",
@@ -4623,7 +4623,7 @@
   },
   "KLSER": {
     "bolunmeler": "",
-    "fiyat": 16.05,
+    "fiyat": 14.46,
     "hisse_basi_tl": 0.1943,
     "odeme_sayisi": 1,
     "sanayi": "Building Products",
@@ -4637,7 +4637,7 @@
   },
   "KLSYN": {
     "bolunmeler": "",
-    "fiyat": 13.23,
+    "fiyat": 13.1,
     "hisse_basi_tl": 0.15,
     "odeme_sayisi": 1,
     "sanayi": "Home Furnishings",
@@ -4651,7 +4651,7 @@
   },
   "KLYPV": {
     "bolunmeler": "20260914:11.8212",
-    "fiyat": 47.7,
+    "fiyat": 46.42,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Electrical Products",
@@ -4663,7 +4663,7 @@
   },
   "KMPUR": {
     "bolunmeler": "20230809:100,20240918:100",
-    "fiyat": 10.28,
+    "fiyat": 11.13,
     "hisse_basi_tl": 0.4936,
     "odeme_sayisi": 1,
     "sanayi": "Industrial Conglomerates",
@@ -4677,7 +4677,7 @@
   },
   "KNFRT": {
     "bolunmeler": "20191030:400,20210913:300,20240129:100",
-    "fiyat": 6.97,
+    "fiyat": 8.48,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Food: Specialty/Candy",
@@ -4689,7 +4689,7 @@
   },
   "KOCMT": {
     "bolunmeler": "20250924:449.4505",
-    "fiyat": 2.22,
+    "fiyat": 2.24,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Steel",
@@ -4701,7 +4701,7 @@
   },
   "KONKA": {
     "bolunmeler": "20251024:200",
-    "fiyat": 6.24,
+    "fiyat": 6.02,
     "hisse_basi_tl": 0.8166,
     "odeme_sayisi": 1,
     "sanayi": "Containers/Packaging",
@@ -4715,7 +4715,7 @@
   },
   "KONTR": {
     "bolunmeler": "20201105:5,20220901:425.4516",
-    "fiyat": 2.2,
+    "fiyat": 1.88,
     "hisse_basi_tl": 0.0308,
     "odeme_sayisi": 1,
     "sanayi": "Electric Utilities",
@@ -4729,7 +4729,7 @@
   },
   "KONYA": {
     "bolunmeler": "",
-    "fiyat": 2797.5,
+    "fiyat": 2765.0,
     "hisse_basi_tl": 6.6,
     "odeme_sayisi": 1,
     "sanayi": "Construction Materials",
@@ -4743,7 +4743,7 @@
   },
   "KOPOL": {
     "bolunmeler": "20241203:500",
-    "fiyat": 2.72,
+    "fiyat": 2.65,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Textiles",
@@ -4755,7 +4755,7 @@
   },
   "KORDS": {
     "bolunmeler": "20260914:1799.9012",
-    "fiyat": 2.23,
+    "fiyat": 2.25,
     "hisse_basi_tl": 0.293,
     "odeme_sayisi": 1,
     "sanayi": "Textiles",
@@ -4769,7 +4769,7 @@
   },
   "KOTON": {
     "bolunmeler": "",
-    "fiyat": 7.74,
+    "fiyat": 7.79,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Apparel/Footwear",
@@ -4781,7 +4781,7 @@
   },
   "KPEKS": {
     "bolunmeler": "",
-    "fiyat": 45.94,
+    "fiyat": 45.02,
     "hisse_basi_tl": 0.5995,
     "odeme_sayisi": 1,
     "sanayi": "Industrial Specialties",
@@ -4795,7 +4795,7 @@
   },
   "KRDMA": {
     "bolunmeler": "",
-    "fiyat": 31.14,
+    "fiyat": 29.98,
     "hisse_basi_tl": 0.2193,
     "odeme_sayisi": 2,
     "sanayi": "Steel",
@@ -4810,7 +4810,7 @@
   },
   "KRDMB": {
     "bolunmeler": "",
-    "fiyat": 43.9,
+    "fiyat": 41.18,
     "hisse_basi_tl": 0.2193,
     "odeme_sayisi": 2,
     "sanayi": "Steel",
@@ -4825,7 +4825,7 @@
   },
   "KRDMD": {
     "bolunmeler": "",
-    "fiyat": 36.38,
+    "fiyat": 35.84,
     "hisse_basi_tl": 0.2193,
     "odeme_sayisi": 2,
     "sanayi": "Steel",
@@ -4840,7 +4840,7 @@
   },
   "KRGYO": {
     "bolunmeler": "20241211:400",
-    "fiyat": 3.39,
+    "fiyat": 3.31,
     "hisse_basi_tl": 0.0384,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Investment Trusts",
@@ -4854,7 +4854,7 @@
   },
   "KRONT": {
     "bolunmeler": "20230406:200",
-    "fiyat": 14.72,
+    "fiyat": 14.39,
     "hisse_basi_tl": 0.166,
     "odeme_sayisi": 1,
     "sanayi": "Major Telecommunications",
@@ -4868,7 +4868,7 @@
   },
   "KRPLS": {
     "bolunmeler": "",
-    "fiyat": 11.23,
+    "fiyat": 11.24,
     "hisse_basi_tl": 0.0556,
     "odeme_sayisi": 1,
     "sanayi": "Household/Personal Care",
@@ -4882,7 +4882,7 @@
   },
   "KRSTL": {
     "bolunmeler": "",
-    "fiyat": 5.34,
+    "fiyat": 5.37,
     "hisse_basi_tl": 0.5118,
     "odeme_sayisi": 1,
     "sanayi": "Beverages: Non-Alcoholic",
@@ -4896,7 +4896,7 @@
   },
   "KRTEK": {
     "bolunmeler": "",
-    "fiyat": 4.26,
+    "fiyat": 4.12,
     "hisse_basi_tl": 0.1,
     "odeme_sayisi": 1,
     "sanayi": "Textiles",
@@ -4910,7 +4910,7 @@
   },
   "KRVGD": {
     "bolunmeler": "20210920:28,20240802:800",
-    "fiyat": 1.65,
+    "fiyat": 1.62,
     "hisse_basi_tl": 0.0515,
     "odeme_sayisi": 2,
     "sanayi": "Food: Specialty/Candy",
@@ -4925,7 +4925,7 @@
   },
   "KSTUR": {
     "bolunmeler": "",
-    "fiyat": 1348.0,
+    "fiyat": 1340.0,
     "hisse_basi_tl": 16.0,
     "odeme_sayisi": 1,
     "sanayi": "Hotels/Resorts/Cruise lines",
@@ -4939,7 +4939,7 @@
   },
   "KTLEV": {
     "bolunmeler": "20250604:1050,20260803:238.1643",
-    "fiyat": 8.01,
+    "fiyat": 10.06,
     "hisse_basi_tl": 0.3865,
     "odeme_sayisi": 4,
     "sanayi": "Finance/Rental/Leasing",
@@ -4956,7 +4956,7 @@
   },
   "KTSKR": {
     "bolunmeler": "",
-    "fiyat": 47.72,
+    "fiyat": 46.66,
     "hisse_basi_tl": 6.5217,
     "odeme_sayisi": 1,
     "sanayi": "Agricultural Commodities/Milling",
@@ -4970,7 +4970,7 @@
   },
   "KUTPO": {
     "bolunmeler": "",
-    "fiyat": 52.35,
+    "fiyat": 54.45,
     "hisse_basi_tl": 0.1002,
     "odeme_sayisi": 1,
     "sanayi": "Home Furnishings",
@@ -4984,7 +4984,7 @@
   },
   "KUVVA": {
     "bolunmeler": "20220505:87.0265,20231005:23.5842",
-    "fiyat": 51.4,
+    "fiyat": 48.86,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Other Consumer Specialties",
@@ -4996,7 +4996,7 @@
   },
   "KUYAS": {
     "bolunmeler": "20241127:300",
-    "fiyat": 10.13,
+    "fiyat": 9.91,
     "hisse_basi_tl": 0.0423,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Development",
@@ -5010,7 +5010,7 @@
   },
   "KZBGY": {
     "bolunmeler": "20220720:25,20250107:300,20260217:233.3333",
-    "fiyat": 1.08,
+    "fiyat": 1.04,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Real Estate Investment Trusts",
@@ -5022,7 +5022,7 @@
   },
   "KZGYO": {
     "bolunmeler": "",
-    "fiyat": 14.59,
+    "fiyat": 15.56,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Real Estate Investment Trusts",
@@ -5034,7 +5034,7 @@
   },
   "LIDER": {
     "bolunmeler": "20231208:150,20251015:400",
-    "fiyat": 5.0,
+    "fiyat": 5.03,
     "hisse_basi_tl": 0.1426,
     "odeme_sayisi": 4,
     "sanayi": "Finance/Rental/Leasing",
@@ -5051,7 +5051,7 @@
   },
   "LIDFA": {
     "bolunmeler": "20181204:50,20200511:100,20220928:50,20230623:88,20240813:120,20260114:95,20260915:51.5427",
-    "fiyat": 1.52,
+    "fiyat": 1.45,
     "hisse_basi_tl": 0.1564,
     "odeme_sayisi": 1,
     "sanayi": "Finance/Rental/Leasing",
@@ -5065,7 +5065,7 @@
   },
   "LILAK": {
     "bolunmeler": "20260424:200",
-    "fiyat": 17.87,
+    "fiyat": 17.07,
     "hisse_basi_tl": 1.5255,
     "odeme_sayisi": 1,
     "sanayi": "Household/Personal Care",
@@ -5079,7 +5079,7 @@
   },
   "LINK": {
     "bolunmeler": "20210106:100,20250203:97.7284,20260316:4000",
-    "fiyat": 2.52,
+    "fiyat": 2.41,
     "hisse_basi_tl": 2.25,
     "odeme_sayisi": 1,
     "sanayi": "Information Technology Services",
@@ -5093,7 +5093,7 @@
   },
   "LKMNH": {
     "bolunmeler": "20210609:50,20240918:500",
-    "fiyat": 9.3,
+    "fiyat": 8.36,
     "hisse_basi_tl": 0.463,
     "odeme_sayisi": 2,
     "sanayi": "Medical/Nursing Services",
@@ -5108,7 +5108,7 @@
   },
   "LMKDC": {
     "bolunmeler": "",
-    "fiyat": 20.2,
+    "fiyat": 19.89,
     "hisse_basi_tl": 2.0,
     "odeme_sayisi": 1,
     "sanayi": "Construction Materials",
@@ -5122,7 +5122,7 @@
   },
   "LOGO": {
     "bolunmeler": "20210621:300",
-    "fiyat": 118.4,
+    "fiyat": 123.1,
     "hisse_basi_tl": 5.2632,
     "odeme_sayisi": 1,
     "sanayi": "Information Technology Services",
@@ -5136,7 +5136,7 @@
   },
   "LRSHO": {
     "bolunmeler": "20200717:11.1111",
-    "fiyat": 1.42,
+    "fiyat": 1.41,
     "hisse_basi_tl": 0.151,
     "odeme_sayisi": 1,
     "sanayi": "Food: Major Diversified",
@@ -5150,7 +5150,7 @@
   },
   "LUKSK": {
     "bolunmeler": "20230515:180",
-    "fiyat": 47.78,
+    "fiyat": 46.18,
     "hisse_basi_tl": 0.1429,
     "odeme_sayisi": 1,
     "sanayi": "Agricultural Commodities/Milling",
@@ -5164,7 +5164,7 @@
   },
   "LXGYO": {
     "bolunmeler": "",
-    "fiyat": 4.91,
+    "fiyat": 4.56,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Real Estate Investment Trusts",
@@ -5176,7 +5176,7 @@
   },
   "LYDHO": {
     "bolunmeler": "20260120:69.2266",
-    "fiyat": 14.62,
+    "fiyat": 12.0,
     "hisse_basi_tl": 0.5347,
     "odeme_sayisi": 1,
     "sanayi": "Alternative Power Generation",
@@ -5190,7 +5190,7 @@
   },
   "LYDYE": {
     "bolunmeler": "20240917:69.1168",
-    "fiyat": 2259.0,
+    "fiyat": 2289.0,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Food: Specialty/Candy",
@@ -5202,7 +5202,7 @@
   },
   "MAALT": {
     "bolunmeler": "20231025:26.3176,20251223:24.0123",
-    "fiyat": 738.0,
+    "fiyat": 713.0,
     "hisse_basi_tl": 0.25,
     "odeme_sayisi": 1,
     "sanayi": "Hotels/Resorts/Cruise lines",
@@ -5216,7 +5216,7 @@
   },
   "MACKO": {
     "bolunmeler": "20250415:300",
-    "fiyat": 20.14,
+    "fiyat": 21.76,
     "hisse_basi_tl": 4.5,
     "odeme_sayisi": 2,
     "sanayi": "Advertising/Marketing Services",
@@ -5231,7 +5231,7 @@
   },
   "MAGEN": {
     "bolunmeler": "20231129:187.8049,20250930:150",
-    "fiyat": 3.35,
+    "fiyat": 2.98,
     "hisse_basi_tl": 0.0244,
     "odeme_sayisi": 1,
     "sanayi": "Alternative Power Generation",
@@ -5245,7 +5245,7 @@
   },
   "MAKIM": {
     "bolunmeler": "20240326:100",
-    "fiyat": 10.85,
+    "fiyat": 11.82,
     "hisse_basi_tl": 0.1657,
     "odeme_sayisi": 1,
     "sanayi": "Computer Communications",
@@ -5259,7 +5259,7 @@
   },
   "MAKTK": {
     "bolunmeler": "",
-    "fiyat": 5.22,
+    "fiyat": 5.83,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Industrial Machinery",
@@ -5271,7 +5271,7 @@
   },
   "MANAS": {
     "bolunmeler": "20230113:318",
-    "fiyat": 3.76,
+    "fiyat": 3.44,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Industrial Machinery",
@@ -5283,7 +5283,7 @@
   },
   "MARBL": {
     "bolunmeler": "",
-    "fiyat": 8.11,
+    "fiyat": 7.8,
     "hisse_basi_tl": 0.0558,
     "odeme_sayisi": 1,
     "sanayi": "Construction Materials",
@@ -5297,7 +5297,7 @@
   },
   "MARMR": {
     "bolunmeler": "",
-    "fiyat": 1.07,
+    "fiyat": 1.03,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Real Estate Development",
@@ -5309,7 +5309,7 @@
   },
   "MARTI": {
     "bolunmeler": "",
-    "fiyat": 1.01,
+    "fiyat": 0.97,
     "hisse_basi_tl": 0.22,
     "odeme_sayisi": 1,
     "sanayi": "Hotels/Resorts/Cruise lines",
@@ -5323,7 +5323,7 @@
   },
   "MASFN": {
     "bolunmeler": "",
-    "fiyat": 31.8,
+    "fiyat": 29.26,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Engineering & Construction",
@@ -5335,7 +5335,7 @@
   },
   "MAVI": {
     "bolunmeler": "20220516:100,20230516:100,20240319:100,20250424:100",
-    "fiyat": 31.7,
+    "fiyat": 30.58,
     "hisse_basi_tl": 1.673,
     "odeme_sayisi": 1,
     "sanayi": "Apparel/Footwear",
@@ -5349,7 +5349,7 @@
   },
   "MCARD": {
     "bolunmeler": "",
-    "fiyat": 109.1,
+    "fiyat": 102.8,
     "hisse_basi_tl": 7.9707,
     "odeme_sayisi": 2,
     "sanayi": "Miscellaneous Commercial Services",
@@ -5364,7 +5364,7 @@
   },
   "MEDTR": {
     "bolunmeler": "20220222:250",
-    "fiyat": 16.94,
+    "fiyat": 17.19,
     "hisse_basi_tl": 0.2269,
     "odeme_sayisi": 2,
     "sanayi": "Medical Specialties",
@@ -5379,7 +5379,7 @@
   },
   "MEGAP": {
     "bolunmeler": "20201221:43.7059,20211220:30.1085,20220811:152.8255,20240514:10",
-    "fiyat": 0.88,
+    "fiyat": 0.84,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Textiles",
@@ -5391,7 +5391,7 @@
   },
   "MEGMT": {
     "bolunmeler": "20260921:860",
-    "fiyat": 3.48,
+    "fiyat": 3.24,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Other Metals/Minerals",
@@ -5403,7 +5403,7 @@
   },
   "MEKAG": {
     "bolunmeler": "20250814:1180",
-    "fiyat": 1.4,
+    "fiyat": 1.28,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Industrial Machinery",
@@ -5415,7 +5415,7 @@
   },
   "MEPET": {
     "bolunmeler": "",
-    "fiyat": 15.09,
+    "fiyat": 13.55,
     "hisse_basi_tl": 0.0855,
     "odeme_sayisi": 1,
     "sanayi": "Specialty Stores",
@@ -5429,7 +5429,7 @@
   },
   "MERCN": {
     "bolunmeler": "20230929:200,20261102:200",
-    "fiyat": 3.09,
+    "fiyat": 3.06,
     "hisse_basi_tl": 0.2101,
     "odeme_sayisi": 1,
     "sanayi": "Industrial Specialties",
@@ -5443,7 +5443,7 @@
   },
   "MERIT": {
     "bolunmeler": "20241210:1100",
-    "fiyat": 10.73,
+    "fiyat": 10.06,
     "hisse_basi_tl": 0.5,
     "odeme_sayisi": 1,
     "sanayi": "Hotels/Resorts/Cruise lines",
@@ -5457,7 +5457,7 @@
   },
   "MERKO": {
     "bolunmeler": "20210604:9.9342,20220815:21.5911,20240115:14.6258,20251009:13.842,20260505:638.3383",
-    "fiyat": 0.87,
+    "fiyat": 0.83,
     "hisse_basi_tl": 0.17,
     "odeme_sayisi": 1,
     "sanayi": "Food: Specialty/Candy",
@@ -5471,7 +5471,7 @@
   },
   "METEN": {
     "bolunmeler": "",
-    "fiyat": 20.68,
+    "fiyat": 20.0,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Alternative Power Generation",
@@ -5483,7 +5483,7 @@
   },
   "METRO": {
     "bolunmeler": "",
-    "fiyat": 8.63,
+    "fiyat": 8.7,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Food: Meat/Fish/Dairy",
@@ -5495,7 +5495,7 @@
   },
   "MEYSU": {
     "bolunmeler": "",
-    "fiyat": 6.9,
+    "fiyat": 6.87,
     "hisse_basi_tl": 0.05,
     "odeme_sayisi": 1,
     "sanayi": "Food: Major Diversified",
@@ -5509,7 +5509,7 @@
   },
   "MGROS": {
     "bolunmeler": "20180903:1.6987",
-    "fiyat": 410.25,
+    "fiyat": 403.0,
     "hisse_basi_tl": 11.0464,
     "odeme_sayisi": 2,
     "sanayi": "Food Retail",
@@ -5524,7 +5524,7 @@
   },
   "MHRGY": {
     "bolunmeler": "20250915:50,20260908:50",
-    "fiyat": 1.85,
+    "fiyat": 2.19,
     "hisse_basi_tl": 0.0681,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Development",
@@ -5538,7 +5538,7 @@
   },
   "MIATK": {
     "bolunmeler": "20231120:1200,20261113:99.6991",
-    "fiyat": 21.54,
+    "fiyat": 20.2,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Information Technology Services",
@@ -5550,7 +5550,7 @@
   },
   "MMCAS": {
     "bolunmeler": "",
-    "fiyat": 12.98,
+    "fiyat": 11.5,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Air Freight/Couriers",
@@ -5562,7 +5562,7 @@
   },
   "MNDRS": {
     "bolunmeler": "20230815:10.917",
-    "fiyat": 8.68,
+    "fiyat": 8.11,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Apparel/Footwear",
@@ -5588,7 +5588,7 @@
   },
   "MOBTL": {
     "bolunmeler": "",
-    "fiyat": 8.34,
+    "fiyat": 8.82,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Electronics Distributors",
@@ -5600,7 +5600,7 @@
   },
   "MOGAN": {
     "bolunmeler": "",
-    "fiyat": 7.85,
+    "fiyat": 7.51,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Alternative Power Generation",
@@ -5612,7 +5612,7 @@
   },
   "MOPAS": {
     "bolunmeler": "",
-    "fiyat": 14.01,
+    "fiyat": 13.86,
     "hisse_basi_tl": 0.5494,
     "odeme_sayisi": 2,
     "sanayi": "Department Stores",
@@ -5627,7 +5627,7 @@
   },
   "MPARK": {
     "bolunmeler": "",
-    "fiyat": 433.25,
+    "fiyat": 430.0,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Hospital/Nursing Management",
@@ -5639,7 +5639,7 @@
   },
   "MRGYO": {
     "bolunmeler": "20240325:14,20241220:190",
-    "fiyat": 1.0,
+    "fiyat": 0.94,
     "hisse_basi_tl": 0.0047,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Investment Trusts",
@@ -5653,7 +5653,7 @@
   },
   "MRSHL": {
     "bolunmeler": "20230216:9.9413",
-    "fiyat": 1060.0,
+    "fiyat": 1045.0,
     "hisse_basi_tl": 0.36,
     "odeme_sayisi": 1,
     "sanayi": "Industrial Specialties",
@@ -5667,7 +5667,7 @@
   },
   "MSGYO": {
     "bolunmeler": "20180706:100,20181212:72.0762,20250321:250",
-    "fiyat": 4.04,
+    "fiyat": 4.01,
     "hisse_basi_tl": 0.4257,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Development",
@@ -5681,7 +5681,7 @@
   },
   "MTRKS": {
     "bolunmeler": "20211018:37.4359,20240117:50,20241128:150",
-    "fiyat": 12.17,
+    "fiyat": 12.33,
     "hisse_basi_tl": 0.1991,
     "odeme_sayisi": 1,
     "sanayi": "Data Processing Services",
@@ -5695,7 +5695,7 @@
   },
   "MTRYO": {
     "bolunmeler": "",
-    "fiyat": 6.27,
+    "fiyat": 5.99,
     "hisse_basi_tl": 0.0518,
     "odeme_sayisi": 1,
     "sanayi": "Investment Trusts/Mutual Funds",
@@ -5709,7 +5709,7 @@
   },
   "MZHLD": {
     "bolunmeler": "20221123:901.8365",
-    "fiyat": 3.47,
+    "fiyat": 3.58,
     "hisse_basi_tl": 0.0705,
     "odeme_sayisi": 1,
     "sanayi": "Miscellaneous Manufacturing",
@@ -5723,7 +5723,7 @@
   },
   "NATEN": {
     "bolunmeler": "20231129:400,20250826:400",
-    "fiyat": 2.73,
+    "fiyat": 2.55,
     "hisse_basi_tl": 1.0,
     "odeme_sayisi": 1,
     "sanayi": "Engineering & Construction",
@@ -5737,7 +5737,7 @@
   },
   "NETAS": {
     "bolunmeler": "",
-    "fiyat": 45.4,
+    "fiyat": 44.24,
     "hisse_basi_tl": 1.095,
     "odeme_sayisi": 1,
     "sanayi": "Information Technology Services",
@@ -5751,7 +5751,7 @@
   },
   "NETCD": {
     "bolunmeler": "",
-    "fiyat": 84.65,
+    "fiyat": 72.0,
     "hisse_basi_tl": 4.3796,
     "odeme_sayisi": 1,
     "sanayi": "Packaged Software",
@@ -5765,7 +5765,7 @@
   },
   "NETGL": {
     "bolunmeler": "",
-    "fiyat": 14.4,
+    "fiyat": 11.6,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Miscellaneous Manufacturing",
@@ -5777,7 +5777,7 @@
   },
   "NIBAS": {
     "bolunmeler": "20251215:500",
-    "fiyat": 2.13,
+    "fiyat": 2.1,
     "hisse_basi_tl": 0.0177,
     "odeme_sayisi": 1,
     "sanayi": "Engineering & Construction",
@@ -5791,7 +5791,7 @@
   },
   "NTGAZ": {
     "bolunmeler": "20230823:100,20240725:200",
-    "fiyat": 8.21,
+    "fiyat": 8.38,
     "hisse_basi_tl": 0.8696,
     "odeme_sayisi": 1,
     "sanayi": "Gas Distributors",
@@ -5805,7 +5805,7 @@
   },
   "NTHOL": {
     "bolunmeler": "",
-    "fiyat": 32.58,
+    "fiyat": 29.92,
     "hisse_basi_tl": 0.1936,
     "odeme_sayisi": 1,
     "sanayi": "Hotels/Resorts/Cruise lines",
@@ -5819,7 +5819,7 @@
   },
   "NUGYO": {
     "bolunmeler": "20190701:156.25,20200318:43.9024,20210303:5.1525,20220325:8.107",
-    "fiyat": 6.29,
+    "fiyat": 5.78,
     "hisse_basi_tl": 0.0733,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Investment Trusts",
@@ -5833,7 +5833,7 @@
   },
   "NUHCM": {
     "bolunmeler": "",
-    "fiyat": 162.2,
+    "fiyat": 175.5,
     "hisse_basi_tl": 22.5,
     "odeme_sayisi": 1,
     "sanayi": "Construction Materials",
@@ -5847,7 +5847,7 @@
   },
   "OBAMS": {
     "bolunmeler": "20251201:500",
-    "fiyat": 3.13,
+    "fiyat": 2.97,
     "hisse_basi_tl": 0.0349,
     "odeme_sayisi": 1,
     "sanayi": "Food: Specialty/Candy",
@@ -5861,7 +5861,7 @@
   },
   "OBASE": {
     "bolunmeler": "",
-    "fiyat": 16.76,
+    "fiyat": 17.0,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Packaged Software",
@@ -5873,7 +5873,7 @@
   },
   "ODAS": {
     "bolunmeler": "",
-    "fiyat": 4.07,
+    "fiyat": 3.72,
     "hisse_basi_tl": 0.119,
     "odeme_sayisi": 1,
     "sanayi": "Electric Utilities",
@@ -5887,7 +5887,7 @@
   },
   "ODINE": {
     "bolunmeler": "",
-    "fiyat": 66.65,
+    "fiyat": 66.9,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Packaged Software",
@@ -5899,7 +5899,7 @@
   },
   "OFSYM": {
     "bolunmeler": "",
-    "fiyat": 40.46,
+    "fiyat": 37.5,
     "hisse_basi_tl": 0.8416,
     "odeme_sayisi": 2,
     "sanayi": "Agricultural Commodities/Milling",
@@ -5914,7 +5914,7 @@
   },
   "ONCSM": {
     "bolunmeler": "",
-    "fiyat": 91.25,
+    "fiyat": 91.15,
     "hisse_basi_tl": 0.4149,
     "odeme_sayisi": 1,
     "sanayi": "Pharmaceuticals: Major",
@@ -5928,7 +5928,7 @@
   },
   "ONRYT": {
     "bolunmeler": "20260914:300",
-    "fiyat": 7.22,
+    "fiyat": 7.23,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Computer Communications",
@@ -5940,7 +5940,7 @@
   },
   "ORCAY": {
     "bolunmeler": "20220921:290.9113",
-    "fiyat": 1.77,
+    "fiyat": 1.65,
     "hisse_basi_tl": 0.1875,
     "odeme_sayisi": 1,
     "sanayi": "Food: Major Diversified",
@@ -5954,7 +5954,7 @@
   },
   "ORGE": {
     "bolunmeler": "20180514:150,20210609:60,20260819:400",
-    "fiyat": 17.49,
+    "fiyat": 16.73,
     "hisse_basi_tl": 0.2725,
     "odeme_sayisi": 1,
     "sanayi": "Engineering & Construction",
@@ -5968,7 +5968,7 @@
   },
   "ORMA": {
     "bolunmeler": "",
-    "fiyat": 117.3,
+    "fiyat": 113.1,
     "hisse_basi_tl": 0.047,
     "odeme_sayisi": 1,
     "sanayi": "Forest Products",
@@ -5982,7 +5982,7 @@
   },
   "ORZAX": {
     "bolunmeler": "",
-    "fiyat": 65.45,
+    "fiyat": 62.0,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Pharmaceuticals: Other",
@@ -5994,7 +5994,7 @@
   },
   "OSMEN": {
     "bolunmeler": "20200730:0.4971,20210505:2.6026,20220511:2.0875,20230811:0.4068,20240809:1809.9817,20260402:0.3528",
-    "fiyat": 4.37,
+    "fiyat": 4.27,
     "hisse_basi_tl": 0.0498,
     "odeme_sayisi": 1,
     "sanayi": "Investment Managers",
@@ -6008,7 +6008,7 @@
   },
   "OSTIM": {
     "bolunmeler": "20210929:18,20250318:274.8007,20260624:35",
-    "fiyat": 0.93,
+    "fiyat": 0.88,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Investment Trusts/Mutual Funds",
@@ -6020,7 +6020,7 @@
   },
   "OTKAR": {
     "bolunmeler": "20230516:400",
-    "fiyat": 304.0,
+    "fiyat": 301.75,
     "hisse_basi_tl": 6.0,
     "odeme_sayisi": 1,
     "sanayi": "Motor Vehicles",
@@ -6034,7 +6034,7 @@
   },
   "OTTO": {
     "bolunmeler": "20230712:7.8455",
-    "fiyat": 78.3,
+    "fiyat": 79.5,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Agricultural Commodities/Milling",
@@ -6046,21 +6046,21 @@
   },
   "OYAKC": {
     "bolunmeler": "20200521:958.94,20240125:7.4828,20241205:290",
-    "fiyat": 18.63,
-    "hisse_basi_tl": 1.0,
+    "fiyat": 17.84,
+    "hisse_basi_tl": 0.5,
     "odeme_sayisi": 1,
     "sanayi": "Construction Materials",
     "sektor": "Non-Energy Minerals",
-    "tarih": "30.10.2025",
+    "tarih": "07.12.2026",
     "tarihler": [
-      "30.10.2025"
+      "07.12.2026"
     ],
-    "temettuler": "20180702:0.442134,20190430:0.496315,20251030:1",
-    "yil": 2025
+    "temettuler": "20180702:0.442134,20190430:0.496315,20251030:1,20261207:0.5",
+    "yil": 2026
   },
   "OYAYO": {
     "bolunmeler": "",
-    "fiyat": 28.12,
+    "fiyat": 27.08,
     "hisse_basi_tl": 0.2614,
     "odeme_sayisi": 1,
     "sanayi": "Investment Managers",
@@ -6074,7 +6074,7 @@
   },
   "OYLUM": {
     "bolunmeler": "20190416:14.1223",
-    "fiyat": 6.65,
+    "fiyat": 6.55,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Food: Specialty/Candy",
@@ -6086,7 +6086,7 @@
   },
   "OYYAT": {
     "bolunmeler": "20220621:219.1489",
-    "fiyat": 22.2,
+    "fiyat": 20.6,
     "hisse_basi_tl": 3.7743,
     "odeme_sayisi": 1,
     "sanayi": "Financial Conglomerates",
@@ -6100,7 +6100,7 @@
   },
   "OZATD": {
     "bolunmeler": "",
-    "fiyat": 88.3,
+    "fiyat": 99.85,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Trucks/Construction/Farm Machinery",
@@ -6112,7 +6112,7 @@
   },
   "OZGYO": {
     "bolunmeler": "20250912:160,20251230:53.8462",
-    "fiyat": 1.4,
+    "fiyat": 1.37,
     "hisse_basi_tl": 0.0168,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Investment Trusts",
@@ -6126,7 +6126,7 @@
   },
   "OZKGY": {
     "bolunmeler": "20190712:45.6,20220427:100,20230726:100",
-    "fiyat": 11.0,
+    "fiyat": 10.95,
     "hisse_basi_tl": 0.1987,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Investment Trusts",
@@ -6140,7 +6140,7 @@
   },
   "OZRDN": {
     "bolunmeler": "20180625:8.125,20190927:21.3873,20241001:250",
-    "fiyat": 15.55,
+    "fiyat": 11.54,
     "hisse_basi_tl": 0.0751,
     "odeme_sayisi": 1,
     "sanayi": "Containers/Packaging",
@@ -6154,7 +6154,7 @@
   },
   "OZSUB": {
     "bolunmeler": "20250415:100",
-    "fiyat": 27.16,
+    "fiyat": 26.98,
     "hisse_basi_tl": 0.6167,
     "odeme_sayisi": 1,
     "sanayi": "Agricultural Commodities/Milling",
@@ -6168,7 +6168,7 @@
   },
   "OZYSR": {
     "bolunmeler": "20260424:310",
-    "fiyat": 14.42,
+    "fiyat": 14.79,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Metal Fabrication",
@@ -6180,7 +6180,7 @@
   },
   "PAGYO": {
     "bolunmeler": "",
-    "fiyat": 110.5,
+    "fiyat": 103.0,
     "hisse_basi_tl": 5.7545,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Investment Trusts",
@@ -6194,7 +6194,7 @@
   },
   "PAHOL": {
     "bolunmeler": "",
-    "fiyat": 0.74,
+    "fiyat": 0.7,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Miscellaneous",
@@ -6206,7 +6206,7 @@
   },
   "PAMEL": {
     "bolunmeler": "20210415:82.9137",
-    "fiyat": 36.6,
+    "fiyat": 39.84,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Electric Utilities",
@@ -6218,7 +6218,7 @@
   },
   "PAPIL": {
     "bolunmeler": "20200107:5.7692,20241127:500",
-    "fiyat": 5.41,
+    "fiyat": 5.3,
     "hisse_basi_tl": 0.0582,
     "odeme_sayisi": 1,
     "sanayi": "Electronic Equipment/Instruments",
@@ -6232,7 +6232,7 @@
   },
   "PARSN": {
     "bolunmeler": "20250916:12.5489",
-    "fiyat": 46.06,
+    "fiyat": 45.46,
     "hisse_basi_tl": 0.3,
     "odeme_sayisi": 1,
     "sanayi": "Auto Parts: OEM",
@@ -6246,7 +6246,7 @@
   },
   "PASEU": {
     "bolunmeler": "20241009:300",
-    "fiyat": 24.0,
+    "fiyat": 25.44,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Railroads",
@@ -6258,7 +6258,7 @@
   },
   "PATEK": {
     "bolunmeler": "20250604:347.7612,20260109:12.4891",
-    "fiyat": 7.96,
+    "fiyat": 7.52,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Information Technology Services",
@@ -6270,7 +6270,7 @@
   },
   "PCILT": {
     "bolunmeler": "20240123:163",
-    "fiyat": 26.12,
+    "fiyat": 25.82,
     "hisse_basi_tl": 2.5349,
     "odeme_sayisi": 1,
     "sanayi": "Advertising/Marketing Services",
@@ -6284,7 +6284,7 @@
   },
   "PEKGY": {
     "bolunmeler": "20190109:143.6667,20200909:246.1012,20241209:97.6285",
-    "fiyat": 1.61,
+    "fiyat": 0.97,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Real Estate Investment Trusts",
@@ -6296,7 +6296,7 @@
   },
   "PENGD": {
     "bolunmeler": "",
-    "fiyat": 5.71,
+    "fiyat": 5.56,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Food: Specialty/Candy",
@@ -6308,7 +6308,7 @@
   },
   "PENTA": {
     "bolunmeler": "20221024:800",
-    "fiyat": 9.28,
+    "fiyat": 8.58,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Electronics Distributors",
@@ -6320,7 +6320,7 @@
   },
   "PETKM": {
     "bolunmeler": "20180704:10,20190619:28,20201120:20",
-    "fiyat": 15.51,
+    "fiyat": 14.78,
     "hisse_basi_tl": 0.36,
     "odeme_sayisi": 1,
     "sanayi": "Chemicals: Specialty",
@@ -6334,7 +6334,7 @@
   },
   "PETUN": {
     "bolunmeler": "20240630:600",
-    "fiyat": 8.56,
+    "fiyat": 8.48,
     "hisse_basi_tl": 0.49,
     "odeme_sayisi": 2,
     "sanayi": "Food: Meat/Fish/Dairy",
@@ -6349,7 +6349,7 @@
   },
   "PGSUS": {
     "bolunmeler": "20181219:0.0271,20240514:388.76",
-    "fiyat": 152.6,
+    "fiyat": 150.1,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Airlines",
@@ -6361,7 +6361,7 @@
   },
   "PINSU": {
     "bolunmeler": "20240828:200",
-    "fiyat": 6.56,
+    "fiyat": 6.18,
     "hisse_basi_tl": 0.23,
     "odeme_sayisi": 1,
     "sanayi": "Beverages: Non-Alcoholic",
@@ -6374,8 +6374,8 @@
     "yil": 2011
   },
   "PKART": {
-    "bolunmeler": "",
-    "fiyat": 5.83,
+    "bolunmeler": "20261127:1218.6813",
+    "fiyat": 5.55,
     "hisse_basi_tl": 0.7153,
     "odeme_sayisi": 1,
     "sanayi": "Commercial Printing/Forms",
@@ -6389,7 +6389,7 @@
   },
   "PKENT": {
     "bolunmeler": "20220114:2300",
-    "fiyat": 107.2,
+    "fiyat": 109.6,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Hotels/Resorts/Cruise lines",
@@ -6401,7 +6401,7 @@
   },
   "PLTUR": {
     "bolunmeler": "",
-    "fiyat": 13.76,
+    "fiyat": 13.3,
     "hisse_basi_tl": 1.2176,
     "odeme_sayisi": 2,
     "sanayi": "Other Transportation",
@@ -6416,7 +6416,7 @@
   },
   "PNLSN": {
     "bolunmeler": "",
-    "fiyat": 29.9,
+    "fiyat": 28.94,
     "hisse_basi_tl": 0.6879,
     "odeme_sayisi": 1,
     "sanayi": "Construction Materials",
@@ -6430,7 +6430,7 @@
   },
   "PNSUT": {
     "bolunmeler": "20240828:600",
-    "fiyat": 8.47,
+    "fiyat": 8.2,
     "hisse_basi_tl": 3.87,
     "odeme_sayisi": 1,
     "sanayi": "Food: Meat/Fish/Dairy",
@@ -6444,7 +6444,7 @@
   },
   "POLHO": {
     "bolunmeler": "20190320:105,20250624:397.6633",
-    "fiyat": 13.1,
+    "fiyat": 15.96,
     "hisse_basi_tl": 0.1187,
     "odeme_sayisi": 1,
     "sanayi": "Industrial Specialties",
@@ -6458,7 +6458,7 @@
   },
   "POLTK": {
     "bolunmeler": "",
-    "fiyat": 2283.0,
+    "fiyat": 2255.0,
     "hisse_basi_tl": 0.8,
     "odeme_sayisi": 1,
     "sanayi": "Chemicals: Specialty",
@@ -6472,7 +6472,7 @@
   },
   "PRDGS": {
     "bolunmeler": "",
-    "fiyat": 3.52,
+    "fiyat": 3.65,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Investment Managers",
@@ -6484,7 +6484,7 @@
   },
   "PRKAB": {
     "bolunmeler": "",
-    "fiyat": 17.2,
+    "fiyat": 20.36,
     "hisse_basi_tl": 0.0763,
     "odeme_sayisi": 1,
     "sanayi": "Electrical Products",
@@ -6498,7 +6498,7 @@
   },
   "PRKME": {
     "bolunmeler": "",
-    "fiyat": 10.34,
+    "fiyat": 10.25,
     "hisse_basi_tl": 1.3435,
     "odeme_sayisi": 1,
     "sanayi": "Other Metals/Minerals",
@@ -6512,7 +6512,7 @@
   },
   "PRZMA": {
     "bolunmeler": "20241127:200,20251001:7.5689",
-    "fiyat": 7.24,
+    "fiyat": 5.11,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Commercial Printing/Forms",
@@ -6524,7 +6524,7 @@
   },
   "PSDTC": {
     "bolunmeler": "",
-    "fiyat": 63.7,
+    "fiyat": 61.8,
     "hisse_basi_tl": 1.7127,
     "odeme_sayisi": 1,
     "sanayi": "Textiles",
@@ -6538,7 +6538,7 @@
   },
   "PSGYO": {
     "bolunmeler": "20220719:273.8318,20230131:6.3863,20230904:54.1553,20240719:192.6829,20250707:10.9075,20260203:29.6284",
-    "fiyat": 1.19,
+    "fiyat": 1.2,
     "hisse_basi_tl": 0.0102,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Investment Trusts",
@@ -6552,7 +6552,7 @@
   },
   "QNBFK": {
     "bolunmeler": "20240307:769.5652",
-    "fiyat": 32.0,
+    "fiyat": 31.02,
     "hisse_basi_tl": 0.5354,
     "odeme_sayisi": 1,
     "sanayi": "Finance/Rental/Leasing",
@@ -6566,7 +6566,7 @@
   },
   "QNBTR": {
     "bolunmeler": "20250630:64.1791",
-    "fiyat": 137.1,
+    "fiyat": 139.9,
     "hisse_basi_tl": 0.0299,
     "odeme_sayisi": 1,
     "sanayi": "Major Banks",
@@ -6580,7 +6580,7 @@
   },
   "QUAGR": {
     "bolunmeler": "20210811:100,20230710:1000",
-    "fiyat": 1.4,
+    "fiyat": 1.64,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Construction Materials",
@@ -6592,7 +6592,7 @@
   },
   "QUICK": {
     "bolunmeler": "",
-    "fiyat": 45.92,
+    "fiyat": 49.0,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Multi-Line Insurance",
@@ -6604,7 +6604,7 @@
   },
   "RALYH": {
     "bolunmeler": "20250630:428.5714",
-    "fiyat": 4.78,
+    "fiyat": 4.49,
     "hisse_basi_tl": 0.1,
     "odeme_sayisi": 1,
     "sanayi": "Engineering & Construction",
@@ -6618,7 +6618,7 @@
   },
   "RAYSG": {
     "bolunmeler": "",
-    "fiyat": 97.0,
+    "fiyat": 87.9,
     "hisse_basi_tl": 0.66,
     "odeme_sayisi": 1,
     "sanayi": "Multi-Line Insurance",
@@ -6632,7 +6632,7 @@
   },
   "REEDR": {
     "bolunmeler": "",
-    "fiyat": 2.12,
+    "fiyat": 2.09,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Information Technology Services",
@@ -6644,7 +6644,7 @@
   },
   "RGYAS": {
     "bolunmeler": "",
-    "fiyat": 155.0,
+    "fiyat": 151.8,
     "hisse_basi_tl": 7.8201,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Development",
@@ -6658,7 +6658,7 @@
   },
   "RNPOL": {
     "bolunmeler": "20260226:1900",
-    "fiyat": 2.03,
+    "fiyat": 2.43,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Miscellaneous Manufacturing",
@@ -6670,7 +6670,7 @@
   },
   "RODRG": {
     "bolunmeler": "20240726:300",
-    "fiyat": 10.7,
+    "fiyat": 11.02,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Apparel/Footwear",
@@ -6682,7 +6682,7 @@
   },
   "RTALB": {
     "bolunmeler": "20200130:13.5734,20211001:4.8054,20220629:132.7193,20250319:400",
-    "fiyat": 1.74,
+    "fiyat": 1.79,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Medical Specialties",
@@ -6694,7 +6694,7 @@
   },
   "RUBNS": {
     "bolunmeler": "20250509:10",
-    "fiyat": 12.67,
+    "fiyat": 11.35,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Textiles",
@@ -6706,7 +6706,7 @@
   },
   "RUZYE": {
     "bolunmeler": "",
-    "fiyat": 3.58,
+    "fiyat": 3.9,
     "hisse_basi_tl": 0.095,
     "odeme_sayisi": 1,
     "sanayi": "Agricultural Commodities/Milling",
@@ -6720,7 +6720,7 @@
   },
   "RYGYO": {
     "bolunmeler": "20240724:300",
-    "fiyat": 41.9,
+    "fiyat": 40.58,
     "hisse_basi_tl": 0.0067,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Investment Trusts",
@@ -6734,7 +6734,7 @@
   },
   "RYSAS": {
     "bolunmeler": "20240918:300",
-    "fiyat": 24.24,
+    "fiyat": 22.24,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Air Freight/Couriers",
@@ -6746,7 +6746,7 @@
   },
   "SAFKR": {
     "bolunmeler": "20190425:20.5128,20250911:467.3759",
-    "fiyat": 13.23,
+    "fiyat": 12.57,
     "hisse_basi_tl": 0.1026,
     "odeme_sayisi": 1,
     "sanayi": "Industrial Machinery",
@@ -6760,7 +6760,7 @@
   },
   "SAHOL": {
     "bolunmeler": "20240205:2.9392",
-    "fiyat": 75.6,
+    "fiyat": 76.4,
     "hisse_basi_tl": 1.4136,
     "odeme_sayisi": 1,
     "sanayi": "Regional Banks",
@@ -6774,7 +6774,7 @@
   },
   "SAMAT": {
     "bolunmeler": "20250917:207.1038",
-    "fiyat": 3.3,
+    "fiyat": 3.17,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Commercial Printing/Forms",
@@ -6786,7 +6786,7 @@
   },
   "SANEL": {
     "bolunmeler": "20200626:38.0365",
-    "fiyat": 27.3,
+    "fiyat": 25.9,
     "hisse_basi_tl": 0.0453,
     "odeme_sayisi": 1,
     "sanayi": "Electrical Products",
@@ -6800,7 +6800,7 @@
   },
   "SANFM": {
     "bolunmeler": "20220705:127.2362,20240820:400,20250929:150",
-    "fiyat": 5.34,
+    "fiyat": 5.4,
     "hisse_basi_tl": 0.07,
     "odeme_sayisi": 2,
     "sanayi": "Industrial Specialties",
@@ -6815,7 +6815,7 @@
   },
   "SANKO": {
     "bolunmeler": "20180619:12.5,20190708:11.1111,20200827:5,20230921:42.8571",
-    "fiyat": 19.55,
+    "fiyat": 19.76,
     "hisse_basi_tl": 1.0,
     "odeme_sayisi": 1,
     "sanayi": "Textiles",
@@ -6829,7 +6829,7 @@
   },
   "SARAE": {
     "bolunmeler": "",
-    "fiyat": 33.0,
+    "fiyat": 34.86,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Electrical Products",
@@ -6841,7 +6841,7 @@
   },
   "SARKY": {
     "bolunmeler": "20200818:50,20220614:33.3333,20230626:25,20240820:20,20250910:66.6667",
-    "fiyat": 13.6,
+    "fiyat": 14.14,
     "hisse_basi_tl": 0.3529,
     "odeme_sayisi": 1,
     "sanayi": "Electrical Products",
@@ -6855,7 +6855,7 @@
   },
   "SASA": {
     "bolunmeler": "20180515:46.6667,20190430:37.1901,20210427:34.9398,20220505:100,20221107:0.7067,20221207:0.3459,20230111:1.721,20230523:130,20230814:0.0488,20231024:0.4362,20240527:1.6604,20240812:700,20241213:1.2373,20260525:5.5688,20260612:1.6977,20260709:11.6092",
-    "fiyat": 1.45,
+    "fiyat": 1.37,
     "hisse_basi_tl": 0.252,
     "odeme_sayisi": 1,
     "sanayi": "Textiles",
@@ -6869,7 +6869,7 @@
   },
   "SAYAS": {
     "bolunmeler": "20220826:200",
-    "fiyat": 41.28,
+    "fiyat": 38.52,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Electrical Products",
@@ -6896,7 +6896,7 @@
   },
   "SEGMN": {
     "bolunmeler": "",
-    "fiyat": 14.2,
+    "fiyat": 16.01,
     "hisse_basi_tl": 0.6127,
     "odeme_sayisi": 1,
     "sanayi": "Food: Specialty/Candy",
@@ -6910,7 +6910,7 @@
   },
   "SEGYO": {
     "bolunmeler": "",
-    "fiyat": 2.45,
+    "fiyat": 2.44,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Real Estate Investment Trusts",
@@ -6922,7 +6922,7 @@
   },
   "SEKFK": {
     "bolunmeler": "20240509:100",
-    "fiyat": 2.85,
+    "fiyat": 2.61,
     "hisse_basi_tl": 0.3,
     "odeme_sayisi": 1,
     "sanayi": "Finance/Rental/Leasing",
@@ -6936,7 +6936,7 @@
   },
   "SEKUR": {
     "bolunmeler": "20250103:10.3181",
-    "fiyat": 2.8,
+    "fiyat": 2.33,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Containers/Packaging",
@@ -6948,7 +6948,7 @@
   },
   "SELEC": {
     "bolunmeler": "",
-    "fiyat": 88.9,
+    "fiyat": 78.75,
     "hisse_basi_tl": 0.44,
     "odeme_sayisi": 1,
     "sanayi": "Medical Distributors",
@@ -6962,7 +6962,7 @@
   },
   "SELVA": {
     "bolunmeler": "20250319:500",
-    "fiyat": 0.85,
+    "fiyat": 0.84,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Food: Specialty/Candy",
@@ -6974,7 +6974,7 @@
   },
   "SERNT": {
     "bolunmeler": "",
-    "fiyat": 4.73,
+    "fiyat": 5.04,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Building Products",
@@ -7000,7 +7000,7 @@
   },
   "SILVR": {
     "bolunmeler": "20180611:26.0172,20250926:677.7778",
-    "fiyat": 1.41,
+    "fiyat": 1.29,
     "hisse_basi_tl": 0.0345,
     "odeme_sayisi": 1,
     "sanayi": "Building Products",
@@ -7014,7 +7014,7 @@
   },
   "SISE": {
     "bolunmeler": "20201001:36.1428",
-    "fiyat": 31.9,
+    "fiyat": 31.24,
     "hisse_basi_tl": 0.5876,
     "odeme_sayisi": 1,
     "sanayi": "Home Furnishings",
@@ -7028,7 +7028,7 @@
   },
   "SKBNK": {
     "bolunmeler": "",
-    "fiyat": 3.22,
+    "fiyat": 3.09,
     "hisse_basi_tl": 0.064,
     "odeme_sayisi": 1,
     "sanayi": "Regional Banks",
@@ -7042,7 +7042,7 @@
   },
   "SKTAS": {
     "bolunmeler": "",
-    "fiyat": 1.16,
+    "fiyat": 1.11,
     "hisse_basi_tl": 0.0369,
     "odeme_sayisi": 1,
     "sanayi": "Textiles",
@@ -7056,7 +7056,7 @@
   },
   "SKYLP": {
     "bolunmeler": "20190911:84.789",
-    "fiyat": 49.92,
+    "fiyat": 46.8,
     "hisse_basi_tl": 0.084,
     "odeme_sayisi": 1,
     "sanayi": "Miscellaneous Commercial Services",
@@ -7070,7 +7070,7 @@
   },
   "SKYMD": {
     "bolunmeler": "",
-    "fiyat": 9.66,
+    "fiyat": 9.32,
     "hisse_basi_tl": 0.1548,
     "odeme_sayisi": 1,
     "sanayi": "Investment Banks/Brokers",
@@ -7084,7 +7084,7 @@
   },
   "SMART": {
     "bolunmeler": "20190611:4.3478,20190621:3.3333,20191205:2.7823",
-    "fiyat": 15.4,
+    "fiyat": 17.71,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Packaged Software",
@@ -7096,7 +7096,7 @@
   },
   "SMRTG": {
     "bolunmeler": "20221020:100,20230726:98,20260129:200",
-    "fiyat": 4.01,
+    "fiyat": 3.8,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Semiconductors",
@@ -7108,7 +7108,7 @@
   },
   "SMRVA": {
     "bolunmeler": "20260429:408.4746",
-    "fiyat": 4.26,
+    "fiyat": 3.95,
     "hisse_basi_tl": 0.1882,
     "odeme_sayisi": 1,
     "sanayi": "Miscellaneous Commercial Services",
@@ -7122,7 +7122,7 @@
   },
   "SNGYO": {
     "bolunmeler": "20180405:45.5322,20220720:71.7832,20241209:166.6667",
-    "fiyat": 2.33,
+    "fiyat": 2.15,
     "hisse_basi_tl": 0.0458,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Investment Trusts",
@@ -7136,7 +7136,7 @@
   },
   "SNICA": {
     "bolunmeler": "20240521:344.4444",
-    "fiyat": 1.95,
+    "fiyat": 1.81,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Industrial Machinery",
@@ -7148,7 +7148,7 @@
   },
   "SNPAM": {
     "bolunmeler": "20211109:62.6398",
-    "fiyat": 14.99,
+    "fiyat": 14.61,
     "hisse_basi_tl": 0.05,
     "odeme_sayisi": 1,
     "sanayi": "Textiles",
@@ -7162,7 +7162,7 @@
   },
   "SODSN": {
     "bolunmeler": "20200511:150,20260129:700",
-    "fiyat": 5.6,
+    "fiyat": 6.3,
     "hisse_basi_tl": 0.9276,
     "odeme_sayisi": 1,
     "sanayi": "Chemicals: Specialty",
@@ -7176,7 +7176,7 @@
   },
   "SOHOE": {
     "bolunmeler": "",
-    "fiyat": 4.77,
+    "fiyat": 4.0,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Alternative Power Generation",
@@ -7188,7 +7188,7 @@
   },
   "SOKE": {
     "bolunmeler": "",
-    "fiyat": 6.45,
+    "fiyat": 6.35,
     "hisse_basi_tl": 0.2587,
     "odeme_sayisi": 1,
     "sanayi": "Agricultural Commodities/Milling",
@@ -7202,7 +7202,7 @@
   },
   "SOKM": {
     "bolunmeler": "",
-    "fiyat": 39.24,
+    "fiyat": 36.2,
     "hisse_basi_tl": 2.5283,
     "odeme_sayisi": 2,
     "sanayi": "Food Retail",
@@ -7217,7 +7217,7 @@
   },
   "SONME": {
     "bolunmeler": "20211019:31.9897",
-    "fiyat": 97.3,
+    "fiyat": 89.8,
     "hisse_basi_tl": 0.6622,
     "odeme_sayisi": 1,
     "sanayi": "Textiles",
@@ -7231,7 +7231,7 @@
   },
   "SRVGY": {
     "bolunmeler": "20250314:6150",
-    "fiyat": 1.69,
+    "fiyat": 1.6,
     "hisse_basi_tl": 0.0769,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Investment Trusts",
@@ -7245,7 +7245,7 @@
   },
   "SSAAT": {
     "bolunmeler": "",
-    "fiyat": 19.36,
+    "fiyat": 21.04,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Other Consumer Specialties",
@@ -7257,7 +7257,7 @@
   },
   "SUMAS": {
     "bolunmeler": "",
-    "fiyat": 153.5,
+    "fiyat": 152.0,
     "hisse_basi_tl": 2.1689,
     "odeme_sayisi": 1,
     "sanayi": "Containers/Packaging",
@@ -7271,7 +7271,7 @@
   },
   "SUNTK": {
     "bolunmeler": "20231102:250",
-    "fiyat": 14.1,
+    "fiyat": 13.17,
     "hisse_basi_tl": 0.5165,
     "odeme_sayisi": 1,
     "sanayi": "Apparel/Footwear",
@@ -7285,7 +7285,7 @@
   },
   "SURGY": {
     "bolunmeler": "",
-    "fiyat": 15.07,
+    "fiyat": 13.8,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Real Estate Investment Trusts",
@@ -7297,7 +7297,7 @@
   },
   "SUWEN": {
     "bolunmeler": "20230718:300,20250415:150",
-    "fiyat": 4.61,
+    "fiyat": 4.4,
     "hisse_basi_tl": 0.1786,
     "odeme_sayisi": 1,
     "sanayi": "Internet Retail",
@@ -7311,7 +7311,7 @@
   },
   "SVGYO": {
     "bolunmeler": "",
-    "fiyat": 2.94,
+    "fiyat": 2.78,
     "hisse_basi_tl": 0.0077,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Development",
@@ -7325,7 +7325,7 @@
   },
   "TABGD": {
     "bolunmeler": "",
-    "fiyat": 176.1,
+    "fiyat": 173.9,
     "hisse_basi_tl": 5.0,
     "odeme_sayisi": 1,
     "sanayi": "Restaurants",
@@ -7339,7 +7339,7 @@
   },
   "TARKM": {
     "bolunmeler": "",
-    "fiyat": 320.75,
+    "fiyat": 296.75,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Chemicals: Agricultural",
@@ -7351,7 +7351,7 @@
   },
   "TATEN": {
     "bolunmeler": "20251111:300",
-    "fiyat": 3.64,
+    "fiyat": 3.33,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Alternative Power Generation",
@@ -7363,7 +7363,7 @@
   },
   "TATGD": {
     "bolunmeler": "",
-    "fiyat": 13.56,
+    "fiyat": 14.09,
     "hisse_basi_tl": 0.335,
     "odeme_sayisi": 1,
     "sanayi": "Food: Specialty/Candy",
@@ -7377,7 +7377,7 @@
   },
   "TAVHL": {
     "bolunmeler": "",
-    "fiyat": 287.75,
+    "fiyat": 288.5,
     "hisse_basi_tl": 3.61,
     "odeme_sayisi": 2,
     "sanayi": "Other Transportation",
@@ -7392,7 +7392,7 @@
   },
   "TBORG": {
     "bolunmeler": "",
-    "fiyat": 112.4,
+    "fiyat": 112.5,
     "hisse_basi_tl": 9.5209,
     "odeme_sayisi": 1,
     "sanayi": "Beverages: Alcoholic",
@@ -7406,7 +7406,7 @@
   },
   "TCELL": {
     "bolunmeler": "",
-    "fiyat": 89.4,
+    "fiyat": 85.2,
     "hisse_basi_tl": 4.0,
     "odeme_sayisi": 1,
     "sanayi": "Wireless Telecommunications",
@@ -7420,7 +7420,7 @@
   },
   "TCKRC": {
     "bolunmeler": "",
-    "fiyat": 121.2,
+    "fiyat": 121.5,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Metal Fabrication",
@@ -7432,7 +7432,7 @@
   },
   "TDGYO": {
     "bolunmeler": "20230329:130",
-    "fiyat": 4.88,
+    "fiyat": 4.82,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Real Estate Investment Trusts",
@@ -7444,7 +7444,7 @@
   },
   "TEHOL": {
     "bolunmeler": "20240828:600",
-    "fiyat": 2.44,
+    "fiyat": 1.83,
     "hisse_basi_tl": 0.2575,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Investment Trusts",
@@ -7458,7 +7458,7 @@
   },
   "TEKTU": {
     "bolunmeler": "",
-    "fiyat": 3.49,
+    "fiyat": 3.39,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Hotels/Resorts/Cruise lines",
@@ -7470,7 +7470,7 @@
   },
   "TEZOL": {
     "bolunmeler": "20220628:120,20230712:100,20241211:13.6364",
-    "fiyat": 6.6,
+    "fiyat": 6.23,
     "hisse_basi_tl": 0.45,
     "odeme_sayisi": 1,
     "sanayi": "Household/Personal Care",
@@ -7484,7 +7484,7 @@
   },
   "TGSAS": {
     "bolunmeler": "20181227:100",
-    "fiyat": 116.0,
+    "fiyat": 111.0,
     "hisse_basi_tl": 0.3,
     "odeme_sayisi": 1,
     "sanayi": "Wholesale Distributors",
@@ -7498,7 +7498,7 @@
   },
   "THYAO": {
     "bolunmeler": "",
-    "fiyat": 314.0,
+    "fiyat": 317.25,
     "hisse_basi_tl": 6.8841,
     "odeme_sayisi": 2,
     "sanayi": "Airlines",
@@ -7513,7 +7513,7 @@
   },
   "TKFEN": {
     "bolunmeler": "",
-    "fiyat": 189.2,
+    "fiyat": 192.1,
     "hisse_basi_tl": 0.3319,
     "odeme_sayisi": 1,
     "sanayi": "Engineering & Construction",
@@ -7527,7 +7527,7 @@
   },
   "TKNKA": {
     "bolunmeler": "",
-    "fiyat": 36.52,
+    "fiyat": 34.0,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Miscellaneous Manufacturing",
@@ -7539,7 +7539,7 @@
   },
   "TKNSA": {
     "bolunmeler": "",
-    "fiyat": 10.53,
+    "fiyat": 11.56,
     "hisse_basi_tl": 0.146,
     "odeme_sayisi": 1,
     "sanayi": "Electronics/Appliance Stores",
@@ -7553,7 +7553,7 @@
   },
   "TLMAN": {
     "bolunmeler": "",
-    "fiyat": 46.98,
+    "fiyat": 45.42,
     "hisse_basi_tl": 1.8543,
     "odeme_sayisi": 1,
     "sanayi": "Marine Shipping",
@@ -7567,7 +7567,7 @@
   },
   "TMPOL": {
     "bolunmeler": "",
-    "fiyat": 67.5,
+    "fiyat": 65.85,
     "hisse_basi_tl": 0.1834,
     "odeme_sayisi": 2,
     "sanayi": "Chemicals: Specialty",
@@ -7582,7 +7582,7 @@
   },
   "TMSN": {
     "bolunmeler": "",
-    "fiyat": 44.06,
+    "fiyat": 46.98,
     "hisse_basi_tl": 0.15,
     "odeme_sayisi": 1,
     "sanayi": "Trucks/Construction/Farm Machinery",
@@ -7596,7 +7596,7 @@
   },
   "TNZTP": {
     "bolunmeler": "20250306:70.7024,20250911:83.0671",
-    "fiyat": 20.12,
+    "fiyat": 19.25,
     "hisse_basi_tl": 0.2831,
     "odeme_sayisi": 1,
     "sanayi": "Medical/Nursing Services",
@@ -7610,7 +7610,7 @@
   },
   "TOASO": {
     "bolunmeler": "",
-    "fiyat": 255.25,
+    "fiyat": 248.9,
     "hisse_basi_tl": 20.0,
     "odeme_sayisi": 1,
     "sanayi": "Motor Vehicles",
@@ -7624,7 +7624,7 @@
   },
   "TRALT": {
     "bolunmeler": "20230217:2000",
-    "fiyat": 35.54,
+    "fiyat": 35.9,
     "hisse_basi_tl": 0.5,
     "odeme_sayisi": 1,
     "sanayi": "Precious Metals",
@@ -7638,7 +7638,7 @@
   },
   "TRCAS": {
     "bolunmeler": "",
-    "fiyat": 38.74,
+    "fiyat": 35.0,
     "hisse_basi_tl": 2.3474,
     "odeme_sayisi": 1,
     "sanayi": "Electric Utilities",
@@ -7652,7 +7652,7 @@
   },
   "TRENJ": {
     "bolunmeler": "",
-    "fiyat": 70.4,
+    "fiyat": 73.55,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Integrated Oil",
@@ -7664,7 +7664,7 @@
   },
   "TRGYO": {
     "bolunmeler": "",
-    "fiyat": 82.7,
+    "fiyat": 81.2,
     "hisse_basi_tl": 5.0,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Investment Trusts",
@@ -7678,7 +7678,7 @@
   },
   "TRHOL": {
     "bolunmeler": "20221109:177.7778",
-    "fiyat": 72.9,
+    "fiyat": 65.65,
     "hisse_basi_tl": 0.3,
     "odeme_sayisi": 1,
     "sanayi": "Financial Conglomerates",
@@ -7692,7 +7692,7 @@
   },
   "TRILC": {
     "bolunmeler": "20210806:110,20260427:540.8949",
-    "fiyat": 0.66,
+    "fiyat": 0.63,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Pharmaceuticals: Major",
@@ -7704,7 +7704,7 @@
   },
   "TRMET": {
     "bolunmeler": "",
-    "fiyat": 101.4,
+    "fiyat": 107.0,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Precious Metals",
@@ -7716,7 +7716,7 @@
   },
   "TSGYO": {
     "bolunmeler": "",
-    "fiyat": 4.12,
+    "fiyat": 4.03,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Real Estate Investment Trusts",
@@ -7728,7 +7728,7 @@
   },
   "TSKB": {
     "bolunmeler": "20180604:16.6667",
-    "fiyat": 9.41,
+    "fiyat": 8.94,
     "hisse_basi_tl": 0.5358,
     "odeme_sayisi": 1,
     "sanayi": "Investment Banks/Brokers",
@@ -7742,7 +7742,7 @@
   },
   "TSPOR": {
     "bolunmeler": "",
-    "fiyat": 0.72,
+    "fiyat": 0.71,
     "hisse_basi_tl": 1.1384,
     "odeme_sayisi": 2,
     "sanayi": "Movies/Entertainment",
@@ -7757,7 +7757,7 @@
   },
   "TTKOM": {
     "bolunmeler": "",
-    "fiyat": 45.88,
+    "fiyat": 44.2,
     "hisse_basi_tl": 1.4156,
     "odeme_sayisi": 1,
     "sanayi": "Major Telecommunications",
@@ -7771,7 +7771,7 @@
   },
   "TTRAK": {
     "bolunmeler": "20230606:87.5",
-    "fiyat": 318.0,
+    "fiyat": 312.0,
     "hisse_basi_tl": 48.4676,
     "odeme_sayisi": 1,
     "sanayi": "Trucks/Construction/Farm Machinery",
@@ -7785,7 +7785,7 @@
   },
   "TUCLK": {
     "bolunmeler": "20240208:500",
-    "fiyat": 1.69,
+    "fiyat": 1.13,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Aluminum",
@@ -7797,7 +7797,7 @@
   },
   "TUKAS": {
     "bolunmeler": "20220822:80,20230711:200,20250204:205.6422",
-    "fiyat": 1.79,
+    "fiyat": 1.88,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Food: Specialty/Candy",
@@ -7809,7 +7809,7 @@
   },
   "TUPRS": {
     "bolunmeler": "20230404:600",
-    "fiyat": 330.0,
+    "fiyat": 334.75,
     "hisse_basi_tl": 17.1269,
     "odeme_sayisi": 2,
     "sanayi": "Oil Refining/Marketing",
@@ -7824,7 +7824,7 @@
   },
   "TUREX": {
     "bolunmeler": "20250403:900",
-    "fiyat": 4.36,
+    "fiyat": 4.2,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Finance/Rental/Leasing",
@@ -7836,7 +7836,7 @@
   },
   "TURGG": {
     "bolunmeler": "20250630:1700",
-    "fiyat": 21.32,
+    "fiyat": 21.44,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Real Estate Development",
@@ -7848,7 +7848,7 @@
   },
   "TURSG": {
     "bolunmeler": "20200902:115.0969,20240806:330.4692,20250604:100,20260615:100",
-    "fiyat": 2.81,
+    "fiyat": 2.71,
     "hisse_basi_tl": 0.15,
     "odeme_sayisi": 1,
     "sanayi": "Multi-Line Insurance",
@@ -7862,7 +7862,7 @@
   },
   "UCAYM": {
     "bolunmeler": "",
-    "fiyat": 10.44,
+    "fiyat": 9.81,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Engineering & Construction",
@@ -7874,7 +7874,7 @@
   },
   "UFUK": {
     "bolunmeler": "",
-    "fiyat": 115.0,
+    "fiyat": 107.4,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Finance/Rental/Leasing",
@@ -7886,7 +7886,7 @@
   },
   "ULAS": {
     "bolunmeler": "20200821:127.5",
-    "fiyat": 10.13,
+    "fiyat": 10.11,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Hotels/Resorts/Cruise lines",
@@ -7898,7 +7898,7 @@
   },
   "ULKER": {
     "bolunmeler": "20230901:7.9754",
-    "fiyat": 64.65,
+    "fiyat": 62.0,
     "hisse_basi_tl": 5.7328,
     "odeme_sayisi": 1,
     "sanayi": "Food: Specialty/Candy",
@@ -7912,7 +7912,7 @@
   },
   "ULUFA": {
     "bolunmeler": "20250527:304.4944,20260611:100",
-    "fiyat": 1.39,
+    "fiyat": 1.37,
     "hisse_basi_tl": 0.2471,
     "odeme_sayisi": 1,
     "sanayi": "Finance/Rental/Leasing",
@@ -7926,7 +7926,7 @@
   },
   "ULUSE": {
     "bolunmeler": "20180504:100",
-    "fiyat": 124.2,
+    "fiyat": 121.3,
     "hisse_basi_tl": 0.3268,
     "odeme_sayisi": 1,
     "sanayi": "Electrical Products",
@@ -7940,7 +7940,7 @@
   },
   "ULUUN": {
     "bolunmeler": "20210408:126,20240806:292.7318",
-    "fiyat": 5.47,
+    "fiyat": 5.25,
     "hisse_basi_tl": 1.0952,
     "odeme_sayisi": 1,
     "sanayi": "Agricultural Commodities/Milling",
@@ -7954,7 +7954,7 @@
   },
   "UNLU": {
     "bolunmeler": "20241212:0.4229",
-    "fiyat": 8.58,
+    "fiyat": 8.51,
     "hisse_basi_tl": 0.2857,
     "odeme_sayisi": 1,
     "sanayi": "Investment Managers",
@@ -7968,7 +7968,7 @@
   },
   "USAK": {
     "bolunmeler": "20250207:400",
-    "fiyat": 0.39,
+    "fiyat": 0.37,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Building Products",
@@ -7980,7 +7980,7 @@
   },
   "USHOL": {
     "bolunmeler": "",
-    "fiyat": 47.26,
+    "fiyat": 46.14,
     "hisse_basi_tl": 0.0093,
     "odeme_sayisi": 1,
     "sanayi": "Wholesale Distributors",
@@ -7994,7 +7994,7 @@
   },
   "VAKBN": {
     "bolunmeler": "20200521:56.2249,20220310:82.0802,20230330:39.4377",
-    "fiyat": 30.3,
+    "fiyat": 29.9,
     "hisse_basi_tl": 0.05,
     "odeme_sayisi": 1,
     "sanayi": "Major Banks",
@@ -8008,7 +8008,7 @@
   },
   "VAKFA": {
     "bolunmeler": "",
-    "fiyat": 8.3,
+    "fiyat": 8.08,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Finance/Rental/Leasing",
@@ -8034,7 +8034,7 @@
   },
   "VAKKO": {
     "bolunmeler": "",
-    "fiyat": 45.6,
+    "fiyat": 42.32,
     "hisse_basi_tl": 6.25,
     "odeme_sayisi": 1,
     "sanayi": "Apparel/Footwear",
@@ -8048,7 +8048,7 @@
   },
   "VANGD": {
     "bolunmeler": "",
-    "fiyat": 47.28,
+    "fiyat": 44.2,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Food Distributors",
@@ -8060,7 +8060,7 @@
   },
   "VBTYZ": {
     "bolunmeler": "20240215:350",
-    "fiyat": 17.45,
+    "fiyat": 18.08,
     "hisse_basi_tl": 0.75,
     "odeme_sayisi": 1,
     "sanayi": "Packaged Software",
@@ -8074,7 +8074,7 @@
   },
   "VERTU": {
     "bolunmeler": "",
-    "fiyat": 24.06,
+    "fiyat": 28.84,
     "hisse_basi_tl": 0.2,
     "odeme_sayisi": 1,
     "sanayi": "",
@@ -8088,7 +8088,7 @@
   },
   "VERUS": {
     "bolunmeler": "",
-    "fiyat": 442.0,
+    "fiyat": 507.0,
     "hisse_basi_tl": 0.25,
     "odeme_sayisi": 1,
     "sanayi": "Investment Managers",
@@ -8102,7 +8102,7 @@
   },
   "VESBE": {
     "bolunmeler": "20211025:742.1053",
-    "fiyat": 3.34,
+    "fiyat": 3.22,
     "hisse_basi_tl": 0.0439,
     "odeme_sayisi": 1,
     "sanayi": "Electronics/Appliances",
@@ -8116,7 +8116,7 @@
   },
   "VESTL": {
     "bolunmeler": "",
-    "fiyat": 12.45,
+    "fiyat": 12.05,
     "hisse_basi_tl": 7.0374,
     "odeme_sayisi": 3,
     "sanayi": "Electronics/Appliances",
@@ -8132,7 +8132,7 @@
   },
   "VEYAS": {
     "bolunmeler": "",
-    "fiyat": 69.5,
+    "fiyat": 75.75,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Electric Utilities",
@@ -8144,7 +8144,7 @@
   },
   "VKFYO": {
     "bolunmeler": "",
-    "fiyat": 14.77,
+    "fiyat": 14.15,
     "hisse_basi_tl": 0.0367,
     "odeme_sayisi": 1,
     "sanayi": "Investment Managers",
@@ -8158,7 +8158,7 @@
   },
   "VKGYO": {
     "bolunmeler": "20180716:3.4483,20190801:2.2222,20210428:8.6957,20220506:14.5,20230926:71.7613,20240916:16.9492,20260810:27.5362",
-    "fiyat": 1.44,
+    "fiyat": 1.41,
     "hisse_basi_tl": 0.102,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Investment Trusts",
@@ -8172,7 +8172,7 @@
   },
   "VKING": {
     "bolunmeler": "",
-    "fiyat": 11.52,
+    "fiyat": 10.89,
     "hisse_basi_tl": 1.49,
     "odeme_sayisi": 1,
     "sanayi": "Household/Personal Care",
@@ -8186,7 +8186,7 @@
   },
   "VRGYO": {
     "bolunmeler": "20240717:300",
-    "fiyat": 0.88,
+    "fiyat": 0.8,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Real Estate Development",
@@ -8198,7 +8198,7 @@
   },
   "VSNMD": {
     "bolunmeler": "20260811:55",
-    "fiyat": 19.12,
+    "fiyat": 18.21,
     "hisse_basi_tl": 0.3896,
     "odeme_sayisi": 1,
     "sanayi": "Construction Materials",
@@ -8212,7 +8212,7 @@
   },
   "YAPRK": {
     "bolunmeler": "20210609:100,20260227:2000",
-    "fiyat": 7.0,
+    "fiyat": 6.69,
     "hisse_basi_tl": 0.025,
     "odeme_sayisi": 1,
     "sanayi": "Agricultural Commodities/Milling",
@@ -8226,7 +8226,7 @@
   },
   "YATAS": {
     "bolunmeler": "20180710:250",
-    "fiyat": 18.58,
+    "fiyat": 17.7,
     "hisse_basi_tl": 1.3351,
     "odeme_sayisi": 1,
     "sanayi": "Wholesale Distributors",
@@ -8240,7 +8240,7 @@
   },
   "YAYLA": {
     "bolunmeler": "",
-    "fiyat": 9.1,
+    "fiyat": 9.33,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Engineering & Construction",
@@ -8252,7 +8252,7 @@
   },
   "YBTAS": {
     "bolunmeler": "20250910:299900",
-    "fiyat": 9.3,
+    "fiyat": 9.35,
     "hisse_basi_tl": 21.1301,
     "odeme_sayisi": 1,
     "sanayi": "Construction Materials",
@@ -8266,7 +8266,7 @@
   },
   "YEOTK": {
     "bolunmeler": "20220803:299.9998,20241128:269.7916,20260731:133.8028",
-    "fiyat": 26.26,
+    "fiyat": 24.76,
     "hisse_basi_tl": 0.625,
     "odeme_sayisi": 2,
     "sanayi": "Alternative Power Generation",
@@ -8281,7 +8281,7 @@
   },
   "YESIL": {
     "bolunmeler": "",
-    "fiyat": 0.7,
+    "fiyat": 0.66,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Investment Trusts/Mutual Funds",
@@ -8293,7 +8293,7 @@
   },
   "YGGYO": {
     "bolunmeler": "20180611:50,20220614:50",
-    "fiyat": 171.1,
+    "fiyat": 183.4,
     "hisse_basi_tl": 10.55,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Investment Trusts",
@@ -8307,7 +8307,7 @@
   },
   "YIGIT": {
     "bolunmeler": "",
-    "fiyat": 12.15,
+    "fiyat": 12.55,
     "hisse_basi_tl": 0.1947,
     "odeme_sayisi": 1,
     "sanayi": "Electrical Products",
@@ -8321,7 +8321,7 @@
   },
   "YKBNK": {
     "bolunmeler": "",
-    "fiyat": 32.92,
+    "fiyat": 31.64,
     "hisse_basi_tl": 1.2076,
     "odeme_sayisi": 1,
     "sanayi": "Major Banks",
@@ -8335,7 +8335,7 @@
   },
   "YKSLN": {
     "bolunmeler": "20200902:100,20210112:44.3085,20240726:100",
-    "fiyat": 1.71,
+    "fiyat": 1.64,
     "hisse_basi_tl": 0.1,
     "odeme_sayisi": 1,
     "sanayi": "Wholesale Distributors",
@@ -8349,7 +8349,7 @@
   },
   "YONGA": {
     "bolunmeler": "20180522:7900",
-    "fiyat": 24.58,
+    "fiyat": 23.92,
     "hisse_basi_tl": 0.2556,
     "odeme_sayisi": 1,
     "sanayi": "Home Furnishings",
@@ -8363,7 +8363,7 @@
   },
   "YUNSA": {
     "bolunmeler": "20230802:105.7613,20240807:700",
-    "fiyat": 6.3,
+    "fiyat": 5.97,
     "hisse_basi_tl": 0.3655,
     "odeme_sayisi": 1,
     "sanayi": "Textiles",
@@ -8377,7 +8377,7 @@
   },
   "YYAPI": {
     "bolunmeler": "20241217:165",
-    "fiyat": 0.46,
+    "fiyat": 0.43,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Engineering & Construction",
@@ -8389,7 +8389,7 @@
   },
   "YYLGD": {
     "bolunmeler": "20230811:130",
-    "fiyat": 5.77,
+    "fiyat": 5.8,
     "hisse_basi_tl": 0.1472,
     "odeme_sayisi": 1,
     "sanayi": "Agricultural Commodities/Milling",
@@ -8403,7 +8403,7 @@
   },
   "ZEDUR": {
     "bolunmeler": "20240524:599",
-    "fiyat": 4.08,
+    "fiyat": 4.14,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Other Consumer Services",
@@ -8415,7 +8415,7 @@
   },
   "ZERGY": {
     "bolunmeler": "",
-    "fiyat": 3.83,
+    "fiyat": 3.73,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Real Estate Development",
@@ -8427,7 +8427,7 @@
   },
   "ZGYO": {
     "bolunmeler": "",
-    "fiyat": 14.86,
+    "fiyat": 13.2,
     "hisse_basi_tl": 0.0,
     "odeme_sayisi": 0,
     "sanayi": "Real Estate Development",
@@ -8439,7 +8439,7 @@
   },
   "ZOREN": {
     "bolunmeler": "",
-    "fiyat": 1.32,
+    "fiyat": 1.21,
     "hisse_basi_tl": 0.0364,
     "odeme_sayisi": 1,
     "sanayi": "Electric Utilities",
@@ -8453,7 +8453,7 @@
   },
   "ZRGYO": {
     "bolunmeler": "",
-    "fiyat": 18.08,
+    "fiyat": 18.06,
     "hisse_basi_tl": 0.093,
     "odeme_sayisi": 1,
     "sanayi": "Real Estate Investment Trusts",
