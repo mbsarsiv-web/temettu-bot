@@ -3,6 +3,7 @@ import time
 import sys
 import os
 import json
+from datetime import datetime, timezone
 from io import StringIO, BytesIO
 import requests
 import pandas as pd
@@ -27,7 +28,7 @@ REQUEST_DELAY = 0.5
 RETRY_COUNT = 5
 RETRY_WAIT = 3.0
 
-# ===== YENİ AYARLAR =====
+# ===== AYARLAR =====
 # Bedelsiz/bölünme oranı (%) bu değerin altındaysa fiyat düzeltmesi artığı sayılır ve yok sayılır.
 MIN_BEDELSIZ_ORAN = 1.0
 # False: Yahoo başarıyla yanıt verip bölünme bulamazsa İş Yatırım yedeğine GİDİLMEZ (gereksiz istek yok).
@@ -44,6 +45,9 @@ MAX_KORUNAMAYAN_ORAN = 0.02
 # Hisse listesi eski CSV'deki hisse sayısının bu oranından azsa (veya mutlak alt sınırın altındaysa) yükleme İPTAL edilir.
 MIN_HISSE_ORANI = 0.90
 MIN_HISSE_SAYISI = 300
+
+# Yenilikler penceresinin okuduğu dosya (depo kök dizinine yazılır, workflow commit eder)
+GUNCELLEME_DOSYASI = "guncelleme.json"
 
 
 def get_session():
@@ -350,6 +354,132 @@ def eski_csv_indir(filename):
         print(f"UYARI: Eski CSV indirilemedi: {e}")
         return None
 
+# ===== YENİLİKLER (guncelleme.json) =====
+def olay_haritasi(df):
+    """
+    CSV'deki 'Olaylar' sütununu {(kod, tip, tarih): [degerler]} sözlüğüne çevirir.
+    Sütun yoksa veya hiç olay yoksa None döner (karşılaştırma yapılamaz).
+    """
+    if df is None or "Olaylar" not in df.columns:
+        return None
+    harita = {}
+    for kod, olay in zip(df["Kod"], df["Olaylar"]):
+        olay = str(olay).strip()
+        if not olay or olay.lower() == "nan":
+            continue
+        for parca in olay.split("|"):
+            alan = parca.strip().split(":")
+            if len(alan) < 3:
+                continue
+            try:
+                deger = round(float(alan[2]), 6)
+            except Exception:
+                continue
+            anahtar = (str(kod).strip(), alan[1].strip().upper(), alan[0].strip())
+            harita.setdefault(anahtar, []).append(deger)
+    for anahtar in harita:
+        harita[anahtar].sort()
+    return harita if harita else None
+
+def tarih_int(t, tip):
+    """'2026-12-16' -> 20261216 ; sadece yıl varsa T için 0101, B için 1231 kullanılır."""
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", t):
+        return int(t.replace("-", ""))
+    if re.fullmatch(r"\d{4}", t):
+        return int(t) * 10000 + (101 if tip == "T" else 1231)
+    return 0
+
+def degisiklik_hesapla(eski_map, yeni_map):
+    sonuc = {
+        "yeni_temettu": [], "duzeltilen_temettu": [], "silinen_temettu": [],
+        "yeni_bolunme": [], "duzeltilen_bolunme": [], "silinen_bolunme": []
+    }
+    if eski_map is None or yeni_map is None:
+        return sonuc
+    adlar = {"T": "temettu", "B": "bolunme"}
+
+    for anahtar, degerler in yeni_map.items():
+        kod, tip, tarih = anahtar
+        if tip not in adlar:
+            continue
+        ti = tarih_int(tarih, tip)
+        if anahtar not in eski_map:
+            for d in degerler:
+                sonuc["yeni_" + adlar[tip]].append([kod, ti, d])
+        elif eski_map[anahtar] != degerler:
+            for d in degerler:
+                sonuc["duzeltilen_" + adlar[tip]].append([kod, ti, d])
+
+    for anahtar, degerler in eski_map.items():
+        kod, tip, tarih = anahtar
+        if tip not in adlar:
+            continue
+        if anahtar not in yeni_map:
+            ti = tarih_int(tarih, tip)
+            for d in degerler:
+                sonuc["silinen_" + adlar[tip]].append([kod, ti, d])
+
+    for k in sonuc:
+        sonuc[k].sort(key=lambda x: (x[1], x[0]))
+    return sonuc
+
+def guncelleme_yaz(old_df, df_master, tickers, final_basarisiz):
+    """Eski ve yeni CSV'yi karşılaştırıp guncelleme.json dosyasını üretir."""
+    simdi = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    onceki = None
+    try:
+        if os.path.exists(GUNCELLEME_DOSYASI):
+            with open(GUNCELLEME_DOSYASI, "r", encoding="utf-8") as f:
+                onceki = json.load(f).get("is_yatirim_guncelleme")
+    except Exception:
+        onceki = None
+
+    eski_map = olay_haritasi(old_df)
+    yeni_map = olay_haritasi(df_master)
+
+    if eski_map is None:
+        print("UYARI: Eski CSV'de karşılaştırılabilir 'Olaylar' verisi yok, değişiklik listesi boş yazılacak.")
+    degisiklikler = degisiklik_hesapla(eski_map, yeni_map)
+
+    yeni_kodlar = set(df_master["Kod"].astype(str).str.strip())
+    if old_df is not None:
+        eski_kodlar = set(old_df["Kod"].astype(str).str.strip())
+        degisiklikler["yeni_hisse"] = sorted(yeni_kodlar - eski_kodlar)
+        degisiklikler["cikan_hisse"] = sorted(eski_kodlar - yeni_kodlar)
+        degisiklikler["hisse_sayisi_eski"] = len(eski_kodlar)
+    else:
+        degisiklikler["yeni_hisse"] = []
+        degisiklikler["cikan_hisse"] = []
+    degisiklikler["hisse_sayisi_yeni"] = len(yeni_kodlar)
+    degisiklikler["duzeltilen_temettu"] = degisiklikler.get("duzeltilen_temettu", [])
+    degisiklikler["sektor"] = []
+
+    son_temettu = ""
+    if yeni_map:
+        tam_tarihler = [t for (_k, tip, t) in yeni_map.keys()
+                        if tip == "T" and re.fullmatch(r"\d{4}-\d{2}-\d{2}", t)]
+        if tam_tarihler:
+            y, a, g = max(tam_tarihler).split("-")
+            son_temettu = f"{g}.{a}.{y}"
+
+    cikti = {
+        "degisiklikler": degisiklikler,
+        "eksik_hisse_sayisi": len(final_basarisiz),
+        "eksik_hisseler": list(final_basarisiz),
+        "hisse_sayisi": len(yeni_kodlar),
+        "is_yatirim_guncelleme": simdi,
+        "onceki_guncelleme": onceki or simdi,
+        "son_temettu_kaydi": son_temettu
+    }
+
+    with open(GUNCELLEME_DOSYASI, "w", encoding="utf-8") as f:
+        json.dump(cikti, f, ensure_ascii=False, indent=2, sort_keys=True)
+    print(f"{GUNCELLEME_DOSYASI} yazıldı: "
+          f"yeni temettü {len(degisiklikler['yeni_temettu'])}, "
+          f"yeni bölünme {len(degisiklikler['yeni_bolunme'])}, "
+          f"eksik hisse {len(final_basarisiz)}.")
+
 # ===== HİSSE BAŞINA ÇEKİM =====
 def cek_kart(session, kod):
     """Döndürür: (temizlenmis_tablo_veya_None, basarili_mi)"""
@@ -637,6 +767,13 @@ def main():
     out_path = "bist_temettu_master.csv"
     df_master.to_csv(out_path, index=False, encoding="utf-8", decimal=".", sep=";")
     upload_to_drive(out_path)
+
+    # Yenilikler penceresi için guncelleme.json üret (Drive yüklemesi başarılı olduktan sonra)
+    try:
+        guncelleme_yaz(old_df, df_master, tickers, final_basarisiz)
+    except Exception as e:
+        print(f"UYARI: {GUNCELLEME_DOSYASI} yazılamadı: {e}")
+
     print("\nGörev başarıyla tamamlandı! Tüm veriler 1990 ve sonrasını kapsayacak şekilde Drive'a yüklendi.")
 
 if __name__ == "__main__":
