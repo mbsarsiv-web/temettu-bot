@@ -3,13 +3,13 @@ import time
 import sys
 import os
 import json
-from io import StringIO
+from io import StringIO, BytesIO
 import requests
 import pandas as pd
 
 from google.oauth2 import service_account
 from googleapiclient.discovery import build
-from googleapiclient.http import MediaFileUpload
+from googleapiclient.http import MediaFileUpload, MediaIoBaseDownload
 
 BASE_URL = "https://www.isyatirim.com.tr/tr-tr/analiz/hisse/Sayfalar/sirket-karti.aspx?hisse={}"
 LIST_URL = "https://www.isyatirim.com.tr/tr-tr/analiz/hisse/Sayfalar/sirket-karti.aspx?hisse=AYGAZ"
@@ -23,17 +23,36 @@ HEADERS = {
     "Connection": "keep-alive"
 }
 
-REQUEST_DELAY = 0.5  
+REQUEST_DELAY = 0.5
 RETRY_COUNT = 5
 RETRY_WAIT = 3.0
+
+# ===== YENİ AYARLAR =====
+# Bedelsiz/bölünme oranı (%) bu değerin altındaysa fiyat düzeltmesi artığı sayılır ve yok sayılır.
+MIN_BEDELSIZ_ORAN = 1.0
+# False: Yahoo başarıyla yanıt verip bölünme bulamazsa İş Yatırım yedeğine GİDİLMEZ (gereksiz istek yok).
+# True : eski davranış (Yahoo boş dönerse her hisse için İş Yatırım'a da sorulur).
+ISY_YEDEK_BOS_SONUCTA = False
+# Ana tur bittikten sonra başarısız hisseler için kaç tekrar turu yapılacağı ve tur öncesi bekleme (sn)
+TEKRAR_TUR = 2
+TEKRAR_BEKLEME = 45
+TEKRAR_ISTEK_ARASI = 1.5
+# Başarısız hisse oranı bunu aşarsa (site toptan engelliyor demektir) yükleme İPTAL edilir, Drive'daki eski dosya kalır.
+MAX_BASARISIZ_ORAN = 0.15
+# Eski CSV indirilemediği için korunamayan başarısız hisse oranı bunu aşarsa yükleme İPTAL edilir.
+MAX_KORUNAMAYAN_ORAN = 0.02
+# Hisse listesi eski CSV'deki hisse sayısının bu oranından azsa (veya mutlak alt sınırın altındaysa) yükleme İPTAL edilir.
+MIN_HISSE_ORANI = 0.90
+MIN_HISSE_SAYISI = 300
+
 
 def get_session():
     s = requests.Session()
     s.headers.update(HEADERS)
     return s
 
-def fetch_with_retry(session, url, method="GET", json_payload=None, extra_headers=None):
-    for attempt in range(1, RETRY_COUNT + 1):
+def fetch_with_retry(session, url, method="GET", json_payload=None, extra_headers=None, retries=RETRY_COUNT, wait=RETRY_WAIT):
+    for attempt in range(1, retries + 1):
         try:
             req_headers = session.headers.copy()
             if extra_headers: req_headers.update(extra_headers)
@@ -41,7 +60,7 @@ def fetch_with_retry(session, url, method="GET", json_payload=None, extra_header
             else: resp = session.get(url, headers=req_headers, timeout=30)
             if resp.status_code == 200: return resp.text
         except Exception: pass
-        time.sleep(RETRY_WAIT)
+        time.sleep(wait)
     return None
 
 def fetch_api_data(session, tanim_kodu):
@@ -98,64 +117,95 @@ def olaylar_df_olustur(events):
     rows = [{"Kod": k[0], "Yil": k[1], "Olaylar": "|".join(v)} for k, v in gruplar.items()]
     return pd.DataFrame(rows)
 
-def fetch_splits_yahoo(kod):
-    splits = []
+def fetch_splits_yahoo(kod, deneme=2):
+    """
+    Döndürür: (bolunme_listesi, durum)
+      durum = "ok"   -> Yahoo başarıyla yanıt verdi (bölünme listesi boş olsa bile güvenilir)
+              "yok"  -> Yahoo bu hisseyi tanımıyor (404 / sonuç yok)
+              "hata" -> ağ/sunucu hatası, sonuç güvenilir değil
+    """
     url = f"https://query2.finance.yahoo.com/v8/finance/chart/{kod}.IS?interval=1mo&range=max&events=split"
     headers = {"User-Agent": "Mozilla/5.0"}
-    try:
-        resp = requests.get(url, headers=headers, timeout=10)
-        if resp.status_code == 200:
+    for attempt in range(1, deneme + 1):
+        try:
+            resp = requests.get(url, headers=headers, timeout=10)
+        except Exception:
+            time.sleep(2 * attempt)
+            continue
+        if resp.status_code == 404:
+            return [], "yok"
+        if resp.status_code != 200:
+            time.sleep(2 * attempt)
+            continue
+        try:
             js = resp.json()
-            res = js.get("chart", {}).get("result", [])
-            if res:
-                events = res[0].get("events", {})
-                split_events = events.get("splits", {})
-                for ts, split_data in split_events.items():
-                    num = split_data.get("numerator", 1.0)
-                    den = split_data.get("denominator", 1.0)
-                    if den > 0 and num > den:
-                        b_oran = ((num / den) - 1.0) * 100
-                        yil = str(time.gmtime(int(ts)).tm_year)
-                        exact_date = time.strftime('%Y-%m-%d', time.gmtime(int(ts)))
-                        splits.append({"Kod": kod, "Yil": yil, "Bedelsiz_Oran": b_oran, "Split_Date": exact_date})
-                        print(f" >>> BİLGİ: [YF] {kod} için {yil} yılında %{b_oran:.1f} bedelsiz yakalandı!")
-    except Exception: pass
-    return splits
+        except Exception:
+            time.sleep(2 * attempt)
+            continue
+
+        splits = []
+        res = (js.get("chart") or {}).get("result") or []
+        if not res:
+            return [], "yok"
+        events = res[0].get("events") or {}
+        split_events = events.get("splits") or {}
+        for ts, split_data in split_events.items():
+            num = split_data.get("numerator", 1.0)
+            den = split_data.get("denominator", 1.0)
+            if den > 0 and num > den:
+                b_oran = ((num / den) - 1.0) * 100
+                if b_oran < MIN_BEDELSIZ_ORAN:
+                    continue  # fiyat düzeltmesi artığı, bedelsiz değil
+                yil = str(time.gmtime(int(ts)).tm_year)
+                exact_date = time.strftime('%Y-%m-%d', time.gmtime(int(ts)))
+                splits.append({"Kod": kod, "Yil": yil, "Bedelsiz_Oran": b_oran, "Split_Date": exact_date})
+                print(f" >>> BİLGİ: [YF] {kod} için {yil} yılında %{b_oran:.1f} bedelsiz yakalandı!")
+        return splits, "ok"
+    return [], "hata"
 
 def fetch_stock_splits_isyatirim(session, kod):
+    """Döndürür: (bolunme_listesi, cevap_alindi). cevap_alindi=False ise sonuç güvenilir değil (istekler başarısız)."""
     splits = []
+    cevap_alindi = False
+    ardisik_hata = 0
     for tk in ["", "01", "02", "03", "04"]:
         payload = {"hisseKodu": kod, "hisseTanimKodu": tk, "yil": 0, "zaman": "HEPSI", "endeksKodu": "09", "sektorKodu": ""}
         api_headers = {"Accept": "application/json", "X-Requested-With": "XMLHttpRequest", "Content-Type": "application/json; charset=utf-8"}
         res = fetch_with_retry(session, API_URL, method="POST", json_payload=payload, extra_headers=api_headers)
-        if res:
-            try:
-                js = json.loads(res)
-                data = js.get("value") or js.get("d") or js
-                if isinstance(data, str): data = json.loads(data)
-                rows = data if isinstance(data, list) else (data[list(data.keys())[0]] if isinstance(data, dict) else [])
-                found = False
-                for satir in rows:
-                    tarih = satir.get("SHHE_TARIH") or satir.get("TARIH") or ""
-                    if not tarih:
-                        for k, v in satir.items():
-                            if "TARIH" in str(k).upper().replace('İ', 'I'): tarih = v; break
-                    b_oran = 0.0
+        if not res:
+            ardisik_hata += 1
+            if ardisik_hata >= 2:
+                break  # site yanıt vermiyor, boşuna beklemeyelim
+            continue
+        ardisik_hata = 0
+        cevap_alindi = True
+        try:
+            js = json.loads(res)
+            data = js.get("value") or js.get("d") or js
+            if isinstance(data, str): data = json.loads(data)
+            rows = data if isinstance(data, list) else (data[list(data.keys())[0]] if isinstance(data, dict) else [])
+            found = False
+            for satir in rows:
+                tarih = satir.get("SHHE_TARIH") or satir.get("TARIH") or ""
+                if not tarih:
                     for k, v in satir.items():
-                        k_upper = str(k).upper().replace('İ', 'I')
-                        if "ORAN" in k_upper and ("BEDELS" in k_upper or "BDLSZ" in k_upper or "IK" in k_upper):
-                            if "NAKIT" not in k_upper and "BEDELLI" not in k_upper:
-                                val = parse_turkce_sayi(v)
-                                if val > 0: b_oran += val
-                    if tarih and b_oran > 0:
-                        yil = get_mantiki_yil(tarih)
-                        exact_date = parse_date_to_yyyymmdd(tarih)
-                        if yil:
-                            splits.append({"Kod": kod, "Yil": yil, "Bedelsiz_Oran": b_oran, "Split_Date": exact_date})
-                            found = True
-                if found: return splits
-            except Exception: pass
-    return splits
+                        if "TARIH" in str(k).upper().replace('İ', 'I'): tarih = v; break
+                b_oran = 0.0
+                for k, v in satir.items():
+                    k_upper = str(k).upper().replace('İ', 'I')
+                    if "ORAN" in k_upper and ("BEDELS" in k_upper or "BDLSZ" in k_upper or "IK" in k_upper):
+                        if "NAKIT" not in k_upper and "BEDELLI" not in k_upper:
+                            val = parse_turkce_sayi(v)
+                            if val > 0: b_oran += val
+                if tarih and b_oran >= MIN_BEDELSIZ_ORAN:
+                    yil = get_mantiki_yil(tarih)
+                    exact_date = parse_date_to_yyyymmdd(tarih)
+                    if yil:
+                        splits.append({"Kod": kod, "Yil": yil, "Bedelsiz_Oran": b_oran, "Split_Date": exact_date})
+                        found = True
+            if found: return splits, True
+        except Exception: pass
+    return splits, cevap_alindi
 
 def get_all_tickers(session):
     html = fetch_with_retry(session, LIST_URL)
@@ -252,13 +302,17 @@ def parse_yield(val):
     try: return float(s)
     except ValueError: return ""
 
-def upload_to_drive(filename):
+# ===== DRIVE =====
+def drive_servisi():
     service_account_info = json.loads(os.environ['GCP_SERVICE_ACCOUNT_JSON'])
-    folder_id = os.environ['DRIVE_FOLDER_ID']
     credentials = service_account.Credentials.from_service_account_info(
         service_account_info, scopes=['https://www.googleapis.com/auth/drive']
     )
-    service = build('drive', 'v3', credentials=credentials)
+    return build('drive', 'v3', credentials=credentials)
+
+def upload_to_drive(filename):
+    folder_id = os.environ['DRIVE_FOLDER_ID']
+    service = drive_servisi()
     query = f"'{folder_id}' in parents and name='{filename}' and trashed=false"
     items = service.files().list(q=query, fields="files(id)").execute().get('files', [])
     media = MediaFileUpload(filename, mimetype='text/csv', resumable=True)
@@ -269,31 +323,136 @@ def upload_to_drive(filename):
         service.files().create(body={'name': filename, 'parents': [folder_id]}, media_body=media, fields='id').execute()
         print(f"{filename} Drive'a yeni dosya olarak yüklendi.")
 
+def eski_csv_indir(filename):
+    """Drive'daki mevcut CSV'yi okur (başarısız hisseleri korumak için). Alınamazsa None döner."""
+    try:
+        folder_id = os.environ['DRIVE_FOLDER_ID']
+        service = drive_servisi()
+        query = f"'{folder_id}' in parents and name='{filename}' and trashed=false"
+        items = service.files().list(q=query, fields="files(id)").execute().get('files', [])
+        if not items:
+            print("UYARI: Drive'da eski CSV bulunamadı (ilk çalıştırma olabilir).")
+            return None
+        request = service.files().get_media(fileId=items[0]['id'])
+        buf = BytesIO()
+        downloader = MediaIoBaseDownload(buf, request)
+        done = False
+        while not done:
+            _status, done = downloader.next_chunk()
+        buf.seek(0)
+        df = pd.read_csv(buf, sep=";", encoding="utf-8", dtype=str, keep_default_na=False)
+        if "Kod" not in df.columns:
+            print("UYARI: Eski CSV beklenen biçimde değil, kullanılmayacak.")
+            return None
+        print(f"Eski CSV indirildi: {len(df)} satır, {df['Kod'].nunique()} hisse.")
+        return df
+    except Exception as e:
+        print(f"UYARI: Eski CSV indirilemedi: {e}")
+        return None
+
+# ===== HİSSE BAŞINA ÇEKİM =====
+def cek_kart(session, kod):
+    """Döndürür: (temizlenmis_tablo_veya_None, basarili_mi)"""
+    html = fetch_with_retry(session, BASE_URL.format(kod), method="GET")
+    if not html:
+        return None, False
+    try:
+        tbl_div = find_dividend_table(html)
+        if tbl_div is None:
+            return None, True  # sayfa geldi ama temettü tablosu yok (temettü vermeyen hisse)
+        cleaned = clean_dividend_table(tbl_div, kod)
+        return cleaned, True
+    except Exception:
+        return None, False
+
+def cek_bolunme(kod, session):
+    """Döndürür: (bolunme_listesi, basarili_mi)"""
+    yf_splits, yf_durum = fetch_splits_yahoo(kod)
+    if yf_splits:
+        return yf_splits, True
+    yedek_gerekli = (yf_durum != "ok") or ISY_YEDEK_BOS_SONUCTA
+    if not yedek_gerekli:
+        return [], True  # Yahoo güvenilir yanıt verdi: bölünme yok
+    is_splits, is_ok = fetch_stock_splits_isyatirim(session, kod)
+    return is_splits, (is_ok or yf_durum == "ok")
+
 def main():
     print("Sistem başlatılıyor... (Kapsam: 1990 - Günümüz)")
     session = get_session()
     tickers = get_all_tickers(session)
     print(f"Toplam {len(tickers)} adet hisse senedi bulundu.\n")
-    
+
+    old_df = eski_csv_indir("bist_temettu_master.csv")
+
+    # Hisse listesi güvenlik kontrolü
+    if len(tickers) < MIN_HISSE_SAYISI:
+        print(f"HATA: Hisse listesi şüpheli derecede kısa ({len(tickers)} < {MIN_HISSE_SAYISI}). Yükleme iptal edildi, Drive'daki eski dosya korunuyor.")
+        sys.exit(1)
+    if old_df is not None:
+        eski_say = old_df["Kod"].nunique()
+        if eski_say > 0 and len(tickers) < eski_say * MIN_HISSE_ORANI:
+            print(f"HATA: Hisse sayısı eski dosyaya göre çok düşük ({len(tickers)} < {eski_say} x {MIN_HISSE_ORANI}). Yükleme iptal edildi.")
+            sys.exit(1)
+
     all_rows = []
     all_extracted_splits = []
     all_dated_events = []   # Tarihli temettü (T) ve bedelsiz (B) olayları
-    
+    durum = {}              # kod -> {"kart": bool, "bolunme": bool}
+
     for kod in tickers:
-        html = fetch_with_retry(session, BASE_URL.format(kod), method="GET")
-        if html:
-            tbl_div = find_dividend_table(html)
-            if tbl_div is not None:
-                cleaned = clean_dividend_table(tbl_div, kod)
-                if not cleaned.empty: all_rows.append(cleaned)
-                
-        yf_splits = fetch_splits_yahoo(kod)
-        if yf_splits: all_extracted_splits.extend(yf_splits)
-        else:
-            is_splits = fetch_stock_splits_isyatirim(session, kod)
-            if is_splits: all_extracted_splits.extend(is_splits)
+        cleaned, kart_ok = cek_kart(session, kod)
+        if cleaned is not None and not cleaned.empty:
+            all_rows.append(cleaned)
+
+        splits, bol_ok = cek_bolunme(kod, session)
+        if splits:
+            all_extracted_splits.extend(splits)
+
+        durum[kod] = {"kart": kart_ok, "bolunme": bol_ok}
         time.sleep(REQUEST_DELAY)
-            
+
+    # ===== TEKRAR TURLARI: yalnızca başarısız olan bileşen yeniden denenir =====
+    for tur in range(1, TEKRAR_TUR + 1):
+        basarisiz = [k for k, d in durum.items() if not d["kart"] or not d["bolunme"]]
+        if not basarisiz:
+            break
+        print(f"\n[TEKRAR {tur}/{TEKRAR_TUR}] {len(basarisiz)} hisse için eksik veri yeniden deneniyor: {', '.join(basarisiz)}")
+        time.sleep(TEKRAR_BEKLEME)
+        for kod in basarisiz:
+            if not durum[kod]["kart"]:
+                cleaned, kart_ok = cek_kart(session, kod)
+                if kart_ok:
+                    durum[kod]["kart"] = True
+                    if cleaned is not None and not cleaned.empty:
+                        all_rows.append(cleaned)
+            if not durum[kod]["bolunme"]:
+                splits, bol_ok = cek_bolunme(kod, session)
+                if bol_ok:
+                    durum[kod]["bolunme"] = True
+                    if splits:
+                        all_extracted_splits.extend(splits)
+            time.sleep(TEKRAR_ISTEK_ARASI)
+
+    kart_basarisiz = sorted(k for k, d in durum.items() if not d["kart"])
+    bolunme_basarisiz = sorted(k for k, d in durum.items() if not d["bolunme"])
+    final_basarisiz = sorted(set(kart_basarisiz) | set(bolunme_basarisiz))
+
+    print("\n===== ÇEKİM ÖZETİ =====")
+    print(f"Toplam hisse: {len(tickers)}")
+    print(f"Kart sayfası alınamayan ({len(kart_basarisiz)}): {', '.join(kart_basarisiz) if kart_basarisiz else '-'}")
+    print(f"Bölünme verisi alınamayan ({len(bolunme_basarisiz)}): {', '.join(bolunme_basarisiz) if bolunme_basarisiz else '-'}")
+
+    # Toptan engelleme kontrolü
+    if tickers and len(final_basarisiz) / len(tickers) > MAX_BASARISIZ_ORAN:
+        print(f"HATA: Başarısız hisse oranı %{len(final_basarisiz) / len(tickers) * 100:.1f} (> %{MAX_BASARISIZ_ORAN * 100:.0f}). "
+              f"Site engelliyor olabilir. Yükleme iptal edildi, Drive'daki eski dosya korunuyor.")
+        sys.exit(1)
+
+    # Eski CSV yoksa korunamayacak hisse oranı kontrolü
+    if final_basarisiz and old_df is None and len(final_basarisiz) / len(tickers) > MAX_KORUNAMAYAN_ORAN:
+        print(f"HATA: {len(final_basarisiz)} hisse alınamadı ve eski CSV'den korunamıyor (oran > %{MAX_KORUNAMAYAN_ORAN * 100:.0f}). Yükleme iptal edildi.")
+        sys.exit(1)
+
     df_verim_final = pd.DataFrame(columns=["Kod", "Yil", "Temettu_Verim_%"])
     df_hb_final = pd.DataFrame(columns=["Kod", "Yil", "Hisse_Basi_TL"])
     df_do_final = pd.DataFrame(columns=["Kod", "Yil", "Dagitma_Orani"])
@@ -364,6 +523,9 @@ def main():
         df_splits_final = df_temp.groupby(["Kod", "Yil"], as_index=False).agg({"Bedelsiz_Oran": calc_compound})
 
     raw_api_temettu = fetch_api_data(session, "04")
+    if not raw_api_temettu:
+        print("HATA: Toplu nakit temettü verisi (API 04) alınamadı. Yükleme iptal edildi, Drive'daki eski dosya korunuyor.")
+        sys.exit(1)
     processed_dividends = []
     for satir in raw_api_temettu:
         kod = satir.get("SHHE_HS_KOD") or satir.get("HISSE_KODU") or ""
@@ -405,6 +567,15 @@ def main():
     if processed_ipo:
         df_ipo_final = pd.DataFrame(processed_ipo)
         df_ipo_final = df_ipo_final.groupby("Kod", as_index=False)["Arz_Yili"].min()
+    elif old_df is not None and "Arz_Yili" in old_df.columns:
+        # Halka arz listesi alınamadı: ARZ sütunu boşalmasın, eski değerleri koru
+        print("UYARI: Halka arz verisi (API 99) alınamadı, ARZ yılları eski CSV'den korunuyor.")
+        eski_arz = old_df[old_df["Arz_Yili"].astype(str).str.strip() != ""][["Kod", "Arz_Yili"]].drop_duplicates("Kod").copy()
+        eski_arz["Arz_Yili"] = pd.to_numeric(eski_arz["Arz_Yili"], errors="coerce")
+        eski_arz = eski_arz.dropna()
+        if not eski_arz.empty:
+            eski_arz["Arz_Yili"] = eski_arz["Arz_Yili"].astype(int)
+            df_ipo_final = eski_arz
 
     df_base = pd.DataFrame({"Kod": tickers})
     df_base = pd.merge(df_base, df_ipo_final, on="Kod", how="left")
@@ -441,6 +612,27 @@ def main():
     df_master["Yil"] = df_master["Yil"].fillna("")
     df_master["Arz_Yili"] = df_master["Arz_Yili"].fillna("")
     df_master = df_master[df_master["Kod"].str.strip() != ""]
+
+    # ===== BAŞARISIZ HİSSELERİN ESKİ VERİSİNİ KORU =====
+    if final_basarisiz and old_df is not None:
+        old_yil_dolu = old_df["Yil"].astype(str).str.strip() != "" if "Yil" in old_df.columns else pd.Series(False, index=old_df.index)
+        eski_verisi_olan = set(old_df.loc[old_yil_dolu, "Kod"])
+        korunan = [k for k in final_basarisiz if k in eski_verisi_olan]
+        if korunan:
+            eski_satirlar = old_df[old_df["Kod"].isin(korunan)].copy()
+            for c in df_master.columns:
+                if c not in eski_satirlar.columns:
+                    eski_satirlar[c] = ""
+            eski_satirlar = eski_satirlar[list(df_master.columns)]
+            df_master = df_master[~df_master["Kod"].isin(korunan)]
+            df_master = pd.concat([df_master, eski_satirlar], ignore_index=True)
+            df_master = df_master.sort_values("Kod", kind="stable", ignore_index=True)
+            print(f"\nEski veriden KORUNAN hisse sayısı: {len(korunan)} -> {', '.join(korunan)}")
+        korunamayan = [k for k in final_basarisiz if k not in korunan]
+        if korunamayan:
+            print(f"Eski verisi olmadığı için korunamayan (taze/boş haliyle yazılan) hisseler: {', '.join(korunamayan)}")
+    elif final_basarisiz:
+        print("UYARI: Başarısız hisseler eski CSV bulunamadığı için korunamadı.")
 
     out_path = "bist_temettu_master.csv"
     df_master.to_csv(out_path, index=False, encoding="utf-8", decimal=".", sep=";")
