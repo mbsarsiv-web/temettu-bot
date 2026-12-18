@@ -3,97 +3,19 @@
     "cikan_hisse": [],
     "duzeltilen_bolunme": [],
     "duzeltilen_temettu": [],
-    "fiyat_guncellenen": 616,
     "hisse_sayisi_eski": 629,
     "hisse_sayisi_yeni": 629,
     "sektor": [],
     "silinen_bolunme": [],
     "silinen_temettu": [],
-    "yeni_bolunme": [
-      [
-        "HLGYO",
-        20261211,
-        56.25
-      ],
-      [
-        "ONCSM",
-        20261210,
-        1200.0
-      ],
-      [
-        "PSDTC",
-        20261210,
-        100.0
-      ]
-    ],
+    "yeni_bolunme": [],
     "yeni_hisse": [],
-    "yeni_temettu": [
-      [
-        "NETGL",
-        20270216,
-        0.03008
-      ],
-      [
-        "NTHOL",
-        20261216,
-        1.0
-      ]
-    ]
+    "yeni_temettu": []
   },
-  "eksik_hisse_sayisi": 49,
-  "eksik_hisseler": [
-    "A1YEN",
-    "AAGYO",
-    "ADEL",
-    "ADGYO",
-    "AEFES",
-    "AYDEM",
-    "AYEN",
-    "AYES",
-    "AYGAZ",
-    "AZTEK",
-    "BAGFS",
-    "BAHKM",
-    "BAKAB",
-    "BALAT",
-    "BALSU",
-    "BANVT",
-    "BASCM",
-    "BASGZ",
-    "BAYRK",
-    "BRMEN",
-    "BRSAN",
-    "BTCIM",
-    "EKGYO",
-    "EKIM",
-    "EKIZ",
-    "EKOS",
-    "EKSUN",
-    "ELITE",
-    "EMKEL",
-    "EMNIS",
-    "EMPAE",
-    "ENDAE",
-    "ENERY",
-    "ENJSA",
-    "ENKAI",
-    "ENPRA",
-    "ENSRI",
-    "ENTRA",
-    "EPLAS",
-    "ERBOS",
-    "ERCB",
-    "EREGL",
-    "ERSU",
-    "GOKNR",
-    "GOLDA",
-    "MEYSU",
-    "MIATK",
-    "SAHOL",
-    "SAMAT"
-  ],
+  "eksik_hisse_sayisi": 0,
+  "eksik_hisseler": [],
   "hisse_sayisi": 629,
-  "is_yatirim_guncelleme": "2026-12-16T13:24:57Z",
-  "onceki_guncelleme": "2026-12-06T14:53:01Z",
-  "son_temettu_kaydi": "20.04.2027"
+  "is_yatirim_guncelleme": "2026-12-18T14:44:43Z",
+  "onceki_guncelleme": "2026-12-16T13:24:57Z",
+  "son_temettu_kaydi": "10.05.2027"
 }
