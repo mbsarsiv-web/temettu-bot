@@ -3,19 +3,43 @@
     "cikan_hisse": [],
     "duzeltilen_bolunme": [],
     "duzeltilen_temettu": [],
+    "fiyat_guncellenen": 614,
     "hisse_sayisi_eski": 629,
     "hisse_sayisi_yeni": 629,
     "sektor": [],
-    "silinen_bolunme": [],
-    "silinen_temettu": [],
-    "yeni_bolunme": [],
+    "silinen_bolunme": [
+      [
+        "LILAK",
+        20260424,
+        200.0
+      ]
+    ],
+    "silinen_temettu": [
+      [
+        "GWIND",
+        20260413,
+        0.740741
+      ]
+    ],
+    "yeni_bolunme": [
+      [
+        "LILAK",
+        20261217,
+        200.0
+      ]
+    ],
     "yeni_hisse": [],
-    "yeni_temettu": []
+    "yeni_temettu": [
+      [
+        "GWIND",
+        20261217,
+        0.740741
+      ]
+    ]
   },
   "eksik_hisse_sayisi": 0,
-  "eksik_hisseler": [],
   "hisse_sayisi": 629,
-  "is_yatirim_guncelleme": "2026-12-19T23:31:27Z",
-  "onceki_guncelleme": "2026-12-18T14:44:43Z",
+  "is_yatirim_guncelleme": "2026-12-20T11:22:25Z",
+  "onceki_guncelleme": "2026-12-19T23:31:27Z",
   "son_temettu_kaydi": "10.05.2027"
 }
