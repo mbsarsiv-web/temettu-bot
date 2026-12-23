@@ -47,9 +47,12 @@
     .toolbar > * { flex-shrink: 1; min-width: 0; }
 
     .search-wrap { position: relative; flex: 0 1 120px; min-width: 80px; } 
-    .search-wrap input { width: 100%; box-sizing: border-box; padding: 5px 6px 5px 24px; border: 1px solid #dadce0; border-radius: 6px; font-size: 12px; font-family: 'Google Sans Text'; outline: none; transition: border-color 0.2s; }
+    .search-wrap input { width: 100%; box-sizing: border-box; padding: 5px 22px 5px 24px; border: 1px solid #dadce0; border-radius: 6px; font-size: 12px; font-family: 'Google Sans Text'; outline: none; transition: border-color 0.2s; }
     .search-wrap input:focus { border-color: #1a73e8; }
-    .search-wrap span { position: absolute; left: 6px; top: 50%; transform: translateY(-50%); color: #9aa0a6; font-size: 12px; }
+    .search-wrap span { position: absolute; left: 6px; top: 50%; transform: translateY(-50%); color: #9aa0a6; font-size: 12px; pointer-events: none; }
+    .search-clear { display: none; position: absolute; right: 5px; top: 50%; transform: translateY(-50%); border: none; background: transparent; color: #9aa0a6; font-size: 12px; font-weight: 700; cursor: pointer; padding: 0 3px; line-height: 1; font-family: 'Google Sans Text', sans-serif; }
+    .search-clear:hover { color: #d93025; }
+    .search-clear.gorunur { display: inline-flex; align-items: center; justify-content: center; }
 
     .toolbar select { flex: 1 1 0%; min-width: 60px; padding: 5px 4px; border: 1px solid #dadce0; border-radius: 6px; font-size: 11px; font-family: 'Google Sans Text'; background: #fff; outline: none; cursor: pointer; text-overflow: ellipsis; white-space: nowrap; overflow: hidden; }
     .clear-btn { flex: 0 0 auto; color: #d93025; border-color: #f3c7c3; margin-left: auto; font-size: 11px; padding: 5px 8px; } 
@@ -255,6 +258,7 @@
     <div class="search-wrap">
       <span>🔎</span>
       <input type="text" id="hisseArama" placeholder="Hisse kodu ara..." oninput="aramaGeciktir()">
+      <button type="button" id="aramaTemizle" class="search-clear" onclick="aramayiTemizle()" title="Aramayı temizle" aria-label="Aramayı temizle">✕</button>
     </div>
 
     <div id="kpiAdetMini" class="kpi-badge">
@@ -345,8 +349,27 @@
       }
     });
 
+    function aramaTemizleGorunurluk() {
+      let inp = document.getElementById("hisseArama");
+      let btn = document.getElementById("aramaTemizle");
+      if (!inp || !btn) return;
+      btn.classList.toggle("gorunur", inp.value.length > 0);
+    }
+
+    function aramayiTemizle() {
+      clearTimeout(aramaZamanlayici);
+      let inp = document.getElementById("hisseArama");
+      if (inp) {
+        inp.value = "";
+        inp.focus();
+      }
+      aramaTemizleGorunurluk();
+      uygula();
+    }
+
     let aramaZamanlayici;
     function aramaGeciktir() {
+      aramaTemizleGorunurluk();
       clearTimeout(aramaZamanlayici);
       aramaZamanlayici = setTimeout(uygula, 400); 
     }
@@ -1260,6 +1283,7 @@
     }
 
     function uygula() {
+      aramaTemizleGorunurluk();
       let arama = document.getElementById("hisseArama").value.trim().toUpperCase();
       let fHisseEl = document.getElementById("filterHisse");
       let fHisse = fHisseEl ? fHisseEl.value : "TÜMÜ";
