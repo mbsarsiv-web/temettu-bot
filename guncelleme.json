@@ -3,56 +3,19 @@
     "cikan_hisse": [],
     "duzeltilen_bolunme": [],
     "duzeltilen_temettu": [],
-    "fiyat_guncellenen": 614,
     "hisse_sayisi_eski": 629,
     "hisse_sayisi_yeni": 629,
     "sektor": [],
     "silinen_bolunme": [],
-    "silinen_temettu": [
-      [
-        "GWIND",
-        20261217,
-        0.740741
-      ]
-    ],
+    "silinen_temettu": [],
     "yeni_bolunme": [],
     "yeni_hisse": [],
-    "yeni_temettu": [
-      [
-        "BORSK",
-        20261225,
-        0.2604
-      ],
-      [
-        "FORTE",
-        20261223,
-        0.52
-      ],
-      [
-        "GENIL",
-        20270218,
-        0.016133
-      ],
-      [
-        "GENIL",
-        20270318,
-        0.016133
-      ],
-      [
-        "GWIND",
-        20261225,
-        0.740741
-      ],
-      [
-        "MEDTR",
-        20261228,
-        0.113445
-      ]
-    ]
+    "yeni_temettu": []
   },
   "eksik_hisse_sayisi": 0,
+  "eksik_hisseler": [],
   "hisse_sayisi": 629,
-  "is_yatirim_guncelleme": "2026-12-27T12:20:31Z",
-  "onceki_guncelleme": "2026-12-27T00:10:36Z",
+  "is_yatirim_guncelleme": "2027-01-02T02:27:34Z",
+  "onceki_guncelleme": "2026-12-27T12:20:31Z",
   "son_temettu_kaydi": "10.05.2027"
 }
